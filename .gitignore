@@ -1,0 +1,4 @@
+/.local-postgres/
+/.local-python/
+/.venv/
+__pycache__/

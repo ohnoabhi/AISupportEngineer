@@ -1,0 +1,1501 @@
+log_id,order_id,incident_id,event_at,service,level,event,message
+LOG-00001,ORD-00001,,2025-02-22T21:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-83E374BA347E
+LOG-00002,ORD-00001,,2025-02-22T21:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-83E374BA347E
+LOG-00003,ORD-00001,,2025-02-22T21:17:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-83E374BA347E
+LOG-00004,ORD-00002,,2025-02-18T04:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EE4E450413C5
+LOG-00005,ORD-00002,,2025-02-18T04:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EE4E450413C5
+LOG-00006,ORD-00002,,2025-02-23T04:11:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-EE4E450413C5
+LOG-00007,ORD-00003,,2025-02-19T04:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-89A17172440A
+LOG-00008,ORD-00003,,2025-02-19T04:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-89A17172440A
+LOG-00009,ORD-00003,,2025-02-24T04:25:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-89A17172440A
+LOG-00010,ORD-00004,,2025-02-15T16:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E9039E376D69
+LOG-00011,ORD-00004,,2025-02-15T16:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E9039E376D69
+LOG-00012,ORD-00004,,2025-02-20T16:58:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-E9039E376D69
+LOG-00013,ORD-00005,,2025-04-04T10:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-945A2EE188B8
+LOG-00014,ORD-00005,,2025-04-04T10:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-945A2EE188B8
+LOG-00015,ORD-00005,INC-709,2025-04-09T10:20:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-945A2EE188B8
+LOG-00016,ORD-00006,,2025-02-13T03:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0EE9B69BC5D1
+LOG-00017,ORD-00006,,2025-02-13T03:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0EE9B69BC5D1
+LOG-00018,ORD-00006,,2025-02-13T03:03:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-0EE9B69BC5D1
+LOG-00019,ORD-00007,,2025-03-03T10:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-22753FD9825F
+LOG-00020,ORD-00007,,2025-03-03T10:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-22753FD9825F
+LOG-00021,ORD-00007,INC-704,2025-03-03T10:25:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-22753FD9825F
+LOG-00022,ORD-00008,,2025-04-21T15:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5E91F3DC86D9
+LOG-00023,ORD-00008,,2025-04-21T15:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5E91F3DC86D9
+LOG-00024,ORD-00008,,2025-04-21T15:16:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-5E91F3DC86D9
+LOG-00025,ORD-00009,,2025-02-13T23:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-64253F9439A9
+LOG-00026,ORD-00009,,2025-02-13T23:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-64253F9439A9
+LOG-00027,ORD-00009,,2025-02-13T23:17:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-64253F9439A9
+LOG-00028,ORD-00010,,2025-04-23T20:33:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-30045C0BB0CF
+LOG-00029,ORD-00010,,2025-04-23T20:33:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-30045C0BB0CF
+LOG-00030,ORD-00010,,2025-04-23T20:36:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-30045C0BB0CF
+LOG-00031,ORD-00011,,2025-03-06T09:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5A2EA61ACBA4
+LOG-00032,ORD-00011,,2025-03-06T09:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5A2EA61ACBA4
+LOG-00033,ORD-00011,INC-705,2025-03-06T09:13:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-5A2EA61ACBA4
+LOG-00034,ORD-00012,,2025-03-16T04:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-25E68FBDB605
+LOG-00035,ORD-00012,,2025-03-16T04:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-25E68FBDB605
+LOG-00036,ORD-00012,,2025-03-21T04:13:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-25E68FBDB605
+LOG-00037,ORD-00013,,2025-02-20T09:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DD9B0927E22E
+LOG-00038,ORD-00013,,2025-02-20T09:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DD9B0927E22E
+LOG-00039,ORD-00013,,2025-02-25T09:25:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-DD9B0927E22E
+LOG-00040,ORD-00014,,2025-02-03T09:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D821C60EEEFC
+LOG-00041,ORD-00014,,2025-02-03T09:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D821C60EEEFC
+LOG-00042,ORD-00014,INC-703,2025-02-08T09:20:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-D821C60EEEFC
+LOG-00043,ORD-00015,,2025-02-04T09:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8F5CADB21146
+LOG-00044,ORD-00015,,2025-02-04T09:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8F5CADB21146
+LOG-00045,ORD-00015,INC-702,2025-02-04T09:08:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-8F5CADB21146
+LOG-00046,ORD-00016,,2025-03-15T04:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9037A87EC989
+LOG-00047,ORD-00016,,2025-03-15T04:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9037A87EC989
+LOG-00048,ORD-00016,,2025-03-15T04:20:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-9037A87EC989
+LOG-00049,ORD-00017,,2025-04-19T04:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-965742365046
+LOG-00050,ORD-00017,,2025-04-19T04:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-965742365046
+LOG-00051,ORD-00017,,2025-04-24T04:56:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-965742365046
+LOG-00052,ORD-00018,,2025-02-23T11:41:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7681AFD1E314
+LOG-00053,ORD-00018,,2025-02-23T11:41:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7681AFD1E314
+LOG-00054,ORD-00018,,2025-02-28T11:41:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-7681AFD1E314
+LOG-00055,ORD-00019,,2025-04-14T14:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3AF575617C8E
+LOG-00056,ORD-00019,,2025-04-14T14:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3AF575617C8E
+LOG-00057,ORD-00019,,2025-04-14T14:20:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-3AF575617C8E
+LOG-00058,ORD-00020,,2025-02-14T16:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-81B4E438C90A
+LOG-00059,ORD-00020,,2025-02-14T16:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-81B4E438C90A
+LOG-00060,ORD-00020,,2025-02-14T16:14:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-81B4E438C90A
+LOG-00061,ORD-00021,,2025-02-17T02:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-895B9D8EEC9D
+LOG-00062,ORD-00021,,2025-02-17T02:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-895B9D8EEC9D
+LOG-00063,ORD-00021,,2025-02-17T02:17:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-895B9D8EEC9D
+LOG-00064,ORD-00022,,2025-02-23T14:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CE2E5AC5C38C
+LOG-00065,ORD-00022,,2025-02-23T14:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CE2E5AC5C38C
+LOG-00066,ORD-00022,,2025-02-28T14:09:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-CE2E5AC5C38C
+LOG-00067,ORD-00023,,2025-03-21T23:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-23839E85F8FF
+LOG-00068,ORD-00023,,2025-03-21T23:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-23839E85F8FF
+LOG-00069,ORD-00023,,2025-03-21T23:04:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-23839E85F8FF
+LOG-00070,ORD-00024,,2025-02-21T06:40:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7120D861F952
+LOG-00071,ORD-00024,,2025-02-21T06:40:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7120D861F952
+LOG-00072,ORD-00024,,2025-02-21T06:43:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-7120D861F952
+LOG-00073,ORD-00025,,2025-04-20T21:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E91E52D0F9C1
+LOG-00074,ORD-00025,,2025-04-20T21:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E91E52D0F9C1
+LOG-00075,ORD-00025,,2025-04-20T21:25:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-E91E52D0F9C1
+LOG-00076,ORD-00026,,2025-02-21T13:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AD208D7B13BC
+LOG-00077,ORD-00026,,2025-02-21T13:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AD208D7B13BC
+LOG-00078,ORD-00026,,2025-02-21T13:55:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-AD208D7B13BC
+LOG-00079,ORD-00027,,2025-03-20T22:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-81958920D0B1
+LOG-00080,ORD-00027,,2025-03-20T22:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-81958920D0B1
+LOG-00081,ORD-00027,,2025-03-20T22:10:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-81958920D0B1
+LOG-00082,ORD-00028,,2025-04-20T11:29:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A848A61C8DD1
+LOG-00083,ORD-00028,,2025-04-20T11:29:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A848A61C8DD1
+LOG-00084,ORD-00028,,2025-04-20T11:32:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-A848A61C8DD1
+LOG-00085,ORD-00029,,2025-02-24T21:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-384CA365D6C7
+LOG-00086,ORD-00029,,2025-02-24T21:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-384CA365D6C7
+LOG-00087,ORD-00029,,2025-03-01T21:23:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-384CA365D6C7
+LOG-00088,ORD-00030,,2025-02-04T10:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A5A3FBDD1236
+LOG-00089,ORD-00030,,2025-02-04T10:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A5A3FBDD1236
+LOG-00090,ORD-00030,INC-702,2025-02-04T10:15:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-A5A3FBDD1236
+LOG-00091,ORD-00031,,2025-02-15T22:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0617CD204F0E
+LOG-00092,ORD-00031,,2025-02-15T22:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0617CD204F0E
+LOG-00093,ORD-00031,,2025-02-15T22:59:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-0617CD204F0E
+LOG-00094,ORD-00032,,2025-02-21T05:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7ACBA16D9282
+LOG-00095,ORD-00032,,2025-02-21T05:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7ACBA16D9282
+LOG-00096,ORD-00032,,2025-02-26T05:18:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-7ACBA16D9282
+LOG-00097,ORD-00033,,2025-02-24T07:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5A8CB968021C
+LOG-00098,ORD-00033,,2025-02-24T07:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5A8CB968021C
+LOG-00099,ORD-00033,,2025-03-01T07:44:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-5A8CB968021C
+LOG-00100,ORD-00034,,2025-02-21T15:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4DCDCD5CA9A6
+LOG-00101,ORD-00034,,2025-02-21T15:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4DCDCD5CA9A6
+LOG-00102,ORD-00034,,2025-02-21T15:05:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-4DCDCD5CA9A6
+LOG-00103,ORD-00035,,2025-02-15T21:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-05DFADB23759
+LOG-00104,ORD-00035,,2025-02-15T21:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-05DFADB23759
+LOG-00105,ORD-00035,,2025-02-15T21:48:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-05DFADB23759
+LOG-00106,ORD-00036,,2025-02-13T11:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-92B80A4A4870
+LOG-00107,ORD-00036,,2025-02-13T11:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-92B80A4A4870
+LOG-00108,ORD-00036,,2025-02-13T11:17:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-92B80A4A4870
+LOG-00109,ORD-00037,,2025-02-04T10:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FB1FC334C50D
+LOG-00110,ORD-00037,,2025-02-04T10:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FB1FC334C50D
+LOG-00111,ORD-00037,INC-702,2025-02-04T10:15:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-FB1FC334C50D
+LOG-00112,ORD-00038,,2025-03-20T10:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-550AEBBB065A
+LOG-00113,ORD-00038,,2025-03-20T10:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-550AEBBB065A
+LOG-00114,ORD-00038,,2025-03-20T10:33:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-550AEBBB065A
+LOG-00115,ORD-00039,,2025-02-20T22:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1B9ABFEBFE9B
+LOG-00116,ORD-00039,,2025-02-20T22:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1B9ABFEBFE9B
+LOG-00117,ORD-00039,,2025-02-20T22:19:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-1B9ABFEBFE9B
+LOG-00118,ORD-00040,,2025-02-04T10:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AC1F63C2492D
+LOG-00119,ORD-00040,,2025-02-04T10:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AC1F63C2492D
+LOG-00120,ORD-00040,INC-702,2025-02-04T10:11:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-AC1F63C2492D
+LOG-00121,ORD-00041,,2025-03-21T00:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-54948B0C6BDA
+LOG-00122,ORD-00041,,2025-03-21T00:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-54948B0C6BDA
+LOG-00123,ORD-00041,,2025-03-26T00:03:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-54948B0C6BDA
+LOG-00124,ORD-00042,,2025-03-20T08:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-258A9BA45E17
+LOG-00125,ORD-00042,,2025-03-20T08:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-258A9BA45E17
+LOG-00126,ORD-00042,,2025-03-25T08:25:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-258A9BA45E17
+LOG-00127,ORD-00043,,2025-02-24T13:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3E61BD74EEDE
+LOG-00128,ORD-00043,,2025-02-24T13:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3E61BD74EEDE
+LOG-00129,ORD-00043,,2025-02-24T13:47:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-3E61BD74EEDE
+LOG-00130,ORD-00044,,2025-03-16T19:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-691258FCCCF0
+LOG-00131,ORD-00044,,2025-03-16T19:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-691258FCCCF0
+LOG-00132,ORD-00044,,2025-03-16T19:09:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-691258FCCCF0
+LOG-00133,ORD-00045,,2025-03-06T09:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C86DCC9C2822
+LOG-00134,ORD-00045,,2025-03-06T09:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C86DCC9C2822
+LOG-00135,ORD-00045,INC-705,2025-03-06T09:27:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-C86DCC9C2822
+LOG-00136,ORD-00046,,2025-02-13T02:28:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5AE8E8A75ED4
+LOG-00137,ORD-00046,,2025-02-13T02:28:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5AE8E8A75ED4
+LOG-00138,ORD-00046,,2025-02-13T02:31:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-5AE8E8A75ED4
+LOG-00139,ORD-00047,,2025-02-01T09:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-46165DF4BFDE
+LOG-00140,ORD-00047,,2025-02-01T09:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-46165DF4BFDE
+LOG-00141,ORD-00047,INC-701,2025-02-01T09:52:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-46165DF4BFDE
+LOG-00142,ORD-00048,,2025-04-21T21:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-321571BDE891
+LOG-00143,ORD-00048,,2025-04-21T21:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-321571BDE891
+LOG-00144,ORD-00048,,2025-04-21T21:35:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-321571BDE891
+LOG-00145,ORD-00049,,2025-02-16T00:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A280D891E203
+LOG-00146,ORD-00049,,2025-02-16T00:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A280D891E203
+LOG-00147,ORD-00049,,2025-02-21T00:19:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-A280D891E203
+LOG-00148,ORD-00050,,2025-03-21T09:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-233A1E16E7F6
+LOG-00149,ORD-00050,,2025-03-21T09:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-233A1E16E7F6
+LOG-00150,ORD-00050,,2025-03-21T09:27:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-233A1E16E7F6
+LOG-00151,ORD-00051,,2025-03-17T15:55:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0067DB7B51F3
+LOG-00152,ORD-00051,,2025-03-17T15:55:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0067DB7B51F3
+LOG-00153,ORD-00051,,2025-03-22T15:55:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-0067DB7B51F3
+LOG-00154,ORD-00052,,2025-02-13T06:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2FFB12232F24
+LOG-00155,ORD-00052,,2025-02-13T06:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2FFB12232F24
+LOG-00156,ORD-00052,,2025-02-13T06:35:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-2FFB12232F24
+LOG-00157,ORD-00053,,2025-02-23T20:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-41A650F42189
+LOG-00158,ORD-00053,,2025-02-23T20:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-41A650F42189
+LOG-00159,ORD-00053,,2025-02-23T20:23:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-41A650F42189
+LOG-00160,ORD-00054,,2025-02-04T10:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DAE12A3B221D
+LOG-00161,ORD-00054,,2025-02-04T10:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DAE12A3B221D
+LOG-00162,ORD-00054,INC-702,2025-02-04T10:22:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-DAE12A3B221D
+LOG-00163,ORD-00055,,2025-02-18T15:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F7AE0DB579B3
+LOG-00164,ORD-00055,,2025-02-18T15:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F7AE0DB579B3
+LOG-00165,ORD-00055,,2025-02-23T15:22:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-F7AE0DB579B3
+LOG-00166,ORD-00056,,2025-04-23T02:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BC617D26ED57
+LOG-00167,ORD-00056,,2025-04-23T02:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BC617D26ED57
+LOG-00168,ORD-00056,,2025-04-28T02:54:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-BC617D26ED57
+LOG-00169,ORD-00057,,2025-02-23T21:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E96FDA6B7758
+LOG-00170,ORD-00057,,2025-02-23T21:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E96FDA6B7758
+LOG-00171,ORD-00057,,2025-02-28T21:00:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-E96FDA6B7758
+LOG-00172,ORD-00058,,2025-02-23T06:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-92DD1AA0B971
+LOG-00173,ORD-00058,,2025-02-23T06:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-92DD1AA0B971
+LOG-00174,ORD-00058,,2025-02-28T06:23:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-92DD1AA0B971
+LOG-00175,ORD-00059,,2025-02-21T23:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D45A5B97D89C
+LOG-00176,ORD-00059,,2025-02-21T23:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D45A5B97D89C
+LOG-00177,ORD-00059,,2025-02-22T00:00:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-D45A5B97D89C
+LOG-00178,ORD-00060,,2025-03-06T09:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-65E4AA51B2B9
+LOG-00179,ORD-00060,,2025-03-06T09:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-65E4AA51B2B9
+LOG-00180,ORD-00060,INC-705,2025-03-06T09:09:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-65E4AA51B2B9
+LOG-00181,ORD-00061,,2025-02-01T10:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-850511965A41
+LOG-00182,ORD-00061,,2025-02-01T10:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-850511965A41
+LOG-00183,ORD-00061,INC-701,2025-02-01T10:16:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-850511965A41
+LOG-00184,ORD-00062,,2025-02-14T09:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-56A0700B5EB5
+LOG-00185,ORD-00062,,2025-02-14T09:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-56A0700B5EB5
+LOG-00186,ORD-00062,,2025-02-14T09:16:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-56A0700B5EB5
+LOG-00187,ORD-00063,,2025-04-20T10:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D34DE60B6B50
+LOG-00188,ORD-00063,,2025-04-20T10:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D34DE60B6B50
+LOG-00189,ORD-00063,,2025-04-20T10:27:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-D34DE60B6B50
+LOG-00190,ORD-00064,,2025-04-19T03:47:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4DEB8FBFDC01
+LOG-00191,ORD-00064,,2025-04-19T03:47:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4DEB8FBFDC01
+LOG-00192,ORD-00064,,2025-04-24T03:47:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-4DEB8FBFDC01
+LOG-00193,ORD-00065,,2025-04-18T00:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-89788A2941A9
+LOG-00194,ORD-00065,,2025-04-18T00:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-89788A2941A9
+LOG-00195,ORD-00065,,2025-04-18T00:07:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-89788A2941A9
+LOG-00196,ORD-00066,,2025-02-15T00:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-205ED0C9BAD5
+LOG-00197,ORD-00066,,2025-02-15T00:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-205ED0C9BAD5
+LOG-00198,ORD-00066,,2025-02-15T00:45:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-205ED0C9BAD5
+LOG-00199,ORD-00067,,2025-02-04T09:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9C8DC38F9A21
+LOG-00200,ORD-00067,,2025-02-04T09:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9C8DC38F9A21
+LOG-00201,ORD-00067,INC-702,2025-02-04T09:29:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-9C8DC38F9A21
+LOG-00202,ORD-00068,,2025-02-03T09:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-13D10990D9DA
+LOG-00203,ORD-00068,,2025-02-03T09:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-13D10990D9DA
+LOG-00204,ORD-00068,INC-703,2025-02-08T09:32:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-13D10990D9DA
+LOG-00205,ORD-00069,,2025-02-19T12:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EFD4133C7A5F
+LOG-00206,ORD-00069,,2025-02-19T12:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EFD4133C7A5F
+LOG-00207,ORD-00069,,2025-02-19T12:25:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-EFD4133C7A5F
+LOG-00208,ORD-00070,,2025-03-05T09:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-435C2477304E
+LOG-00209,ORD-00070,,2025-03-05T09:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-435C2477304E
+LOG-00210,ORD-00070,INC-706,2025-03-10T09:48:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-435C2477304E
+LOG-00211,ORD-00071,,2025-02-21T22:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-11BF8EC4746B
+LOG-00212,ORD-00071,,2025-02-21T22:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-11BF8EC4746B
+LOG-00213,ORD-00071,,2025-02-26T22:48:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-11BF8EC4746B
+LOG-00214,ORD-00072,,2025-02-24T20:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-441E0BC38988
+LOG-00215,ORD-00072,,2025-02-24T20:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-441E0BC38988
+LOG-00216,ORD-00072,,2025-03-01T20:31:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-441E0BC38988
+LOG-00217,ORD-00073,,2025-02-21T08:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-419D0852666B
+LOG-00218,ORD-00073,,2025-02-21T08:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-419D0852666B
+LOG-00219,ORD-00073,,2025-02-26T08:21:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-419D0852666B
+LOG-00220,ORD-00074,,2025-04-14T23:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-992FDF77BA01
+LOG-00221,ORD-00074,,2025-04-14T23:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-992FDF77BA01
+LOG-00222,ORD-00074,,2025-04-14T23:14:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-992FDF77BA01
+LOG-00223,ORD-00075,,2025-02-15T12:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D4DB369C2BD2
+LOG-00224,ORD-00075,,2025-02-15T12:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D4DB369C2BD2
+LOG-00225,ORD-00075,,2025-02-20T12:11:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-D4DB369C2BD2
+LOG-00226,ORD-00076,,2025-04-20T14:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-65507529A2E8
+LOG-00227,ORD-00076,,2025-04-20T14:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-65507529A2E8
+LOG-00228,ORD-00076,,2025-04-20T14:20:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-65507529A2E8
+LOG-00229,ORD-00077,,2025-02-19T02:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1925A11960A2
+LOG-00230,ORD-00077,,2025-02-19T02:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1925A11960A2
+LOG-00231,ORD-00077,,2025-02-24T02:07:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-1925A11960A2
+LOG-00232,ORD-00078,,2025-03-25T21:37:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7E8B2167E3A5
+LOG-00233,ORD-00078,,2025-03-25T21:37:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7E8B2167E3A5
+LOG-00234,ORD-00078,,2025-03-25T21:40:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-7E8B2167E3A5
+LOG-00235,ORD-00079,,2025-02-16T22:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B4ED01042F92
+LOG-00236,ORD-00079,,2025-02-16T22:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B4ED01042F92
+LOG-00237,ORD-00079,,2025-02-21T22:46:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-B4ED01042F92
+LOG-00238,ORD-00080,,2025-03-26T12:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5340F7892DF6
+LOG-00239,ORD-00080,,2025-03-26T12:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5340F7892DF6
+LOG-00240,ORD-00080,,2025-03-26T12:20:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-5340F7892DF6
+LOG-00241,ORD-00081,,2025-02-23T20:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1E1BD14D3F57
+LOG-00242,ORD-00081,,2025-02-23T20:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1E1BD14D3F57
+LOG-00243,ORD-00081,,2025-02-23T20:09:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-1E1BD14D3F57
+LOG-00244,ORD-00082,,2025-02-24T08:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-751B829A7C21
+LOG-00245,ORD-00082,,2025-02-24T08:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-751B829A7C21
+LOG-00246,ORD-00082,,2025-03-01T08:05:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-751B829A7C21
+LOG-00247,ORD-00083,,2025-03-22T16:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1D3057353619
+LOG-00248,ORD-00083,,2025-03-22T16:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1D3057353619
+LOG-00249,ORD-00083,,2025-03-22T16:28:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-1D3057353619
+LOG-00250,ORD-00084,,2025-02-03T09:47:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-20F353A9429F
+LOG-00251,ORD-00084,,2025-02-03T09:47:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-20F353A9429F
+LOG-00252,ORD-00084,INC-703,2025-02-08T09:47:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-20F353A9429F
+LOG-00253,ORD-00085,,2025-03-18T19:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-163986B053F1
+LOG-00254,ORD-00085,,2025-03-18T19:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-163986B053F1
+LOG-00255,ORD-00085,,2025-03-23T19:19:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-163986B053F1
+LOG-00256,ORD-00086,,2025-02-13T09:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A704153CBADB
+LOG-00257,ORD-00086,,2025-02-13T09:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A704153CBADB
+LOG-00258,ORD-00086,,2025-02-13T09:09:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-A704153CBADB
+LOG-00259,ORD-00087,,2025-03-21T06:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C7C38D592033
+LOG-00260,ORD-00087,,2025-03-21T06:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C7C38D592033
+LOG-00261,ORD-00087,,2025-03-21T06:52:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-C7C38D592033
+LOG-00262,ORD-00088,,2025-02-23T14:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6EEED6AD9222
+LOG-00263,ORD-00088,,2025-02-23T14:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6EEED6AD9222
+LOG-00264,ORD-00088,,2025-02-23T14:30:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-6EEED6AD9222
+LOG-00265,ORD-00089,,2025-02-18T01:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-96144A07C90C
+LOG-00266,ORD-00089,,2025-02-18T01:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-96144A07C90C
+LOG-00267,ORD-00089,,2025-02-18T01:35:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-96144A07C90C
+LOG-00268,ORD-00090,,2025-02-04T09:34:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-95A64D6BDC76
+LOG-00269,ORD-00090,,2025-02-04T09:34:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-95A64D6BDC76
+LOG-00270,ORD-00090,INC-702,2025-02-04T09:37:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-95A64D6BDC76
+LOG-00271,ORD-00091,,2025-02-19T20:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6D32F8DA8AAF
+LOG-00272,ORD-00091,,2025-02-19T20:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6D32F8DA8AAF
+LOG-00273,ORD-00091,,2025-02-19T20:55:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-6D32F8DA8AAF
+LOG-00274,ORD-00092,,2025-02-04T10:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4EDA370EBDFF
+LOG-00275,ORD-00092,,2025-02-04T10:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4EDA370EBDFF
+LOG-00276,ORD-00092,INC-702,2025-02-04T10:22:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-4EDA370EBDFF
+LOG-00277,ORD-00093,,2025-02-01T09:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B0342193BC6F
+LOG-00278,ORD-00093,,2025-02-01T09:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B0342193BC6F
+LOG-00279,ORD-00093,INC-701,2025-02-01T10:01:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-B0342193BC6F
+LOG-00280,ORD-00094,,2025-02-13T17:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6E66B08C76B0
+LOG-00281,ORD-00094,,2025-02-13T17:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6E66B08C76B0
+LOG-00282,ORD-00094,,2025-02-13T17:47:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6E66B08C76B0
+LOG-00283,ORD-00095,,2025-02-19T00:33:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6BA667E023E4
+LOG-00284,ORD-00095,,2025-02-19T00:33:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6BA667E023E4
+LOG-00285,ORD-00095,,2025-02-24T00:33:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-6BA667E023E4
+LOG-00286,ORD-00096,,2025-03-16T11:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A202A195BCB5
+LOG-00287,ORD-00096,,2025-03-16T11:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A202A195BCB5
+LOG-00288,ORD-00096,,2025-03-21T11:59:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-A202A195BCB5
+LOG-00289,ORD-00097,,2025-02-24T18:55:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-811B94ED0FA5
+LOG-00290,ORD-00097,,2025-02-24T18:55:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-811B94ED0FA5
+LOG-00291,ORD-00097,,2025-02-24T18:58:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-811B94ED0FA5
+LOG-00292,ORD-00098,,2025-02-18T02:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7EF01B624A82
+LOG-00293,ORD-00098,,2025-02-18T02:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7EF01B624A82
+LOG-00294,ORD-00098,,2025-02-18T02:45:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-7EF01B624A82
+LOG-00295,ORD-00099,,2025-02-15T16:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-75C7A077A91B
+LOG-00296,ORD-00099,,2025-02-15T16:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-75C7A077A91B
+LOG-00297,ORD-00099,,2025-02-15T16:51:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-75C7A077A91B
+LOG-00298,ORD-00100,,2025-02-13T08:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5E71BE0F3842
+LOG-00299,ORD-00100,,2025-02-13T08:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5E71BE0F3842
+LOG-00300,ORD-00100,,2025-02-13T08:28:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-5E71BE0F3842
+LOG-00301,ORD-00101,,2025-02-23T07:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A33EDD2667F7
+LOG-00302,ORD-00101,,2025-02-23T07:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A33EDD2667F7
+LOG-00303,ORD-00101,,2025-02-23T07:05:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-A33EDD2667F7
+LOG-00304,ORD-00102,,2025-02-20T16:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-60868F9C8EFF
+LOG-00305,ORD-00102,,2025-02-20T16:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-60868F9C8EFF
+LOG-00306,ORD-00102,,2025-02-20T16:19:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-60868F9C8EFF
+LOG-00307,ORD-00103,,2025-02-01T09:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0BD25FFD61F9
+LOG-00308,ORD-00103,,2025-02-01T09:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0BD25FFD61F9
+LOG-00309,ORD-00103,INC-701,2025-02-01T09:59:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-0BD25FFD61F9
+LOG-00310,ORD-00104,,2025-02-20T16:37:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EEA530C55731
+LOG-00311,ORD-00104,,2025-02-20T16:37:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EEA530C55731
+LOG-00312,ORD-00104,,2025-02-25T16:37:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-EEA530C55731
+LOG-00313,ORD-00105,,2025-04-22T01:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-47BD744BA500
+LOG-00314,ORD-00105,,2025-04-22T01:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-47BD744BA500
+LOG-00315,ORD-00105,,2025-04-22T01:06:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-47BD744BA500
+LOG-00316,ORD-00106,,2025-04-17T16:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-276EBDB88415
+LOG-00317,ORD-00106,,2025-04-17T16:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-276EBDB88415
+LOG-00318,ORD-00106,,2025-04-22T16:49:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-276EBDB88415
+LOG-00319,ORD-00107,,2025-02-22T21:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-81EEBC1D1C77
+LOG-00320,ORD-00107,,2025-02-22T21:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-81EEBC1D1C77
+LOG-00321,ORD-00107,,2025-02-22T21:57:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-81EEBC1D1C77
+LOG-00322,ORD-00108,,2025-03-26T09:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-99092024FF5A
+LOG-00323,ORD-00108,,2025-03-26T09:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-99092024FF5A
+LOG-00324,ORD-00108,,2025-03-26T09:28:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-99092024FF5A
+LOG-00325,ORD-00109,,2025-02-01T10:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-49E2D7087812
+LOG-00326,ORD-00109,,2025-02-01T10:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-49E2D7087812
+LOG-00327,ORD-00109,INC-701,2025-02-01T10:13:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-49E2D7087812
+LOG-00328,ORD-00110,,2025-04-02T09:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D160027DACE2
+LOG-00329,ORD-00110,,2025-04-02T09:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D160027DACE2
+LOG-00330,ORD-00110,INC-707,2025-04-02T09:15:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-D160027DACE2
+LOG-00331,ORD-00111,,2025-02-23T15:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6C7999AED7E8
+LOG-00332,ORD-00111,,2025-02-23T15:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6C7999AED7E8
+LOG-00333,ORD-00111,,2025-02-23T15:04:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6C7999AED7E8
+LOG-00334,ORD-00112,,2025-02-18T17:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F71A00BC2460
+LOG-00335,ORD-00112,,2025-02-18T17:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F71A00BC2460
+LOG-00336,ORD-00112,,2025-02-23T17:26:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-F71A00BC2460
+LOG-00337,ORD-00113,,2025-02-20T00:43:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-226A74CEA494
+LOG-00338,ORD-00113,,2025-02-20T00:43:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-226A74CEA494
+LOG-00339,ORD-00113,,2025-02-25T00:43:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-226A74CEA494
+LOG-00340,ORD-00114,,2025-02-23T15:38:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-86900E539F00
+LOG-00341,ORD-00114,,2025-02-23T15:38:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-86900E539F00
+LOG-00342,ORD-00114,,2025-02-23T15:41:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-86900E539F00
+LOG-00343,ORD-00115,,2025-04-14T09:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-061032C9FCBF
+LOG-00344,ORD-00115,,2025-04-14T09:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-061032C9FCBF
+LOG-00345,ORD-00115,,2025-04-19T09:27:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-061032C9FCBF
+LOG-00346,ORD-00116,,2025-02-04T09:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B0E5D0730AC7
+LOG-00347,ORD-00116,,2025-02-04T09:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B0E5D0730AC7
+LOG-00348,ORD-00116,INC-702,2025-02-04T09:07:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-B0E5D0730AC7
+LOG-00349,ORD-00117,,2025-02-14T02:38:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-51708603CCA7
+LOG-00350,ORD-00117,,2025-02-14T02:38:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-51708603CCA7
+LOG-00351,ORD-00117,,2025-02-14T02:41:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-51708603CCA7
+LOG-00352,ORD-00118,,2025-02-16T07:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6BDF74034919
+LOG-00353,ORD-00118,,2025-02-16T07:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6BDF74034919
+LOG-00354,ORD-00118,,2025-02-21T07:16:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-6BDF74034919
+LOG-00355,ORD-00119,,2025-02-15T09:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1C627F2F9552
+LOG-00356,ORD-00119,,2025-02-15T09:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1C627F2F9552
+LOG-00357,ORD-00119,,2025-02-20T09:31:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-1C627F2F9552
+LOG-00358,ORD-00120,,2025-02-21T08:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-27E79722BF1C
+LOG-00359,ORD-00120,,2025-02-21T08:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-27E79722BF1C
+LOG-00360,ORD-00120,,2025-02-21T08:18:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-27E79722BF1C
+LOG-00361,ORD-00121,,2025-02-20T05:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-09F7815240D6
+LOG-00362,ORD-00121,,2025-02-20T05:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-09F7815240D6
+LOG-00363,ORD-00121,,2025-02-20T05:25:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-09F7815240D6
+LOG-00364,ORD-00122,,2025-04-19T18:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-051F1AB7CB31
+LOG-00365,ORD-00122,,2025-04-19T18:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-051F1AB7CB31
+LOG-00366,ORD-00122,,2025-04-19T18:04:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-051F1AB7CB31
+LOG-00367,ORD-00123,,2025-03-05T09:40:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3A8D181B0DB6
+LOG-00368,ORD-00123,,2025-03-05T09:40:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3A8D181B0DB6
+LOG-00369,ORD-00123,INC-706,2025-03-10T09:40:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-3A8D181B0DB6
+LOG-00370,ORD-00124,,2025-02-23T01:35:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-00D0A1661B12
+LOG-00371,ORD-00124,,2025-02-23T01:35:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-00D0A1661B12
+LOG-00372,ORD-00124,,2025-02-23T01:38:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-00D0A1661B12
+LOG-00373,ORD-00125,,2025-02-21T17:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-46E824B131BB
+LOG-00374,ORD-00125,,2025-02-21T17:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-46E824B131BB
+LOG-00375,ORD-00125,,2025-02-26T17:56:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-46E824B131BB
+LOG-00376,ORD-00126,,2025-02-21T00:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-09694148EDA9
+LOG-00377,ORD-00126,,2025-02-21T00:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-09694148EDA9
+LOG-00378,ORD-00126,,2025-02-26T00:30:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-09694148EDA9
+LOG-00379,ORD-00127,,2025-02-24T04:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E6B232524DF7
+LOG-00380,ORD-00127,,2025-02-24T04:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E6B232524DF7
+LOG-00381,ORD-00127,,2025-03-01T04:10:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-E6B232524DF7
+LOG-00382,ORD-00128,,2025-02-21T04:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C0206AE7F50E
+LOG-00383,ORD-00128,,2025-02-21T04:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C0206AE7F50E
+LOG-00384,ORD-00128,,2025-02-21T05:01:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-C0206AE7F50E
+LOG-00385,ORD-00129,,2025-02-03T10:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F1786BE8BE19
+LOG-00386,ORD-00129,,2025-02-03T10:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F1786BE8BE19
+LOG-00387,ORD-00129,INC-703,2025-02-08T10:02:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-F1786BE8BE19
+LOG-00388,ORD-00130,,2025-02-17T06:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A8273C0B3891
+LOG-00389,ORD-00130,,2025-02-17T06:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A8273C0B3891
+LOG-00390,ORD-00130,,2025-02-22T06:58:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-A8273C0B3891
+LOG-00391,ORD-00131,,2025-04-22T07:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-50084A86F105
+LOG-00392,ORD-00131,,2025-04-22T07:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-50084A86F105
+LOG-00393,ORD-00131,,2025-04-22T07:34:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-50084A86F105
+LOG-00394,ORD-00132,,2025-03-20T21:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A1908A78EE63
+LOG-00395,ORD-00132,,2025-03-20T21:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A1908A78EE63
+LOG-00396,ORD-00132,,2025-03-25T21:57:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-A1908A78EE63
+LOG-00397,ORD-00133,,2025-03-24T18:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E15E65D924F5
+LOG-00398,ORD-00133,,2025-03-24T18:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E15E65D924F5
+LOG-00399,ORD-00133,,2025-03-24T18:18:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-E15E65D924F5
+LOG-00400,ORD-00134,,2025-02-14T03:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F83F60BE5C46
+LOG-00401,ORD-00134,,2025-02-14T03:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F83F60BE5C46
+LOG-00402,ORD-00134,,2025-02-19T03:42:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-F83F60BE5C46
+LOG-00403,ORD-00135,,2025-02-23T01:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E0F181D6E630
+LOG-00404,ORD-00135,,2025-02-23T01:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E0F181D6E630
+LOG-00405,ORD-00135,,2025-02-28T01:13:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-E0F181D6E630
+LOG-00406,ORD-00136,,2025-02-13T10:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7B5D6825CEF3
+LOG-00407,ORD-00136,,2025-02-13T10:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7B5D6825CEF3
+LOG-00408,ORD-00136,,2025-02-18T10:54:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-7B5D6825CEF3
+LOG-00409,ORD-00137,,2025-02-20T07:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9D06DA34EBF0
+LOG-00410,ORD-00137,,2025-02-20T07:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9D06DA34EBF0
+LOG-00411,ORD-00137,,2025-02-20T07:55:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-9D06DA34EBF0
+LOG-00412,ORD-00138,,2025-02-23T08:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E0521109F3AA
+LOG-00413,ORD-00138,,2025-02-23T08:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E0521109F3AA
+LOG-00414,ORD-00138,,2025-02-23T08:20:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-E0521109F3AA
+LOG-00415,ORD-00139,,2025-03-18T13:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-97FE1B6299D0
+LOG-00416,ORD-00139,,2025-03-18T13:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-97FE1B6299D0
+LOG-00417,ORD-00139,,2025-03-23T13:01:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-97FE1B6299D0
+LOG-00418,ORD-00140,,2025-02-24T23:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6302C9F0357B
+LOG-00419,ORD-00140,,2025-02-24T23:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6302C9F0357B
+LOG-00420,ORD-00140,,2025-02-24T23:47:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-6302C9F0357B
+LOG-00421,ORD-00141,,2025-03-21T02:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0262B0729957
+LOG-00422,ORD-00141,,2025-03-21T02:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0262B0729957
+LOG-00423,ORD-00141,,2025-03-26T02:17:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-0262B0729957
+LOG-00424,ORD-00142,,2025-02-16T02:51:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8EBCAC7EAC01
+LOG-00425,ORD-00142,,2025-02-16T02:51:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8EBCAC7EAC01
+LOG-00426,ORD-00142,,2025-02-16T02:54:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-8EBCAC7EAC01
+LOG-00427,ORD-00143,,2025-02-01T10:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7C37B4264D5E
+LOG-00428,ORD-00143,,2025-02-01T10:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7C37B4264D5E
+LOG-00429,ORD-00143,INC-701,2025-02-01T10:18:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-7C37B4264D5E
+LOG-00430,ORD-00144,,2025-02-01T09:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-905E25497119
+LOG-00431,ORD-00144,,2025-02-01T09:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-905E25497119
+LOG-00432,ORD-00144,INC-701,2025-02-01T09:09:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-905E25497119
+LOG-00433,ORD-00145,,2025-02-24T15:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8765ACDEB821
+LOG-00434,ORD-00145,,2025-02-24T15:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8765ACDEB821
+LOG-00435,ORD-00145,,2025-02-24T15:05:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-8765ACDEB821
+LOG-00436,ORD-00146,,2025-02-19T17:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4111804B5910
+LOG-00437,ORD-00146,,2025-02-19T17:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4111804B5910
+LOG-00438,ORD-00146,,2025-02-19T17:07:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-4111804B5910
+LOG-00439,ORD-00147,,2025-02-15T12:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-869D5854A130
+LOG-00440,ORD-00147,,2025-02-15T12:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-869D5854A130
+LOG-00441,ORD-00147,,2025-02-20T12:27:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-869D5854A130
+LOG-00442,ORD-00148,,2025-02-15T12:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-682451043AA3
+LOG-00443,ORD-00148,,2025-02-15T12:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-682451043AA3
+LOG-00444,ORD-00148,,2025-02-15T12:52:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-682451043AA3
+LOG-00445,ORD-00149,,2025-04-20T00:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D75DD10ED090
+LOG-00446,ORD-00149,,2025-04-20T00:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D75DD10ED090
+LOG-00447,ORD-00149,,2025-04-25T00:26:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-D75DD10ED090
+LOG-00448,ORD-00150,,2025-02-17T23:33:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BCCA6C2E8735
+LOG-00449,ORD-00150,,2025-02-17T23:33:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BCCA6C2E8735
+LOG-00450,ORD-00150,,2025-02-17T23:36:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-BCCA6C2E8735
+LOG-00451,ORD-00151,,2025-02-16T07:47:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-73C617D553F2
+LOG-00452,ORD-00151,,2025-02-16T07:47:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-73C617D553F2
+LOG-00453,ORD-00151,,2025-02-16T07:50:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-73C617D553F2
+LOG-00454,ORD-00152,,2025-02-20T11:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D1654E65821E
+LOG-00455,ORD-00152,,2025-02-20T11:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D1654E65821E
+LOG-00456,ORD-00152,,2025-02-25T11:53:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-D1654E65821E
+LOG-00457,ORD-00153,,2025-02-18T15:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-65DD048CFB1D
+LOG-00458,ORD-00153,,2025-02-18T15:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-65DD048CFB1D
+LOG-00459,ORD-00153,,2025-02-18T15:53:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-65DD048CFB1D
+LOG-00460,ORD-00154,,2025-02-24T15:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-47985C076AB8
+LOG-00461,ORD-00154,,2025-02-24T15:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-47985C076AB8
+LOG-00462,ORD-00154,,2025-02-24T16:00:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-47985C076AB8
+LOG-00463,ORD-00155,,2025-02-15T02:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-833984B0A33D
+LOG-00464,ORD-00155,,2025-02-15T02:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-833984B0A33D
+LOG-00465,ORD-00155,,2025-02-15T02:48:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-833984B0A33D
+LOG-00466,ORD-00156,,2025-02-17T09:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-41B5C3AC6158
+LOG-00467,ORD-00156,,2025-02-17T09:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-41B5C3AC6158
+LOG-00468,ORD-00156,,2025-02-22T09:05:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-41B5C3AC6158
+LOG-00469,ORD-00157,,2025-02-14T04:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2BB809286507
+LOG-00470,ORD-00157,,2025-02-14T04:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2BB809286507
+LOG-00471,ORD-00157,,2025-02-19T04:53:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-2BB809286507
+LOG-00472,ORD-00158,,2025-02-15T05:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-561ADBD8FEAA
+LOG-00473,ORD-00158,,2025-02-15T05:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-561ADBD8FEAA
+LOG-00474,ORD-00158,,2025-02-15T05:25:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-561ADBD8FEAA
+LOG-00475,ORD-00159,,2025-02-21T05:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E09B3DB9E683
+LOG-00476,ORD-00159,,2025-02-21T05:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E09B3DB9E683
+LOG-00477,ORD-00159,,2025-02-21T05:24:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-E09B3DB9E683
+LOG-00478,ORD-00160,,2025-02-22T15:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C2464E46215E
+LOG-00479,ORD-00160,,2025-02-22T15:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C2464E46215E
+LOG-00480,ORD-00160,,2025-02-22T15:51:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-C2464E46215E
+LOG-00481,ORD-00161,,2025-02-21T09:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9D9611367995
+LOG-00482,ORD-00161,,2025-02-21T09:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9D9611367995
+LOG-00483,ORD-00161,,2025-02-21T09:49:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-9D9611367995
+LOG-00484,ORD-00162,,2025-03-21T02:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-056F06B66682
+LOG-00485,ORD-00162,,2025-03-21T02:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-056F06B66682
+LOG-00486,ORD-00162,,2025-03-26T02:49:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-056F06B66682
+LOG-00487,ORD-00163,,2025-02-04T09:36:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3DAF1676DDAC
+LOG-00488,ORD-00163,,2025-02-04T09:36:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3DAF1676DDAC
+LOG-00489,ORD-00163,INC-702,2025-02-04T09:39:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-3DAF1676DDAC
+LOG-00490,ORD-00164,,2025-02-23T02:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-890B46904935
+LOG-00491,ORD-00164,,2025-02-23T02:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-890B46904935
+LOG-00492,ORD-00164,,2025-02-23T02:15:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-890B46904935
+LOG-00493,ORD-00165,,2025-02-16T20:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0A610D6E6076
+LOG-00494,ORD-00165,,2025-02-16T20:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0A610D6E6076
+LOG-00495,ORD-00165,,2025-02-21T20:30:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-0A610D6E6076
+LOG-00496,ORD-00166,,2025-02-22T09:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CBF7E01ACF8E
+LOG-00497,ORD-00166,,2025-02-22T09:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CBF7E01ACF8E
+LOG-00498,ORD-00166,,2025-02-22T09:27:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-CBF7E01ACF8E
+LOG-00499,ORD-00167,,2025-02-22T14:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-575164B2F4EF
+LOG-00500,ORD-00167,,2025-02-22T14:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-575164B2F4EF
+LOG-00501,ORD-00167,,2025-02-22T14:34:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-575164B2F4EF
+LOG-00502,ORD-00168,,2025-02-15T01:34:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F74F067301A6
+LOG-00503,ORD-00168,,2025-02-15T01:34:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F74F067301A6
+LOG-00504,ORD-00168,,2025-02-15T01:37:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-F74F067301A6
+LOG-00505,ORD-00169,,2025-04-04T09:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EA2A739932E0
+LOG-00506,ORD-00169,,2025-04-04T09:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EA2A739932E0
+LOG-00507,ORD-00169,INC-709,2025-04-09T09:54:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-EA2A739932E0
+LOG-00508,ORD-00170,,2025-02-04T10:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-715E3487689A
+LOG-00509,ORD-00170,,2025-02-04T10:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-715E3487689A
+LOG-00510,ORD-00170,INC-702,2025-02-04T10:03:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-715E3487689A
+LOG-00511,ORD-00171,,2025-02-20T21:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DAF7F1C0579D
+LOG-00512,ORD-00171,,2025-02-20T21:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DAF7F1C0579D
+LOG-00513,ORD-00171,,2025-02-20T21:08:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-DAF7F1C0579D
+LOG-00514,ORD-00172,,2025-03-23T08:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9ACC73C0CE72
+LOG-00515,ORD-00172,,2025-03-23T08:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9ACC73C0CE72
+LOG-00516,ORD-00172,,2025-03-28T08:44:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-9ACC73C0CE72
+LOG-00517,ORD-00173,,2025-02-03T09:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3AE12344AA06
+LOG-00518,ORD-00173,,2025-02-03T09:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3AE12344AA06
+LOG-00519,ORD-00173,INC-703,2025-02-08T09:07:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-3AE12344AA06
+LOG-00520,ORD-00174,,2025-03-05T10:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DCC553A3E119
+LOG-00521,ORD-00174,,2025-03-05T10:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DCC553A3E119
+LOG-00522,ORD-00174,INC-706,2025-03-10T10:06:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-DCC553A3E119
+LOG-00523,ORD-00175,,2025-04-25T23:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FF8806A8F5D0
+LOG-00524,ORD-00175,,2025-04-25T23:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FF8806A8F5D0
+LOG-00525,ORD-00175,,2025-04-25T23:25:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-FF8806A8F5D0
+LOG-00526,ORD-00176,,2025-02-20T01:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C1981EF54819
+LOG-00527,ORD-00176,,2025-02-20T01:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C1981EF54819
+LOG-00528,ORD-00176,,2025-02-20T01:25:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-C1981EF54819
+LOG-00529,ORD-00177,,2025-02-20T19:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0278CE42393D
+LOG-00530,ORD-00177,,2025-02-20T19:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0278CE42393D
+LOG-00531,ORD-00177,,2025-02-20T19:33:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-0278CE42393D
+LOG-00532,ORD-00178,,2025-02-19T06:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-50DB7AC49858
+LOG-00533,ORD-00178,,2025-02-19T06:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-50DB7AC49858
+LOG-00534,ORD-00178,,2025-02-19T06:19:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-50DB7AC49858
+LOG-00535,ORD-00179,,2025-02-23T09:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-79E15B7FDCA1
+LOG-00536,ORD-00179,,2025-02-23T09:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-79E15B7FDCA1
+LOG-00537,ORD-00179,,2025-02-28T09:50:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-79E15B7FDCA1
+LOG-00538,ORD-00180,,2025-02-22T13:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-16DAD1DCF049
+LOG-00539,ORD-00180,,2025-02-22T13:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-16DAD1DCF049
+LOG-00540,ORD-00180,,2025-02-27T13:25:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-16DAD1DCF049
+LOG-00541,ORD-00181,,2025-02-13T05:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-55199808CD87
+LOG-00542,ORD-00181,,2025-02-13T05:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-55199808CD87
+LOG-00543,ORD-00181,,2025-02-13T05:18:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-55199808CD87
+LOG-00544,ORD-00182,,2025-02-13T08:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5CF0C884BECD
+LOG-00545,ORD-00182,,2025-02-13T08:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5CF0C884BECD
+LOG-00546,ORD-00182,,2025-02-18T08:03:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-5CF0C884BECD
+LOG-00547,ORD-00183,,2025-02-18T22:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2DEBD5CC746A
+LOG-00548,ORD-00183,,2025-02-18T22:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2DEBD5CC746A
+LOG-00549,ORD-00183,,2025-02-23T22:06:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-2DEBD5CC746A
+LOG-00550,ORD-00184,,2025-02-15T12:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F31AC657DDD4
+LOG-00551,ORD-00184,,2025-02-15T12:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F31AC657DDD4
+LOG-00552,ORD-00184,,2025-02-20T12:30:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-F31AC657DDD4
+LOG-00553,ORD-00185,,2025-02-17T22:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-83E30D5495B0
+LOG-00554,ORD-00185,,2025-02-17T22:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-83E30D5495B0
+LOG-00555,ORD-00185,,2025-02-22T22:09:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-83E30D5495B0
+LOG-00556,ORD-00186,,2025-02-15T11:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-464C3C6C2942
+LOG-00557,ORD-00186,,2025-02-15T11:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-464C3C6C2942
+LOG-00558,ORD-00186,,2025-02-15T11:12:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-464C3C6C2942
+LOG-00559,ORD-00187,,2025-02-16T15:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C2E24F35216E
+LOG-00560,ORD-00187,,2025-02-16T15:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C2E24F35216E
+LOG-00561,ORD-00187,,2025-02-21T15:17:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-C2E24F35216E
+LOG-00562,ORD-00188,,2025-02-16T09:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8A0B9C09099F
+LOG-00563,ORD-00188,,2025-02-16T09:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8A0B9C09099F
+LOG-00564,ORD-00188,,2025-02-16T09:22:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-8A0B9C09099F
+LOG-00565,ORD-00189,,2025-02-22T18:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0459D1DB101F
+LOG-00566,ORD-00189,,2025-02-22T18:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0459D1DB101F
+LOG-00567,ORD-00189,,2025-02-27T18:27:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-0459D1DB101F
+LOG-00568,ORD-00190,,2025-04-25T05:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5AEAC5868A27
+LOG-00569,ORD-00190,,2025-04-25T05:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5AEAC5868A27
+LOG-00570,ORD-00190,,2025-04-30T05:02:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-5AEAC5868A27
+LOG-00571,ORD-00191,,2025-03-21T23:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B0250C9CA60A
+LOG-00572,ORD-00191,,2025-03-21T23:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B0250C9CA60A
+LOG-00573,ORD-00191,,2025-03-22T00:02:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-B0250C9CA60A
+LOG-00574,ORD-00192,,2025-03-24T12:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4E70B49413D5
+LOG-00575,ORD-00192,,2025-03-24T12:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4E70B49413D5
+LOG-00576,ORD-00192,,2025-03-24T12:27:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-4E70B49413D5
+LOG-00577,ORD-00193,,2025-02-17T05:36:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-62EC3B0A176A
+LOG-00578,ORD-00193,,2025-02-17T05:36:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-62EC3B0A176A
+LOG-00579,ORD-00193,,2025-02-22T05:36:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-62EC3B0A176A
+LOG-00580,ORD-00194,,2025-04-25T16:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-98E82BFEFA48
+LOG-00581,ORD-00194,,2025-04-25T16:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-98E82BFEFA48
+LOG-00582,ORD-00194,,2025-04-25T16:05:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-98E82BFEFA48
+LOG-00583,ORD-00195,,2025-02-16T09:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-30EB64560D83
+LOG-00584,ORD-00195,,2025-02-16T09:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-30EB64560D83
+LOG-00585,ORD-00195,,2025-02-21T09:46:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-30EB64560D83
+LOG-00586,ORD-00196,,2025-02-23T14:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2B6065F28B46
+LOG-00587,ORD-00196,,2025-02-23T14:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2B6065F28B46
+LOG-00588,ORD-00196,,2025-02-28T14:19:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-2B6065F28B46
+LOG-00589,ORD-00197,,2025-02-23T21:41:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DEC1FF6B8BAB
+LOG-00590,ORD-00197,,2025-02-23T21:41:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DEC1FF6B8BAB
+LOG-00591,ORD-00197,,2025-02-23T21:44:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-DEC1FF6B8BAB
+LOG-00592,ORD-00198,,2025-02-17T00:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E4EF87E3E199
+LOG-00593,ORD-00198,,2025-02-17T00:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E4EF87E3E199
+LOG-00594,ORD-00198,,2025-02-17T00:08:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-E4EF87E3E199
+LOG-00595,ORD-00199,,2025-04-14T01:37:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9FD9C79B7583
+LOG-00596,ORD-00199,,2025-04-14T01:37:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9FD9C79B7583
+LOG-00597,ORD-00199,,2025-04-19T01:37:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-9FD9C79B7583
+LOG-00598,ORD-00200,,2025-02-20T16:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AC93A43A8FF4
+LOG-00599,ORD-00200,,2025-02-20T16:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AC93A43A8FF4
+LOG-00600,ORD-00200,,2025-02-20T16:24:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-AC93A43A8FF4
+LOG-00601,ORD-00201,,2025-04-05T10:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D67432801217
+LOG-00602,ORD-00201,,2025-04-05T10:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D67432801217
+LOG-00603,ORD-00201,INC-708,2025-04-05T10:19:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-D67432801217
+LOG-00604,ORD-00202,,2025-02-13T22:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B0F4F59ADD5C
+LOG-00605,ORD-00202,,2025-02-13T22:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B0F4F59ADD5C
+LOG-00606,ORD-00202,,2025-02-13T22:05:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-B0F4F59ADD5C
+LOG-00607,ORD-00203,,2025-02-23T04:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-44DCAAF4F2D2
+LOG-00608,ORD-00203,,2025-02-23T04:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-44DCAAF4F2D2
+LOG-00609,ORD-00203,,2025-02-23T04:14:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-44DCAAF4F2D2
+LOG-00610,ORD-00204,,2025-04-21T15:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EC261A54552D
+LOG-00611,ORD-00204,,2025-04-21T15:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EC261A54552D
+LOG-00612,ORD-00204,,2025-04-21T15:15:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-EC261A54552D
+LOG-00613,ORD-00205,,2025-04-14T05:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6980C2EC3A78
+LOG-00614,ORD-00205,,2025-04-14T05:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6980C2EC3A78
+LOG-00615,ORD-00205,,2025-04-14T05:56:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6980C2EC3A78
+LOG-00616,ORD-00206,,2025-02-22T05:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EF963F2EE1F9
+LOG-00617,ORD-00206,,2025-02-22T05:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EF963F2EE1F9
+LOG-00618,ORD-00206,,2025-02-22T05:16:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-EF963F2EE1F9
+LOG-00619,ORD-00207,,2025-02-17T14:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E9A64931DCBF
+LOG-00620,ORD-00207,,2025-02-17T14:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E9A64931DCBF
+LOG-00621,ORD-00207,,2025-02-22T14:11:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-E9A64931DCBF
+LOG-00622,ORD-00208,,2025-02-24T14:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9051A53D768A
+LOG-00623,ORD-00208,,2025-02-24T14:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9051A53D768A
+LOG-00624,ORD-00208,,2025-02-24T14:06:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-9051A53D768A
+LOG-00625,ORD-00209,,2025-02-22T19:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-621A49213754
+LOG-00626,ORD-00209,,2025-02-22T19:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-621A49213754
+LOG-00627,ORD-00209,,2025-02-22T19:55:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-621A49213754
+LOG-00628,ORD-00210,,2025-02-22T22:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3EDA7DCC3823
+LOG-00629,ORD-00210,,2025-02-22T22:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3EDA7DCC3823
+LOG-00630,ORD-00210,,2025-02-22T23:02:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-3EDA7DCC3823
+LOG-00631,ORD-00211,,2025-02-14T13:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FB1D080003AF
+LOG-00632,ORD-00211,,2025-02-14T13:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FB1D080003AF
+LOG-00633,ORD-00211,,2025-02-19T13:17:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-FB1D080003AF
+LOG-00634,ORD-00212,,2025-03-18T21:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-766F1A28D477
+LOG-00635,ORD-00212,,2025-03-18T21:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-766F1A28D477
+LOG-00636,ORD-00212,,2025-03-18T22:01:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-766F1A28D477
+LOG-00637,ORD-00213,,2025-03-05T09:41:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-223C1CA72FB6
+LOG-00638,ORD-00213,,2025-03-05T09:41:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-223C1CA72FB6
+LOG-00639,ORD-00213,INC-706,2025-03-10T09:41:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-223C1CA72FB6
+LOG-00640,ORD-00214,,2025-04-20T21:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D06DE7F61DB2
+LOG-00641,ORD-00214,,2025-04-20T21:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D06DE7F61DB2
+LOG-00642,ORD-00214,,2025-04-25T21:24:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-D06DE7F61DB2
+LOG-00643,ORD-00215,,2025-03-26T17:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2B8A98455315
+LOG-00644,ORD-00215,,2025-03-26T17:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2B8A98455315
+LOG-00645,ORD-00215,,2025-03-31T17:32:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-2B8A98455315
+LOG-00646,ORD-00216,,2025-02-16T11:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-38E64C082A9F
+LOG-00647,ORD-00216,,2025-02-16T11:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-38E64C082A9F
+LOG-00648,ORD-00216,,2025-02-21T11:25:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-38E64C082A9F
+LOG-00649,ORD-00217,,2025-02-20T06:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-692359DE4FF5
+LOG-00650,ORD-00217,,2025-02-20T06:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-692359DE4FF5
+LOG-00651,ORD-00217,,2025-02-20T06:48:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-692359DE4FF5
+LOG-00652,ORD-00218,,2025-02-17T04:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4EE1F21A6E1C
+LOG-00653,ORD-00218,,2025-02-17T04:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4EE1F21A6E1C
+LOG-00654,ORD-00218,,2025-02-22T04:13:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-4EE1F21A6E1C
+LOG-00655,ORD-00219,,2025-02-18T20:35:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-05E0AAE93C61
+LOG-00656,ORD-00219,,2025-02-18T20:35:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-05E0AAE93C61
+LOG-00657,ORD-00219,,2025-02-18T20:38:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-05E0AAE93C61
+LOG-00658,ORD-00220,,2025-02-13T23:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-44DF5962AEB9
+LOG-00659,ORD-00220,,2025-02-13T23:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-44DF5962AEB9
+LOG-00660,ORD-00220,,2025-02-18T23:46:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-44DF5962AEB9
+LOG-00661,ORD-00221,,2025-03-17T03:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-805E888C906E
+LOG-00662,ORD-00221,,2025-03-17T03:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-805E888C906E
+LOG-00663,ORD-00221,,2025-03-22T03:32:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-805E888C906E
+LOG-00664,ORD-00222,,2025-02-21T20:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C7DCFB955B3A
+LOG-00665,ORD-00222,,2025-02-21T20:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C7DCFB955B3A
+LOG-00666,ORD-00222,,2025-02-26T20:14:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-C7DCFB955B3A
+LOG-00667,ORD-00223,,2025-03-18T11:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-667FD7833F70
+LOG-00668,ORD-00223,,2025-03-18T11:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-667FD7833F70
+LOG-00669,ORD-00223,,2025-03-18T11:07:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-667FD7833F70
+LOG-00670,ORD-00224,,2025-02-21T17:29:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-387A760978F2
+LOG-00671,ORD-00224,,2025-02-21T17:29:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-387A760978F2
+LOG-00672,ORD-00224,,2025-02-26T17:29:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-387A760978F2
+LOG-00673,ORD-00225,,2025-04-20T23:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-713F175042DA
+LOG-00674,ORD-00225,,2025-04-20T23:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-713F175042DA
+LOG-00675,ORD-00225,,2025-04-20T23:07:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-713F175042DA
+LOG-00676,ORD-00226,,2025-02-18T04:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-651F4906867D
+LOG-00677,ORD-00226,,2025-02-18T04:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-651F4906867D
+LOG-00678,ORD-00226,,2025-02-23T04:31:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-651F4906867D
+LOG-00679,ORD-00227,,2025-02-15T03:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D5F91474618E
+LOG-00680,ORD-00227,,2025-02-15T03:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D5F91474618E
+LOG-00681,ORD-00227,,2025-02-15T03:08:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-D5F91474618E
+LOG-00682,ORD-00228,,2025-02-20T15:35:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0410CD3C453B
+LOG-00683,ORD-00228,,2025-02-20T15:35:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0410CD3C453B
+LOG-00684,ORD-00228,,2025-02-25T15:35:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-0410CD3C453B
+LOG-00685,ORD-00229,,2025-02-21T05:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0CF699DC8555
+LOG-00686,ORD-00229,,2025-02-21T05:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0CF699DC8555
+LOG-00687,ORD-00229,,2025-02-21T05:05:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-0CF699DC8555
+LOG-00688,ORD-00230,,2025-03-15T11:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-05611EF77FE0
+LOG-00689,ORD-00230,,2025-03-15T11:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-05611EF77FE0
+LOG-00690,ORD-00230,,2025-03-20T11:31:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-05611EF77FE0
+LOG-00691,ORD-00231,,2025-04-25T22:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9FB98681BAFE
+LOG-00692,ORD-00231,,2025-04-25T22:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9FB98681BAFE
+LOG-00693,ORD-00231,,2025-04-30T22:27:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-9FB98681BAFE
+LOG-00694,ORD-00232,,2025-02-15T14:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-47CA0ED8E3B8
+LOG-00695,ORD-00232,,2025-02-15T14:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-47CA0ED8E3B8
+LOG-00696,ORD-00232,,2025-02-15T14:33:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-47CA0ED8E3B8
+LOG-00697,ORD-00233,,2025-02-16T20:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B27165FE2D81
+LOG-00698,ORD-00233,,2025-02-16T20:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B27165FE2D81
+LOG-00699,ORD-00233,,2025-02-16T20:10:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-B27165FE2D81
+LOG-00700,ORD-00234,,2025-02-01T10:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F655ABFED2EB
+LOG-00701,ORD-00234,,2025-02-01T10:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F655ABFED2EB
+LOG-00702,ORD-00234,INC-701,2025-02-01T10:23:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-F655ABFED2EB
+LOG-00703,ORD-00235,,2025-02-24T18:40:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5029CE65F549
+LOG-00704,ORD-00235,,2025-02-24T18:40:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5029CE65F549
+LOG-00705,ORD-00235,,2025-03-01T18:40:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-5029CE65F549
+LOG-00706,ORD-00236,,2025-02-23T13:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A909EC7D2E77
+LOG-00707,ORD-00236,,2025-02-23T13:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A909EC7D2E77
+LOG-00708,ORD-00236,,2025-02-23T13:35:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-A909EC7D2E77
+LOG-00709,ORD-00237,,2025-02-15T18:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8C622A3BB6F7
+LOG-00710,ORD-00237,,2025-02-15T18:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8C622A3BB6F7
+LOG-00711,ORD-00237,,2025-02-20T18:08:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-8C622A3BB6F7
+LOG-00712,ORD-00238,,2025-02-04T09:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-34ED71783EA4
+LOG-00713,ORD-00238,,2025-02-04T09:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-34ED71783EA4
+LOG-00714,ORD-00238,INC-702,2025-02-04T09:21:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-34ED71783EA4
+LOG-00715,ORD-00239,,2025-02-17T21:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BE90B67109FD
+LOG-00716,ORD-00239,,2025-02-17T21:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BE90B67109FD
+LOG-00717,ORD-00239,,2025-02-17T21:53:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-BE90B67109FD
+LOG-00718,ORD-00240,,2025-02-18T06:33:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8F657F53F6E2
+LOG-00719,ORD-00240,,2025-02-18T06:33:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8F657F53F6E2
+LOG-00720,ORD-00240,,2025-02-18T06:36:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-8F657F53F6E2
+LOG-00721,ORD-00241,,2025-03-18T06:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-32306603DB62
+LOG-00722,ORD-00241,,2025-03-18T06:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-32306603DB62
+LOG-00723,ORD-00241,,2025-03-18T06:17:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-32306603DB62
+LOG-00724,ORD-00242,,2025-02-17T21:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DDFF315B1034
+LOG-00725,ORD-00242,,2025-02-17T21:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DDFF315B1034
+LOG-00726,ORD-00242,,2025-02-17T21:14:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-DDFF315B1034
+LOG-00727,ORD-00243,,2025-02-19T15:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2E184936908C
+LOG-00728,ORD-00243,,2025-02-19T15:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2E184936908C
+LOG-00729,ORD-00243,,2025-02-19T15:49:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-2E184936908C
+LOG-00730,ORD-00244,,2025-02-20T18:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EDB0902A5070
+LOG-00731,ORD-00244,,2025-02-20T18:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EDB0902A5070
+LOG-00732,ORD-00244,,2025-02-25T18:03:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-EDB0902A5070
+LOG-00733,ORD-00245,,2025-03-18T01:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AB664089E264
+LOG-00734,ORD-00245,,2025-03-18T01:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AB664089E264
+LOG-00735,ORD-00245,,2025-03-23T01:32:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-AB664089E264
+LOG-00736,ORD-00246,,2025-02-21T11:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0BFB8A6BAE90
+LOG-00737,ORD-00246,,2025-02-21T11:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0BFB8A6BAE90
+LOG-00738,ORD-00246,,2025-02-21T11:04:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-0BFB8A6BAE90
+LOG-00739,ORD-00247,,2025-02-17T05:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6C909293AC66
+LOG-00740,ORD-00247,,2025-02-17T05:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6C909293AC66
+LOG-00741,ORD-00247,,2025-02-17T05:48:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-6C909293AC66
+LOG-00742,ORD-00248,,2025-02-16T22:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7DEEADA0EC82
+LOG-00743,ORD-00248,,2025-02-16T22:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7DEEADA0EC82
+LOG-00744,ORD-00248,,2025-02-16T22:03:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-7DEEADA0EC82
+LOG-00745,ORD-00249,,2025-02-24T14:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B8318EFB01AA
+LOG-00746,ORD-00249,,2025-02-24T14:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B8318EFB01AA
+LOG-00747,ORD-00249,,2025-03-01T14:46:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-B8318EFB01AA
+LOG-00748,ORD-00250,,2025-02-13T12:51:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8CFA1D8A113E
+LOG-00749,ORD-00250,,2025-02-13T12:51:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8CFA1D8A113E
+LOG-00750,ORD-00250,,2025-02-13T12:54:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-8CFA1D8A113E
+LOG-00751,ORD-00251,,2025-02-19T03:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-53CD55046A2A
+LOG-00752,ORD-00251,,2025-02-19T03:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-53CD55046A2A
+LOG-00753,ORD-00251,,2025-02-24T03:16:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-53CD55046A2A
+LOG-00754,ORD-00252,,2025-03-19T14:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CF00599BAF9C
+LOG-00755,ORD-00252,,2025-03-19T14:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CF00599BAF9C
+LOG-00756,ORD-00252,,2025-03-19T14:52:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-CF00599BAF9C
+LOG-00757,ORD-00253,,2025-02-22T11:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-93E1F3C73277
+LOG-00758,ORD-00253,,2025-02-22T11:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-93E1F3C73277
+LOG-00759,ORD-00253,,2025-02-22T11:47:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-93E1F3C73277
+LOG-00760,ORD-00254,,2025-02-17T10:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0673882701D0
+LOG-00761,ORD-00254,,2025-02-17T10:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0673882701D0
+LOG-00762,ORD-00254,,2025-02-17T10:27:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-0673882701D0
+LOG-00763,ORD-00255,,2025-02-20T00:55:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D5B6FC03CD70
+LOG-00764,ORD-00255,,2025-02-20T00:55:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D5B6FC03CD70
+LOG-00765,ORD-00255,,2025-02-25T00:55:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-D5B6FC03CD70
+LOG-00766,ORD-00256,,2025-02-03T09:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1023FA04A9B1
+LOG-00767,ORD-00256,,2025-02-03T09:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1023FA04A9B1
+LOG-00768,ORD-00256,INC-703,2025-02-08T09:45:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-1023FA04A9B1
+LOG-00769,ORD-00257,,2025-03-22T21:37:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7A00921902DD
+LOG-00770,ORD-00257,,2025-03-22T21:37:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7A00921902DD
+LOG-00771,ORD-00257,,2025-03-27T21:37:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-7A00921902DD
+LOG-00772,ORD-00258,,2025-04-05T10:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0DCE9FE67586
+LOG-00773,ORD-00258,,2025-04-05T10:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0DCE9FE67586
+LOG-00774,ORD-00258,INC-708,2025-04-05T10:11:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-0DCE9FE67586
+LOG-00775,ORD-00259,,2025-02-13T15:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-96E0DC07A390
+LOG-00776,ORD-00259,,2025-02-13T15:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-96E0DC07A390
+LOG-00777,ORD-00259,,2025-02-13T15:25:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-96E0DC07A390
+LOG-00778,ORD-00260,,2025-02-17T09:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9023E6BFC942
+LOG-00779,ORD-00260,,2025-02-17T09:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9023E6BFC942
+LOG-00780,ORD-00260,,2025-02-22T09:23:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-9023E6BFC942
+LOG-00781,ORD-00261,,2025-02-17T18:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5E9AEFC0EE60
+LOG-00782,ORD-00261,,2025-02-17T18:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5E9AEFC0EE60
+LOG-00783,ORD-00261,,2025-02-22T18:09:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-5E9AEFC0EE60
+LOG-00784,ORD-00262,,2025-02-24T05:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9473F63C52DF
+LOG-00785,ORD-00262,,2025-02-24T05:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9473F63C52DF
+LOG-00786,ORD-00262,,2025-02-24T05:29:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-9473F63C52DF
+LOG-00787,ORD-00263,,2025-02-18T19:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F64BD89F9AAD
+LOG-00788,ORD-00263,,2025-02-18T19:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F64BD89F9AAD
+LOG-00789,ORD-00263,,2025-02-23T19:03:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-F64BD89F9AAD
+LOG-00790,ORD-00264,,2025-03-16T10:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B0B68C59612D
+LOG-00791,ORD-00264,,2025-03-16T10:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B0B68C59612D
+LOG-00792,ORD-00264,,2025-03-16T10:16:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-B0B68C59612D
+LOG-00793,ORD-00265,,2025-02-03T09:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-66D5992B57ED
+LOG-00794,ORD-00265,,2025-02-03T09:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-66D5992B57ED
+LOG-00795,ORD-00265,INC-703,2025-02-08T09:11:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-66D5992B57ED
+LOG-00796,ORD-00266,,2025-02-03T10:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-382ECD46DDE3
+LOG-00797,ORD-00266,,2025-02-03T10:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-382ECD46DDE3
+LOG-00798,ORD-00266,INC-703,2025-02-08T10:01:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-382ECD46DDE3
+LOG-00799,ORD-00267,,2025-02-24T23:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-616E80F7E723
+LOG-00800,ORD-00267,,2025-02-24T23:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-616E80F7E723
+LOG-00801,ORD-00267,,2025-03-01T23:10:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-616E80F7E723
+LOG-00802,ORD-00268,,2025-02-01T09:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C9E8F1F50BA2
+LOG-00803,ORD-00268,,2025-02-01T09:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C9E8F1F50BA2
+LOG-00804,ORD-00268,INC-701,2025-02-01T09:23:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-C9E8F1F50BA2
+LOG-00805,ORD-00269,,2025-02-01T09:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-47C1091AF022
+LOG-00806,ORD-00269,,2025-02-01T09:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-47C1091AF022
+LOG-00807,ORD-00269,INC-701,2025-02-01T09:19:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-47C1091AF022
+LOG-00808,ORD-00270,,2025-02-03T10:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CF6EF3DF8C5D
+LOG-00809,ORD-00270,,2025-02-03T10:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CF6EF3DF8C5D
+LOG-00810,ORD-00270,INC-703,2025-02-08T10:07:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-CF6EF3DF8C5D
+LOG-00811,ORD-00271,,2025-02-15T23:30:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-17A4105D878E
+LOG-00812,ORD-00271,,2025-02-15T23:30:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-17A4105D878E
+LOG-00813,ORD-00271,,2025-02-15T23:33:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-17A4105D878E
+LOG-00814,ORD-00272,,2025-04-23T08:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-567776D4563E
+LOG-00815,ORD-00272,,2025-04-23T08:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-567776D4563E
+LOG-00816,ORD-00272,,2025-04-23T08:06:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-567776D4563E
+LOG-00817,ORD-00273,,2025-02-19T21:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D4F4DA99F9BD
+LOG-00818,ORD-00273,,2025-02-19T21:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D4F4DA99F9BD
+LOG-00819,ORD-00273,,2025-02-19T21:51:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-D4F4DA99F9BD
+LOG-00820,ORD-00274,,2025-02-13T20:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9488BEE691DA
+LOG-00821,ORD-00274,,2025-02-13T20:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9488BEE691DA
+LOG-00822,ORD-00274,,2025-02-13T20:23:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-9488BEE691DA
+LOG-00823,ORD-00275,,2025-02-04T09:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C37C0EFEAC32
+LOG-00824,ORD-00275,,2025-02-04T09:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C37C0EFEAC32
+LOG-00825,ORD-00275,INC-702,2025-02-04T09:14:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-C37C0EFEAC32
+LOG-00826,ORD-00276,,2025-04-02T09:47:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FAD2452C21A0
+LOG-00827,ORD-00276,,2025-04-02T09:47:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FAD2452C21A0
+LOG-00828,ORD-00276,INC-707,2025-04-02T09:50:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-FAD2452C21A0
+LOG-00829,ORD-00277,,2025-02-17T22:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C159B2556743
+LOG-00830,ORD-00277,,2025-02-17T22:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C159B2556743
+LOG-00831,ORD-00277,,2025-02-17T22:56:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-C159B2556743
+LOG-00832,ORD-00278,,2025-02-01T09:51:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FEA693CF437A
+LOG-00833,ORD-00278,,2025-02-01T09:51:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FEA693CF437A
+LOG-00834,ORD-00278,INC-701,2025-02-01T09:54:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-FEA693CF437A
+LOG-00835,ORD-00279,,2025-02-20T12:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F42EDD0DC5CC
+LOG-00836,ORD-00279,,2025-02-20T12:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F42EDD0DC5CC
+LOG-00837,ORD-00279,,2025-02-25T12:02:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-F42EDD0DC5CC
+LOG-00838,ORD-00280,,2025-02-21T15:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C539B62468B7
+LOG-00839,ORD-00280,,2025-02-21T15:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C539B62468B7
+LOG-00840,ORD-00280,,2025-02-26T15:08:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-C539B62468B7
+LOG-00841,ORD-00281,,2025-04-25T02:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0165C4E9C6BE
+LOG-00842,ORD-00281,,2025-04-25T02:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0165C4E9C6BE
+LOG-00843,ORD-00281,,2025-04-30T02:52:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-0165C4E9C6BE
+LOG-00844,ORD-00282,,2025-02-13T22:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FAC2CAE4EF2D
+LOG-00845,ORD-00282,,2025-02-13T22:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FAC2CAE4EF2D
+LOG-00846,ORD-00282,,2025-02-13T23:01:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-FAC2CAE4EF2D
+LOG-00847,ORD-00283,,2025-03-21T08:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3731AFC88840
+LOG-00848,ORD-00283,,2025-03-21T08:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3731AFC88840
+LOG-00849,ORD-00283,,2025-03-21T09:02:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-3731AFC88840
+LOG-00850,ORD-00284,,2025-02-18T18:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-457F8EC94938
+LOG-00851,ORD-00284,,2025-02-18T18:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-457F8EC94938
+LOG-00852,ORD-00284,,2025-02-23T18:15:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-457F8EC94938
+LOG-00853,ORD-00285,,2025-02-15T03:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-44F6675F3638
+LOG-00854,ORD-00285,,2025-02-15T03:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-44F6675F3638
+LOG-00855,ORD-00285,,2025-02-20T03:23:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-44F6675F3638
+LOG-00856,ORD-00286,,2025-02-03T09:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-745E59CDDD4C
+LOG-00857,ORD-00286,,2025-02-03T09:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-745E59CDDD4C
+LOG-00858,ORD-00286,INC-703,2025-02-08T09:27:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-745E59CDDD4C
+LOG-00859,ORD-00287,,2025-02-23T11:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-050EADA0397C
+LOG-00860,ORD-00287,,2025-02-23T11:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-050EADA0397C
+LOG-00861,ORD-00287,,2025-02-23T11:30:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-050EADA0397C
+LOG-00862,ORD-00288,,2025-02-14T08:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C099D0EACBAC
+LOG-00863,ORD-00288,,2025-02-14T08:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C099D0EACBAC
+LOG-00864,ORD-00288,,2025-02-19T08:56:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-C099D0EACBAC
+LOG-00865,ORD-00289,,2025-04-16T13:41:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C5D1C1311A26
+LOG-00866,ORD-00289,,2025-04-16T13:41:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C5D1C1311A26
+LOG-00867,ORD-00289,,2025-04-16T13:44:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-C5D1C1311A26
+LOG-00868,ORD-00290,,2025-02-15T01:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AA1122598FFA
+LOG-00869,ORD-00290,,2025-02-15T01:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AA1122598FFA
+LOG-00870,ORD-00290,,2025-02-15T01:59:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-AA1122598FFA
+LOG-00871,ORD-00291,,2025-02-17T08:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-38C9335F38BC
+LOG-00872,ORD-00291,,2025-02-17T08:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-38C9335F38BC
+LOG-00873,ORD-00291,,2025-02-22T08:31:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-38C9335F38BC
+LOG-00874,ORD-00292,,2025-02-14T19:55:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D83E3532313E
+LOG-00875,ORD-00292,,2025-02-14T19:55:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D83E3532313E
+LOG-00876,ORD-00292,,2025-02-14T19:58:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-D83E3532313E
+LOG-00877,ORD-00293,,2025-02-03T09:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8C5E83559412
+LOG-00878,ORD-00293,,2025-02-03T09:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8C5E83559412
+LOG-00879,ORD-00293,INC-703,2025-02-08T09:17:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-8C5E83559412
+LOG-00880,ORD-00294,,2025-04-14T11:24:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-91CCD17F37A6
+LOG-00881,ORD-00294,,2025-04-14T11:24:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-91CCD17F37A6
+LOG-00882,ORD-00294,,2025-04-14T11:27:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-91CCD17F37A6
+LOG-00883,ORD-00295,,2025-02-22T08:40:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-935B58606E87
+LOG-00884,ORD-00295,,2025-02-22T08:40:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-935B58606E87
+LOG-00885,ORD-00295,,2025-02-22T08:43:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-935B58606E87
+LOG-00886,ORD-00296,,2025-02-14T17:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1450106B4B14
+LOG-00887,ORD-00296,,2025-02-14T17:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1450106B4B14
+LOG-00888,ORD-00296,,2025-02-19T17:54:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-1450106B4B14
+LOG-00889,ORD-00297,,2025-02-17T19:01:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0403A89123A1
+LOG-00890,ORD-00297,,2025-02-17T19:01:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0403A89123A1
+LOG-00891,ORD-00297,,2025-02-17T19:04:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-0403A89123A1
+LOG-00892,ORD-00298,,2025-02-19T10:39:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BC980C286DA2
+LOG-00893,ORD-00298,,2025-02-19T10:39:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BC980C286DA2
+LOG-00894,ORD-00298,,2025-02-19T10:42:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-BC980C286DA2
+LOG-00895,ORD-00299,,2025-04-17T04:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8F70D1BA9470
+LOG-00896,ORD-00299,,2025-04-17T04:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8F70D1BA9470
+LOG-00897,ORD-00299,,2025-04-22T04:19:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-8F70D1BA9470
+LOG-00898,ORD-00300,,2025-02-17T04:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7B307CA1EE13
+LOG-00899,ORD-00300,,2025-02-17T04:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7B307CA1EE13
+LOG-00900,ORD-00300,,2025-02-22T04:15:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-7B307CA1EE13
+LOG-00901,ORD-00301,,2025-03-17T08:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AC6BEF4CC881
+LOG-00902,ORD-00301,,2025-03-17T08:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AC6BEF4CC881
+LOG-00903,ORD-00301,,2025-03-17T08:10:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-AC6BEF4CC881
+LOG-00904,ORD-00302,,2025-03-17T21:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D7372D8FB41C
+LOG-00905,ORD-00302,,2025-03-17T21:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D7372D8FB41C
+LOG-00906,ORD-00302,,2025-03-17T21:15:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-D7372D8FB41C
+LOG-00907,ORD-00303,,2025-04-19T10:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AACCE5EEEB45
+LOG-00908,ORD-00303,,2025-04-19T10:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AACCE5EEEB45
+LOG-00909,ORD-00303,,2025-04-24T10:03:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-AACCE5EEEB45
+LOG-00910,ORD-00304,,2025-03-20T03:35:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1CF5CDE1C9DC
+LOG-00911,ORD-00304,,2025-03-20T03:35:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1CF5CDE1C9DC
+LOG-00912,ORD-00304,,2025-03-20T03:38:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-1CF5CDE1C9DC
+LOG-00913,ORD-00305,,2025-02-20T08:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AAE278395549
+LOG-00914,ORD-00305,,2025-02-20T08:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AAE278395549
+LOG-00915,ORD-00305,,2025-02-20T08:19:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-AAE278395549
+LOG-00916,ORD-00306,,2025-02-01T10:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-77874F86638F
+LOG-00917,ORD-00306,,2025-02-01T10:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-77874F86638F
+LOG-00918,ORD-00306,INC-701,2025-02-01T10:12:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-77874F86638F
+LOG-00919,ORD-00307,,2025-03-03T09:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-001A95450AC8
+LOG-00920,ORD-00307,,2025-03-03T09:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-001A95450AC8
+LOG-00921,ORD-00307,INC-704,2025-03-03T09:25:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-001A95450AC8
+LOG-00922,ORD-00308,,2025-04-23T01:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E77E6EE8355C
+LOG-00923,ORD-00308,,2025-04-23T01:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E77E6EE8355C
+LOG-00924,ORD-00308,,2025-04-23T01:35:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-E77E6EE8355C
+LOG-00925,ORD-00309,,2025-03-19T09:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-27F4A284E6B9
+LOG-00926,ORD-00309,,2025-03-19T09:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-27F4A284E6B9
+LOG-00927,ORD-00309,,2025-03-24T09:11:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-27F4A284E6B9
+LOG-00928,ORD-00310,,2025-02-23T22:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-028793DF64F2
+LOG-00929,ORD-00310,,2025-02-23T22:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-028793DF64F2
+LOG-00930,ORD-00310,,2025-02-28T22:08:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-028793DF64F2
+LOG-00931,ORD-00311,,2025-04-15T02:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-202880EC2509
+LOG-00932,ORD-00311,,2025-04-15T02:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-202880EC2509
+LOG-00933,ORD-00311,,2025-04-15T02:30:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-202880EC2509
+LOG-00934,ORD-00312,,2025-02-14T11:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CF349EDEA71E
+LOG-00935,ORD-00312,,2025-02-14T11:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CF349EDEA71E
+LOG-00936,ORD-00312,,2025-02-14T11:34:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-CF349EDEA71E
+LOG-00937,ORD-00313,,2025-02-23T13:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6A74CC16F83C
+LOG-00938,ORD-00313,,2025-02-23T13:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6A74CC16F83C
+LOG-00939,ORD-00313,,2025-02-23T13:24:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6A74CC16F83C
+LOG-00940,ORD-00314,,2025-02-22T03:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B63008C7EEB1
+LOG-00941,ORD-00314,,2025-02-22T03:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B63008C7EEB1
+LOG-00942,ORD-00314,,2025-02-22T03:52:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-B63008C7EEB1
+LOG-00943,ORD-00315,,2025-02-19T21:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C1A017C49EF4
+LOG-00944,ORD-00315,,2025-02-19T21:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C1A017C49EF4
+LOG-00945,ORD-00315,,2025-02-24T21:07:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-C1A017C49EF4
+LOG-00946,ORD-00316,,2025-02-16T21:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FB6001204780
+LOG-00947,ORD-00316,,2025-02-16T21:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FB6001204780
+LOG-00948,ORD-00316,,2025-02-21T21:06:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-FB6001204780
+LOG-00949,ORD-00317,,2025-04-23T23:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9714DF3E2184
+LOG-00950,ORD-00317,,2025-04-23T23:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9714DF3E2184
+LOG-00951,ORD-00317,,2025-04-23T23:23:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-9714DF3E2184
+LOG-00952,ORD-00318,,2025-02-19T23:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8596101C33ED
+LOG-00953,ORD-00318,,2025-02-19T23:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8596101C33ED
+LOG-00954,ORD-00318,,2025-02-24T23:16:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-8596101C33ED
+LOG-00955,ORD-00319,,2025-02-15T07:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-56F6B5BAFC6E
+LOG-00956,ORD-00319,,2025-02-15T07:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-56F6B5BAFC6E
+LOG-00957,ORD-00319,,2025-02-15T07:56:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-56F6B5BAFC6E
+LOG-00958,ORD-00320,,2025-04-02T09:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-123ABBB5986F
+LOG-00959,ORD-00320,,2025-04-02T09:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-123ABBB5986F
+LOG-00960,ORD-00320,INC-707,2025-04-02T09:12:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-123ABBB5986F
+LOG-00961,ORD-00321,,2025-02-17T22:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-09605CA5489C
+LOG-00962,ORD-00321,,2025-02-17T22:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-09605CA5489C
+LOG-00963,ORD-00321,,2025-02-22T22:02:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-09605CA5489C
+LOG-00964,ORD-00322,,2025-02-24T00:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-57A3CAB92A05
+LOG-00965,ORD-00322,,2025-02-24T00:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-57A3CAB92A05
+LOG-00966,ORD-00322,,2025-03-01T00:15:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-57A3CAB92A05
+LOG-00967,ORD-00323,,2025-02-14T06:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-21F4859AEBB4
+LOG-00968,ORD-00323,,2025-02-14T06:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-21F4859AEBB4
+LOG-00969,ORD-00323,,2025-02-19T06:32:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-21F4859AEBB4
+LOG-00970,ORD-00324,,2025-02-14T17:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4D9C1767F0FD
+LOG-00971,ORD-00324,,2025-02-14T17:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4D9C1767F0FD
+LOG-00972,ORD-00324,,2025-02-19T17:15:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-4D9C1767F0FD
+LOG-00973,ORD-00325,,2025-02-18T13:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F387C31642B8
+LOG-00974,ORD-00325,,2025-02-18T13:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F387C31642B8
+LOG-00975,ORD-00325,,2025-02-18T13:57:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-F387C31642B8
+LOG-00976,ORD-00326,,2025-02-24T18:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FC011902879D
+LOG-00977,ORD-00326,,2025-02-24T18:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FC011902879D
+LOG-00978,ORD-00326,,2025-02-24T18:57:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-FC011902879D
+LOG-00979,ORD-00327,,2025-02-18T12:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6414CA356AE8
+LOG-00980,ORD-00327,,2025-02-18T12:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6414CA356AE8
+LOG-00981,ORD-00327,,2025-02-18T12:24:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6414CA356AE8
+LOG-00982,ORD-00328,,2025-02-17T08:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6D06625AA57F
+LOG-00983,ORD-00328,,2025-02-17T08:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6D06625AA57F
+LOG-00984,ORD-00328,,2025-02-17T08:15:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6D06625AA57F
+LOG-00985,ORD-00329,,2025-02-01T09:03:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1C2BEE16C766
+LOG-00986,ORD-00329,,2025-02-01T09:03:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1C2BEE16C766
+LOG-00987,ORD-00329,INC-701,2025-02-01T09:06:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-1C2BEE16C766
+LOG-00988,ORD-00330,,2025-02-03T10:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4BC39E64E7C2
+LOG-00989,ORD-00330,,2025-02-03T10:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4BC39E64E7C2
+LOG-00990,ORD-00330,INC-703,2025-02-08T10:13:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-4BC39E64E7C2
+LOG-00991,ORD-00331,,2025-03-15T09:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1342435E4821
+LOG-00992,ORD-00331,,2025-03-15T09:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1342435E4821
+LOG-00993,ORD-00331,,2025-03-15T09:48:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-1342435E4821
+LOG-00994,ORD-00332,,2025-02-16T11:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1BD536E480B9
+LOG-00995,ORD-00332,,2025-02-16T11:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1BD536E480B9
+LOG-00996,ORD-00332,,2025-02-16T12:00:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-1BD536E480B9
+LOG-00997,ORD-00333,,2025-04-25T23:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-01EB2A451A06
+LOG-00998,ORD-00333,,2025-04-25T23:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-01EB2A451A06
+LOG-00999,ORD-00333,,2025-04-30T23:44:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-01EB2A451A06
+LOG-01000,ORD-00334,,2025-04-22T19:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BF642FB34AE6
+LOG-01001,ORD-00334,,2025-04-22T19:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BF642FB34AE6
+LOG-01002,ORD-00334,,2025-04-22T19:29:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-BF642FB34AE6
+LOG-01003,ORD-00335,,2025-02-19T20:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F40CEAF61C02
+LOG-01004,ORD-00335,,2025-02-19T20:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F40CEAF61C02
+LOG-01005,ORD-00335,,2025-02-19T20:13:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-F40CEAF61C02
+LOG-01006,ORD-00336,,2025-04-15T23:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F2959DAEA37E
+LOG-01007,ORD-00336,,2025-04-15T23:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F2959DAEA37E
+LOG-01008,ORD-00336,,2025-04-20T23:27:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-F2959DAEA37E
+LOG-01009,ORD-00337,,2025-02-03T10:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FBE23565A9D8
+LOG-01010,ORD-00337,,2025-02-03T10:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FBE23565A9D8
+LOG-01011,ORD-00337,INC-703,2025-02-08T10:10:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-FBE23565A9D8
+LOG-01012,ORD-00338,,2025-02-18T03:38:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-90DAAD01C210
+LOG-01013,ORD-00338,,2025-02-18T03:38:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-90DAAD01C210
+LOG-01014,ORD-00338,,2025-02-18T03:41:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-90DAAD01C210
+LOG-01015,ORD-00339,,2025-02-24T19:35:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5A09EFA0646E
+LOG-01016,ORD-00339,,2025-02-24T19:35:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5A09EFA0646E
+LOG-01017,ORD-00339,,2025-03-01T19:35:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-5A09EFA0646E
+LOG-01018,ORD-00340,,2025-02-18T12:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5A788776C6EA
+LOG-01019,ORD-00340,,2025-02-18T12:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5A788776C6EA
+LOG-01020,ORD-00340,,2025-02-18T12:09:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-5A788776C6EA
+LOG-01021,ORD-00341,,2025-02-16T12:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CF62A44213D2
+LOG-01022,ORD-00341,,2025-02-16T12:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CF62A44213D2
+LOG-01023,ORD-00341,,2025-02-21T12:57:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-CF62A44213D2
+LOG-01024,ORD-00342,,2025-02-17T14:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F51029C583D9
+LOG-01025,ORD-00342,,2025-02-17T14:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F51029C583D9
+LOG-01026,ORD-00342,,2025-02-17T14:53:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-F51029C583D9
+LOG-01027,ORD-00343,,2025-02-01T09:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-47AEADBDD688
+LOG-01028,ORD-00343,,2025-02-01T09:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-47AEADBDD688
+LOG-01029,ORD-00343,INC-701,2025-02-01T10:01:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-47AEADBDD688
+LOG-01030,ORD-00344,,2025-02-20T16:11:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CAF0FEDC716B
+LOG-01031,ORD-00344,,2025-02-20T16:11:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CAF0FEDC716B
+LOG-01032,ORD-00344,,2025-02-25T16:11:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-CAF0FEDC716B
+LOG-01033,ORD-00345,,2025-02-22T21:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EBEEE00CCD9A
+LOG-01034,ORD-00345,,2025-02-22T21:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EBEEE00CCD9A
+LOG-01035,ORD-00345,,2025-02-27T21:57:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-EBEEE00CCD9A
+LOG-01036,ORD-00346,,2025-02-14T03:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-50C6364611A9
+LOG-01037,ORD-00346,,2025-02-14T03:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-50C6364611A9
+LOG-01038,ORD-00346,,2025-02-14T04:01:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-50C6364611A9
+LOG-01039,ORD-00347,,2025-02-20T03:43:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6CEAB50ECC84
+LOG-01040,ORD-00347,,2025-02-20T03:43:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6CEAB50ECC84
+LOG-01041,ORD-00347,,2025-02-20T03:46:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-6CEAB50ECC84
+LOG-01042,ORD-00348,,2025-02-17T00:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4F9D0E14FC66
+LOG-01043,ORD-00348,,2025-02-17T00:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4F9D0E14FC66
+LOG-01044,ORD-00348,,2025-02-17T00:07:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-4F9D0E14FC66
+LOG-01045,ORD-00349,,2025-02-13T19:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A7BDA389AEB2
+LOG-01046,ORD-00349,,2025-02-13T19:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A7BDA389AEB2
+LOG-01047,ORD-00349,,2025-02-13T19:26:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-A7BDA389AEB2
+LOG-01048,ORD-00350,,2025-04-25T01:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-900BF34B799C
+LOG-01049,ORD-00350,,2025-04-25T01:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-900BF34B799C
+LOG-01050,ORD-00350,,2025-04-25T01:24:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-900BF34B799C
+LOG-01051,ORD-00351,,2025-02-22T05:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B22378B07120
+LOG-01052,ORD-00351,,2025-02-22T05:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B22378B07120
+LOG-01053,ORD-00351,,2025-02-27T05:48:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-B22378B07120
+LOG-01054,ORD-00352,,2025-02-03T09:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E030BE08E759
+LOG-01055,ORD-00352,,2025-02-03T09:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E030BE08E759
+LOG-01056,ORD-00352,INC-703,2025-02-08T09:09:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-E030BE08E759
+LOG-01057,ORD-00353,,2025-02-24T06:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4AC4B1EA9D46
+LOG-01058,ORD-00353,,2025-02-24T06:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4AC4B1EA9D46
+LOG-01059,ORD-00353,,2025-03-01T06:07:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-4AC4B1EA9D46
+LOG-01060,ORD-00354,,2025-03-17T04:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-68CAEB50AEF9
+LOG-01061,ORD-00354,,2025-03-17T04:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-68CAEB50AEF9
+LOG-01062,ORD-00354,,2025-03-22T04:31:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-68CAEB50AEF9
+LOG-01063,ORD-00355,,2025-04-19T23:40:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-36812B0455B2
+LOG-01064,ORD-00355,,2025-04-19T23:40:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-36812B0455B2
+LOG-01065,ORD-00355,,2025-04-19T23:43:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-36812B0455B2
+LOG-01066,ORD-00356,,2025-03-25T23:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7CC51FAA0E98
+LOG-01067,ORD-00356,,2025-03-25T23:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7CC51FAA0E98
+LOG-01068,ORD-00356,,2025-03-25T23:29:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-7CC51FAA0E98
+LOG-01069,ORD-00357,,2025-03-15T18:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A2BB8386DE66
+LOG-01070,ORD-00357,,2025-03-15T18:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A2BB8386DE66
+LOG-01071,ORD-00357,,2025-03-20T18:57:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-A2BB8386DE66
+LOG-01072,ORD-00358,,2025-02-04T10:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-87BB1228FC9F
+LOG-01073,ORD-00358,,2025-02-04T10:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-87BB1228FC9F
+LOG-01074,ORD-00358,INC-702,2025-02-04T10:11:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-87BB1228FC9F
+LOG-01075,ORD-00359,,2025-02-17T14:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FF1BD39A3581
+LOG-01076,ORD-00359,,2025-02-17T14:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FF1BD39A3581
+LOG-01077,ORD-00359,,2025-02-17T14:26:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-FF1BD39A3581
+LOG-01078,ORD-00360,,2025-02-19T20:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C32AAECD836D
+LOG-01079,ORD-00360,,2025-02-19T20:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C32AAECD836D
+LOG-01080,ORD-00360,,2025-02-19T20:18:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-C32AAECD836D
+LOG-01081,ORD-00361,,2025-02-19T05:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F1267025423B
+LOG-01082,ORD-00361,,2025-02-19T05:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F1267025423B
+LOG-01083,ORD-00361,,2025-02-19T05:45:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-F1267025423B
+LOG-01084,ORD-00362,,2025-02-22T23:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-66F0E1E41AE0
+LOG-01085,ORD-00362,,2025-02-22T23:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-66F0E1E41AE0
+LOG-01086,ORD-00362,,2025-02-22T23:07:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-66F0E1E41AE0
+LOG-01087,ORD-00363,,2025-03-20T06:41:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1F4130CC3276
+LOG-01088,ORD-00363,,2025-03-20T06:41:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1F4130CC3276
+LOG-01089,ORD-00363,,2025-03-25T06:41:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-1F4130CC3276
+LOG-01090,ORD-00364,,2025-04-04T09:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E21C4E4BCE38
+LOG-01091,ORD-00364,,2025-04-04T09:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E21C4E4BCE38
+LOG-01092,ORD-00364,INC-709,2025-04-09T09:21:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-E21C4E4BCE38
+LOG-01093,ORD-00365,,2025-02-03T09:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5BCABBA04C60
+LOG-01094,ORD-00365,,2025-02-03T09:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5BCABBA04C60
+LOG-01095,ORD-00365,INC-703,2025-02-08T09:57:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-5BCABBA04C60
+LOG-01096,ORD-00366,,2025-03-03T10:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C7B5F3E5DC55
+LOG-01097,ORD-00366,,2025-03-03T10:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C7B5F3E5DC55
+LOG-01098,ORD-00366,INC-704,2025-03-03T10:08:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-C7B5F3E5DC55
+LOG-01099,ORD-00367,,2025-02-15T03:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-5CCD6D83BB6D
+LOG-01100,ORD-00367,,2025-02-15T03:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-5CCD6D83BB6D
+LOG-01101,ORD-00367,,2025-02-15T03:49:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-5CCD6D83BB6D
+LOG-01102,ORD-00368,,2025-02-03T09:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1421D293A369
+LOG-01103,ORD-00368,,2025-02-03T09:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1421D293A369
+LOG-01104,ORD-00368,INC-703,2025-02-08T09:53:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-1421D293A369
+LOG-01105,ORD-00369,,2025-02-17T10:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-98AFA79B4B32
+LOG-01106,ORD-00369,,2025-02-17T10:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-98AFA79B4B32
+LOG-01107,ORD-00369,,2025-02-22T10:50:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-98AFA79B4B32
+LOG-01108,ORD-00370,,2025-02-04T09:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AA9A2B156481
+LOG-01109,ORD-00370,,2025-02-04T09:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AA9A2B156481
+LOG-01110,ORD-00370,INC-702,2025-02-04T09:15:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-AA9A2B156481
+LOG-01111,ORD-00371,,2025-02-24T07:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FCDC34815FFB
+LOG-01112,ORD-00371,,2025-02-24T07:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FCDC34815FFB
+LOG-01113,ORD-00371,,2025-02-24T07:35:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-FCDC34815FFB
+LOG-01114,ORD-00372,,2025-02-04T09:38:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2E3FE0A6F072
+LOG-01115,ORD-00372,,2025-02-04T09:38:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2E3FE0A6F072
+LOG-01116,ORD-00372,INC-702,2025-02-04T09:41:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-2E3FE0A6F072
+LOG-01117,ORD-00373,,2025-02-24T06:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-299E7236FD64
+LOG-01118,ORD-00373,,2025-02-24T06:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-299E7236FD64
+LOG-01119,ORD-00373,,2025-02-24T06:09:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-299E7236FD64
+LOG-01120,ORD-00374,,2025-04-20T22:34:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CC58913E8739
+LOG-01121,ORD-00374,,2025-04-20T22:34:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CC58913E8739
+LOG-01122,ORD-00374,,2025-04-25T22:34:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-CC58913E8739
+LOG-01123,ORD-00375,,2025-02-18T14:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-21D8055ECDC4
+LOG-01124,ORD-00375,,2025-02-18T14:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-21D8055ECDC4
+LOG-01125,ORD-00375,,2025-02-23T14:07:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-21D8055ECDC4
+LOG-01126,ORD-00376,,2025-02-01T09:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9687BFABC5AF
+LOG-01127,ORD-00376,,2025-02-01T09:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9687BFABC5AF
+LOG-01128,ORD-00376,INC-701,2025-02-01T09:21:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-9687BFABC5AF
+LOG-01129,ORD-00377,,2025-02-22T01:28:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-577D988C91E3
+LOG-01130,ORD-00377,,2025-02-22T01:28:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-577D988C91E3
+LOG-01131,ORD-00377,,2025-02-22T01:31:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-577D988C91E3
+LOG-01132,ORD-00378,,2025-02-20T04:28:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BA56E7F15CF4
+LOG-01133,ORD-00378,,2025-02-20T04:28:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BA56E7F15CF4
+LOG-01134,ORD-00378,,2025-02-20T04:31:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-BA56E7F15CF4
+LOG-01135,ORD-00379,,2025-02-14T08:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6965DC8ED71E
+LOG-01136,ORD-00379,,2025-02-14T08:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6965DC8ED71E
+LOG-01137,ORD-00379,,2025-02-19T08:12:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-6965DC8ED71E
+LOG-01138,ORD-00380,,2025-03-24T02:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B7F9D097B8FC
+LOG-01139,ORD-00380,,2025-03-24T02:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B7F9D097B8FC
+LOG-01140,ORD-00380,,2025-03-24T02:23:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-B7F9D097B8FC
+LOG-01141,ORD-00381,,2025-02-04T10:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8A8B7757AD70
+LOG-01142,ORD-00381,,2025-02-04T10:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8A8B7757AD70
+LOG-01143,ORD-00381,INC-702,2025-02-04T10:18:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-8A8B7757AD70
+LOG-01144,ORD-00382,,2025-02-18T00:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-356575E478BC
+LOG-01145,ORD-00382,,2025-02-18T00:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-356575E478BC
+LOG-01146,ORD-00382,,2025-02-18T01:00:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-356575E478BC
+LOG-01147,ORD-00383,,2025-03-03T10:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6B897EE35B56
+LOG-01148,ORD-00383,,2025-03-03T10:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6B897EE35B56
+LOG-01149,ORD-00383,INC-704,2025-03-03T10:22:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-6B897EE35B56
+LOG-01150,ORD-00384,,2025-02-15T04:41:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B4CBCF6D80E9
+LOG-01151,ORD-00384,,2025-02-15T04:41:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B4CBCF6D80E9
+LOG-01152,ORD-00384,,2025-02-15T04:44:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-B4CBCF6D80E9
+LOG-01153,ORD-00385,,2025-04-17T15:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-611B60A44875
+LOG-01154,ORD-00385,,2025-04-17T15:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-611B60A44875
+LOG-01155,ORD-00385,,2025-04-17T15:29:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-611B60A44875
+LOG-01156,ORD-00386,,2025-03-22T06:34:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-519D2AF8EF24
+LOG-01157,ORD-00386,,2025-03-22T06:34:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-519D2AF8EF24
+LOG-01158,ORD-00386,,2025-03-22T06:37:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-519D2AF8EF24
+LOG-01159,ORD-00387,,2025-04-18T21:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-79169E082FD4
+LOG-01160,ORD-00387,,2025-04-18T21:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-79169E082FD4
+LOG-01161,ORD-00387,,2025-04-18T21:03:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-79169E082FD4
+LOG-01162,ORD-00388,,2025-04-18T03:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2D7503859717
+LOG-01163,ORD-00388,,2025-04-18T03:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2D7503859717
+LOG-01164,ORD-00388,,2025-04-23T03:25:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-2D7503859717
+LOG-01165,ORD-00389,,2025-03-25T01:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4AA261678652
+LOG-01166,ORD-00389,,2025-03-25T01:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4AA261678652
+LOG-01167,ORD-00389,,2025-03-30T01:14:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-4AA261678652
+LOG-01168,ORD-00390,,2025-04-24T09:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4E5BCE9F0C6B
+LOG-01169,ORD-00390,,2025-04-24T09:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4E5BCE9F0C6B
+LOG-01170,ORD-00390,,2025-04-29T09:04:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-4E5BCE9F0C6B
+LOG-01171,ORD-00391,,2025-02-21T13:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D1AD8E1ABB64
+LOG-01172,ORD-00391,,2025-02-21T13:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D1AD8E1ABB64
+LOG-01173,ORD-00391,,2025-02-26T13:54:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-D1AD8E1ABB64
+LOG-01174,ORD-00392,,2025-04-15T16:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AB56AF5F28D3
+LOG-01175,ORD-00392,,2025-04-15T16:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AB56AF5F28D3
+LOG-01176,ORD-00392,,2025-04-20T16:09:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-AB56AF5F28D3
+LOG-01177,ORD-00393,,2025-04-19T17:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-06ED32B9D882
+LOG-01178,ORD-00393,,2025-04-19T17:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-06ED32B9D882
+LOG-01179,ORD-00393,,2025-04-19T17:20:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-06ED32B9D882
+LOG-01180,ORD-00394,,2025-04-02T09:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9801F983765E
+LOG-01181,ORD-00394,,2025-04-02T09:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9801F983765E
+LOG-01182,ORD-00394,INC-707,2025-04-02T09:09:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-9801F983765E
+LOG-01183,ORD-00395,,2025-02-24T22:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-70004955FE8C
+LOG-01184,ORD-00395,,2025-02-24T22:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-70004955FE8C
+LOG-01185,ORD-00395,,2025-02-24T22:49:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-70004955FE8C
+LOG-01186,ORD-00396,,2025-04-20T11:28:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3057FEC43BF7
+LOG-01187,ORD-00396,,2025-04-20T11:28:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3057FEC43BF7
+LOG-01188,ORD-00396,,2025-04-20T11:31:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-3057FEC43BF7
+LOG-01189,ORD-00397,,2025-04-16T21:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DF65D8D57905
+LOG-01190,ORD-00397,,2025-04-16T21:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DF65D8D57905
+LOG-01191,ORD-00397,,2025-04-21T21:46:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-DF65D8D57905
+LOG-01192,ORD-00398,,2025-03-06T10:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6594A7B0996A
+LOG-01193,ORD-00398,,2025-03-06T10:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6594A7B0996A
+LOG-01194,ORD-00398,INC-705,2025-03-06T10:08:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-6594A7B0996A
+LOG-01195,ORD-00399,,2025-03-17T08:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7BC174B2BD68
+LOG-01196,ORD-00399,,2025-03-17T08:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7BC174B2BD68
+LOG-01197,ORD-00399,,2025-03-17T08:26:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-7BC174B2BD68
+LOG-01198,ORD-00400,,2025-02-03T10:05:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-76273A6B7CC3
+LOG-01199,ORD-00400,,2025-02-03T10:05:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-76273A6B7CC3
+LOG-01200,ORD-00400,INC-703,2025-02-08T10:05:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-76273A6B7CC3
+LOG-01201,ORD-00401,,2025-02-15T18:47:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-076A187FA4A1
+LOG-01202,ORD-00401,,2025-02-15T18:47:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-076A187FA4A1
+LOG-01203,ORD-00401,,2025-02-15T18:50:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-076A187FA4A1
+LOG-01204,ORD-00402,,2025-02-16T05:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-53978B7E4197
+LOG-01205,ORD-00402,,2025-02-16T05:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-53978B7E4197
+LOG-01206,ORD-00402,,2025-02-21T05:15:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-53978B7E4197
+LOG-01207,ORD-00403,,2025-02-15T17:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9FE9CBD4404E
+LOG-01208,ORD-00403,,2025-02-15T17:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9FE9CBD4404E
+LOG-01209,ORD-00403,,2025-02-20T17:54:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-9FE9CBD4404E
+LOG-01210,ORD-00404,,2025-02-17T08:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B99C884681B1
+LOG-01211,ORD-00404,,2025-02-17T08:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B99C884681B1
+LOG-01212,ORD-00404,,2025-02-17T08:09:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-B99C884681B1
+LOG-01213,ORD-00405,,2025-02-21T20:34:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A4972B6D73BE
+LOG-01214,ORD-00405,,2025-02-21T20:34:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A4972B6D73BE
+LOG-01215,ORD-00405,,2025-02-26T20:34:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-A4972B6D73BE
+LOG-01216,ORD-00406,,2025-02-13T15:10:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AD6587EC52BA
+LOG-01217,ORD-00406,,2025-02-13T15:10:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AD6587EC52BA
+LOG-01218,ORD-00406,,2025-02-13T15:13:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-AD6587EC52BA
+LOG-01219,ORD-00407,,2025-02-21T16:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BF8A1575DCD5
+LOG-01220,ORD-00407,,2025-02-21T16:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BF8A1575DCD5
+LOG-01221,ORD-00407,,2025-02-21T16:11:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-BF8A1575DCD5
+LOG-01222,ORD-00408,,2025-02-13T11:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7835555A023B
+LOG-01223,ORD-00408,,2025-02-13T11:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7835555A023B
+LOG-01224,ORD-00408,,2025-02-18T11:42:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-7835555A023B
+LOG-01225,ORD-00409,,2025-04-19T19:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-8739D43365A5
+LOG-01226,ORD-00409,,2025-04-19T19:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-8739D43365A5
+LOG-01227,ORD-00409,,2025-04-19T19:15:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-8739D43365A5
+LOG-01228,ORD-00410,,2025-02-20T08:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-224CC7C21B07
+LOG-01229,ORD-00410,,2025-02-20T08:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-224CC7C21B07
+LOG-01230,ORD-00410,,2025-02-25T08:15:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-224CC7C21B07
+LOG-01231,ORD-00411,,2025-02-24T20:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-84A39F7B4A96
+LOG-01232,ORD-00411,,2025-02-24T20:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-84A39F7B4A96
+LOG-01233,ORD-00411,,2025-02-24T20:55:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-84A39F7B4A96
+LOG-01234,ORD-00412,,2025-02-20T08:33:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3962D5D58EAF
+LOG-01235,ORD-00412,,2025-02-20T08:33:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3962D5D58EAF
+LOG-01236,ORD-00412,,2025-02-20T08:36:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-3962D5D58EAF
+LOG-01237,ORD-00413,,2025-02-19T14:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B6B9AB209A18
+LOG-01238,ORD-00413,,2025-02-19T14:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B6B9AB209A18
+LOG-01239,ORD-00413,,2025-02-24T14:42:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-B6B9AB209A18
+LOG-01240,ORD-00414,,2025-02-13T13:42:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1AC4162653F3
+LOG-01241,ORD-00414,,2025-02-13T13:42:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1AC4162653F3
+LOG-01242,ORD-00414,,2025-02-13T13:45:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-1AC4162653F3
+LOG-01243,ORD-00415,,2025-04-24T07:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C46BF7F4D101
+LOG-01244,ORD-00415,,2025-04-24T07:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C46BF7F4D101
+LOG-01245,ORD-00415,,2025-04-24T08:01:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-C46BF7F4D101
+LOG-01246,ORD-00416,,2025-02-22T05:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E9158E43735C
+LOG-01247,ORD-00416,,2025-02-22T05:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E9158E43735C
+LOG-01248,ORD-00416,,2025-02-27T05:02:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-E9158E43735C
+LOG-01249,ORD-00417,,2025-02-03T09:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-2480F7F19533
+LOG-01250,ORD-00417,,2025-02-03T09:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-2480F7F19533
+LOG-01251,ORD-00417,INC-703,2025-02-08T09:12:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-2480F7F19533
+LOG-01252,ORD-00418,,2025-02-22T04:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4C338B8AB72B
+LOG-01253,ORD-00418,,2025-02-22T04:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4C338B8AB72B
+LOG-01254,ORD-00418,,2025-02-22T04:10:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-4C338B8AB72B
+LOG-01255,ORD-00419,,2025-03-17T05:33:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1A684513054E
+LOG-01256,ORD-00419,,2025-03-17T05:33:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1A684513054E
+LOG-01257,ORD-00419,,2025-03-22T05:33:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-1A684513054E
+LOG-01258,ORD-00420,,2025-02-15T04:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B1AD3A46894E
+LOG-01259,ORD-00420,,2025-02-15T04:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B1AD3A46894E
+LOG-01260,ORD-00420,,2025-02-20T04:20:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-B1AD3A46894E
+LOG-01261,ORD-00421,,2025-02-24T23:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C8451DA41398
+LOG-01262,ORD-00421,,2025-02-24T23:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C8451DA41398
+LOG-01263,ORD-00421,,2025-02-24T23:22:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-C8451DA41398
+LOG-01264,ORD-00422,,2025-02-15T09:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F84D4F8542FD
+LOG-01265,ORD-00422,,2025-02-15T09:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F84D4F8542FD
+LOG-01266,ORD-00422,,2025-02-15T09:16:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-F84D4F8542FD
+LOG-01267,ORD-00423,,2025-02-23T00:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3F78A580A78C
+LOG-01268,ORD-00423,,2025-02-23T00:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3F78A580A78C
+LOG-01269,ORD-00423,,2025-02-28T00:23:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-3F78A580A78C
+LOG-01270,ORD-00424,,2025-04-22T20:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-47FF11D2887C
+LOG-01271,ORD-00424,,2025-04-22T20:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-47FF11D2887C
+LOG-01272,ORD-00424,,2025-04-22T20:17:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-47FF11D2887C
+LOG-01273,ORD-00425,,2025-04-15T00:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-23A712A87DB3
+LOG-01274,ORD-00425,,2025-04-15T00:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-23A712A87DB3
+LOG-01275,ORD-00425,,2025-04-15T00:21:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-23A712A87DB3
+LOG-01276,ORD-00426,,2025-03-26T11:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CE5BCC72047A
+LOG-01277,ORD-00426,,2025-03-26T11:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CE5BCC72047A
+LOG-01278,ORD-00426,,2025-03-31T11:54:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-CE5BCC72047A
+LOG-01279,ORD-00427,,2025-02-16T22:31:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A9AFAB32E7AD
+LOG-01280,ORD-00427,,2025-02-16T22:31:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A9AFAB32E7AD
+LOG-01281,ORD-00427,,2025-02-16T22:34:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-A9AFAB32E7AD
+LOG-01282,ORD-00428,,2025-03-20T23:43:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-35D88DB29402
+LOG-01283,ORD-00428,,2025-03-20T23:43:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-35D88DB29402
+LOG-01284,ORD-00428,,2025-03-20T23:46:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-35D88DB29402
+LOG-01285,ORD-00429,,2025-02-23T18:15:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-61F72E0D3456
+LOG-01286,ORD-00429,,2025-02-23T18:15:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-61F72E0D3456
+LOG-01287,ORD-00429,,2025-02-23T18:18:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-61F72E0D3456
+LOG-01288,ORD-00430,,2025-02-21T14:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-410090AA9160
+LOG-01289,ORD-00430,,2025-02-21T14:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-410090AA9160
+LOG-01290,ORD-00430,,2025-02-21T14:47:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-410090AA9160
+LOG-01291,ORD-00431,,2025-02-21T23:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-11DA9FCDC09E
+LOG-01292,ORD-00431,,2025-02-21T23:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-11DA9FCDC09E
+LOG-01293,ORD-00431,,2025-02-21T23:52:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-11DA9FCDC09E
+LOG-01294,ORD-00432,,2025-02-16T10:36:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B7B38C9CFEDE
+LOG-01295,ORD-00432,,2025-02-16T10:36:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B7B38C9CFEDE
+LOG-01296,ORD-00432,,2025-02-21T10:36:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-B7B38C9CFEDE
+LOG-01297,ORD-00433,,2025-04-25T17:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-749C22C9D9DC
+LOG-01298,ORD-00433,,2025-04-25T17:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-749C22C9D9DC
+LOG-01299,ORD-00433,,2025-04-30T17:02:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-749C22C9D9DC
+LOG-01300,ORD-00434,,2025-03-18T21:51:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0D63A2255C20
+LOG-01301,ORD-00434,,2025-03-18T21:51:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0D63A2255C20
+LOG-01302,ORD-00434,,2025-03-18T21:54:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-0D63A2255C20
+LOG-01303,ORD-00435,,2025-04-21T01:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0CA97E6C6095
+LOG-01304,ORD-00435,,2025-04-21T01:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0CA97E6C6095
+LOG-01305,ORD-00435,,2025-04-21T02:01:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-0CA97E6C6095
+LOG-01306,ORD-00436,,2025-04-16T22:38:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-381B418007BA
+LOG-01307,ORD-00436,,2025-04-16T22:38:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-381B418007BA
+LOG-01308,ORD-00436,,2025-04-21T22:38:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-381B418007BA
+LOG-01309,ORD-00437,,2025-02-20T22:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3B059867D698
+LOG-01310,ORD-00437,,2025-02-20T22:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3B059867D698
+LOG-01311,ORD-00437,,2025-02-20T22:11:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-3B059867D698
+LOG-01312,ORD-00438,,2025-02-21T04:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-045EA48A0108
+LOG-01313,ORD-00438,,2025-02-21T04:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-045EA48A0108
+LOG-01314,ORD-00438,,2025-02-21T04:16:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-045EA48A0108
+LOG-01315,ORD-00439,,2025-02-15T03:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-C895757519FA
+LOG-01316,ORD-00439,,2025-02-15T03:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-C895757519FA
+LOG-01317,ORD-00439,,2025-02-20T03:44:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-C895757519FA
+LOG-01318,ORD-00440,,2025-04-21T17:17:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-923A59EC64DD
+LOG-01319,ORD-00440,,2025-04-21T17:17:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-923A59EC64DD
+LOG-01320,ORD-00440,,2025-04-21T17:20:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-923A59EC64DD
+LOG-01321,ORD-00441,,2025-02-23T15:23:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-911068C99111
+LOG-01322,ORD-00441,,2025-02-23T15:23:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-911068C99111
+LOG-01323,ORD-00441,,2025-02-23T15:26:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-911068C99111
+LOG-01324,ORD-00442,,2025-02-23T02:54:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DE928F6BBF20
+LOG-01325,ORD-00442,,2025-02-23T02:54:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DE928F6BBF20
+LOG-01326,ORD-00442,,2025-02-23T02:57:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-DE928F6BBF20
+LOG-01327,ORD-00443,,2025-02-17T07:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E68CEC0A0302
+LOG-01328,ORD-00443,,2025-02-17T07:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E68CEC0A0302
+LOG-01329,ORD-00443,,2025-02-22T07:20:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-E68CEC0A0302
+LOG-01330,ORD-00444,,2025-02-21T08:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EC106DEBFC98
+LOG-01331,ORD-00444,,2025-02-21T08:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EC106DEBFC98
+LOG-01332,ORD-00444,,2025-02-21T08:53:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-EC106DEBFC98
+LOG-01333,ORD-00445,,2025-02-20T14:06:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7E0042A816B9
+LOG-01334,ORD-00445,,2025-02-20T14:06:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7E0042A816B9
+LOG-01335,ORD-00445,,2025-02-20T14:09:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-7E0042A816B9
+LOG-01336,ORD-00446,,2025-04-05T09:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9B5858FB5794
+LOG-01337,ORD-00446,,2025-04-05T09:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9B5858FB5794
+LOG-01338,ORD-00446,INC-708,2025-04-05T09:47:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-9B5858FB5794
+LOG-01339,ORD-00447,,2025-02-18T19:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D43134668B3C
+LOG-01340,ORD-00447,,2025-02-18T19:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D43134668B3C
+LOG-01341,ORD-00447,,2025-02-18T19:53:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-D43134668B3C
+LOG-01342,ORD-00448,,2025-02-18T01:47:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A23A84A26A0A
+LOG-01343,ORD-00448,,2025-02-18T01:47:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A23A84A26A0A
+LOG-01344,ORD-00448,,2025-02-18T01:50:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-A23A84A26A0A
+LOG-01345,ORD-00449,,2025-02-16T05:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1BC9538D3F64
+LOG-01346,ORD-00449,,2025-02-16T05:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1BC9538D3F64
+LOG-01347,ORD-00449,,2025-02-21T05:49:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-1BC9538D3F64
+LOG-01348,ORD-00450,,2025-03-24T17:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-9900F639A570
+LOG-01349,ORD-00450,,2025-03-24T17:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-9900F639A570
+LOG-01350,ORD-00450,,2025-03-29T17:25:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-9900F639A570
+LOG-01351,ORD-00451,,2025-02-21T16:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-D68E7FC10FBB
+LOG-01352,ORD-00451,,2025-02-21T16:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-D68E7FC10FBB
+LOG-01353,ORD-00451,,2025-02-21T16:21:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-D68E7FC10FBB
+LOG-01354,ORD-00452,,2025-02-22T09:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4A595C8A628E
+LOG-01355,ORD-00452,,2025-02-22T09:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4A595C8A628E
+LOG-01356,ORD-00452,,2025-02-22T09:22:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-4A595C8A628E
+LOG-01357,ORD-00453,,2025-02-13T08:32:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B73CE97A7023
+LOG-01358,ORD-00453,,2025-02-13T08:32:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B73CE97A7023
+LOG-01359,ORD-00453,,2025-02-13T08:35:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-B73CE97A7023
+LOG-01360,ORD-00454,,2025-04-16T03:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-94520BC9EAEF
+LOG-01361,ORD-00454,,2025-04-16T03:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-94520BC9EAEF
+LOG-01362,ORD-00454,,2025-04-21T03:16:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-94520BC9EAEF
+LOG-01363,ORD-00455,,2025-02-16T15:27:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3CB58F3F8E12
+LOG-01364,ORD-00455,,2025-02-16T15:27:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3CB58F3F8E12
+LOG-01365,ORD-00455,,2025-02-21T15:27:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-3CB58F3F8E12
+LOG-01366,ORD-00456,,2025-04-19T14:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4FE4C2513CA9
+LOG-01367,ORD-00456,,2025-04-19T14:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4FE4C2513CA9
+LOG-01368,ORD-00456,,2025-04-24T14:00:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-4FE4C2513CA9
+LOG-01369,ORD-00457,,2025-02-01T09:48:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0753DEAE63BD
+LOG-01370,ORD-00457,,2025-02-01T09:48:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0753DEAE63BD
+LOG-01371,ORD-00457,INC-701,2025-02-01T09:51:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-0753DEAE63BD
+LOG-01372,ORD-00458,,2025-02-14T08:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E230A24DFF7F
+LOG-01373,ORD-00458,,2025-02-14T08:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E230A24DFF7F
+LOG-01374,ORD-00458,,2025-02-19T08:50:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-E230A24DFF7F
+LOG-01375,ORD-00459,,2025-02-19T21:35:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-476EAC76A419
+LOG-01376,ORD-00459,,2025-02-19T21:35:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-476EAC76A419
+LOG-01377,ORD-00459,,2025-02-19T21:38:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-476EAC76A419
+LOG-01378,ORD-00460,,2025-02-14T12:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BAE84978734C
+LOG-01379,ORD-00460,,2025-02-14T12:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BAE84978734C
+LOG-01380,ORD-00460,,2025-02-19T12:58:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-BAE84978734C
+LOG-01381,ORD-00461,,2025-02-23T20:02:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-4D15965FA8A1
+LOG-01382,ORD-00461,,2025-02-23T20:02:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-4D15965FA8A1
+LOG-01383,ORD-00461,,2025-02-28T20:02:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-4D15965FA8A1
+LOG-01384,ORD-00462,,2025-03-18T23:44:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6901FE795A67
+LOG-01385,ORD-00462,,2025-03-18T23:44:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6901FE795A67
+LOG-01386,ORD-00462,,2025-03-18T23:47:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-6901FE795A67
+LOG-01387,ORD-00463,,2025-04-18T05:07:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-077DEC7112CB
+LOG-01388,ORD-00463,,2025-04-18T05:07:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-077DEC7112CB
+LOG-01389,ORD-00463,,2025-04-23T05:07:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-077DEC7112CB
+LOG-01390,ORD-00464,,2025-02-01T09:56:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B84CEE5A53F0
+LOG-01391,ORD-00464,,2025-02-01T09:56:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B84CEE5A53F0
+LOG-01392,ORD-00464,INC-701,2025-02-01T09:59:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-B84CEE5A53F0
+LOG-01393,ORD-00465,,2025-02-18T17:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A521298CA390
+LOG-01394,ORD-00465,,2025-02-18T17:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A521298CA390
+LOG-01395,ORD-00465,,2025-02-18T17:22:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-A521298CA390
+LOG-01396,ORD-00466,,2025-02-15T19:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7B72BB57640B
+LOG-01397,ORD-00466,,2025-02-15T19:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7B72BB57640B
+LOG-01398,ORD-00466,,2025-02-20T19:18:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-7B72BB57640B
+LOG-01399,ORD-00467,,2025-02-22T19:22:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-1594DE3D6DB2
+LOG-01400,ORD-00467,,2025-02-22T19:22:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-1594DE3D6DB2
+LOG-01401,ORD-00467,,2025-02-22T19:25:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-1594DE3D6DB2
+LOG-01402,ORD-00468,,2025-02-19T17:04:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-FE966B4C4E8A
+LOG-01403,ORD-00468,,2025-02-19T17:04:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-FE966B4C4E8A
+LOG-01404,ORD-00468,,2025-02-24T17:04:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-FE966B4C4E8A
+LOG-01405,ORD-00469,,2025-04-04T09:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-81B1C4DB3DD0
+LOG-01406,ORD-00469,,2025-04-04T09:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-81B1C4DB3DD0
+LOG-01407,ORD-00469,INC-709,2025-04-09T09:53:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-81B1C4DB3DD0
+LOG-01408,ORD-00470,,2025-02-16T18:39:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F0660E77A755
+LOG-01409,ORD-00470,,2025-02-16T18:39:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F0660E77A755
+LOG-01410,ORD-00470,,2025-02-21T18:39:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-F0660E77A755
+LOG-01411,ORD-00471,,2025-02-04T10:14:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F2F7A14CAB25
+LOG-01412,ORD-00471,,2025-02-04T10:14:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F2F7A14CAB25
+LOG-01413,ORD-00471,INC-702,2025-02-04T10:17:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-F2F7A14CAB25
+LOG-01414,ORD-00472,,2025-02-18T08:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BBF0066809BF
+LOG-01415,ORD-00472,,2025-02-18T08:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BBF0066809BF
+LOG-01416,ORD-00472,,2025-02-23T08:20:00+00:00,payments,INFO,refund_submitted,Refund submitted for CHK-BBF0066809BF
+LOG-01417,ORD-00473,,2025-04-21T20:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E78F3EFDB327
+LOG-01418,ORD-00473,,2025-04-21T20:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E78F3EFDB327
+LOG-01419,ORD-00473,,2025-04-26T20:13:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-E78F3EFDB327
+LOG-01420,ORD-00474,,2025-02-21T04:57:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-CF19074AC398
+LOG-01421,ORD-00474,,2025-02-21T04:57:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-CF19074AC398
+LOG-01422,ORD-00474,,2025-02-21T05:00:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-CF19074AC398
+LOG-01423,ORD-00475,,2025-02-14T00:53:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AAC45248E291
+LOG-01424,ORD-00475,,2025-02-14T00:53:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AAC45248E291
+LOG-01425,ORD-00475,,2025-02-19T00:53:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-AAC45248E291
+LOG-01426,ORD-00476,,2025-03-24T01:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EB43B36A7A57
+LOG-01427,ORD-00476,,2025-03-24T01:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EB43B36A7A57
+LOG-01428,ORD-00476,,2025-03-24T02:01:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-EB43B36A7A57
+LOG-01429,ORD-00477,,2025-02-13T04:58:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-E5FC0E174781
+LOG-01430,ORD-00477,,2025-02-13T04:58:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-E5FC0E174781
+LOG-01431,ORD-00477,,2025-02-13T05:01:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-E5FC0E174781
+LOG-01432,ORD-00478,,2025-02-23T11:18:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-0F7EA44E7C02
+LOG-01433,ORD-00478,,2025-02-23T11:18:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-0F7EA44E7C02
+LOG-01434,ORD-00478,,2025-02-28T11:18:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-0F7EA44E7C02
+LOG-01435,ORD-00479,,2025-03-22T20:09:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DEDBE7D46148
+LOG-01436,ORD-00479,,2025-03-22T20:09:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DEDBE7D46148
+LOG-01437,ORD-00479,,2025-03-22T20:12:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-DEDBE7D46148
+LOG-01438,ORD-00480,,2025-03-24T09:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-112E04D633F3
+LOG-01439,ORD-00480,,2025-03-24T09:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-112E04D633F3
+LOG-01440,ORD-00480,,2025-03-24T09:29:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-112E04D633F3
+LOG-01441,ORD-00481,,2025-02-16T01:29:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-353FED4B6370
+LOG-01442,ORD-00481,,2025-02-16T01:29:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-353FED4B6370
+LOG-01443,ORD-00481,,2025-02-21T01:29:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-353FED4B6370
+LOG-01444,ORD-00482,,2025-04-21T07:08:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7F32D38ACAF6
+LOG-01445,ORD-00482,,2025-04-21T07:08:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7F32D38ACAF6
+LOG-01446,ORD-00482,,2025-04-21T07:11:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-7F32D38ACAF6
+LOG-01447,ORD-00483,,2025-02-23T00:50:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BEB7EB38D2BB
+LOG-01448,ORD-00483,,2025-02-23T00:50:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BEB7EB38D2BB
+LOG-01449,ORD-00483,,2025-02-28T00:50:00+00:00,shipping,WARN,carrier_scan_overdue,Carrier scan overdue for CHK-BEB7EB38D2BB
+LOG-01450,ORD-00484,,2025-02-20T20:45:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-EEE3E6E675D8
+LOG-01451,ORD-00484,,2025-02-20T20:45:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-EEE3E6E675D8
+LOG-01452,ORD-00484,,2025-02-25T20:45:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-EEE3E6E675D8
+LOG-01453,ORD-00485,,2025-02-15T03:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-AC8CE060C672
+LOG-01454,ORD-00485,,2025-02-15T03:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-AC8CE060C672
+LOG-01455,ORD-00485,,2025-02-20T03:59:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-AC8CE060C672
+LOG-01456,ORD-00486,,2025-02-15T03:49:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-F430EE94F332
+LOG-01457,ORD-00486,,2025-02-15T03:49:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-F430EE94F332
+LOG-01458,ORD-00486,,2025-02-15T03:52:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-F430EE94F332
+LOG-01459,ORD-00487,,2025-04-17T07:43:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-80E319836CE5
+LOG-01460,ORD-00487,,2025-04-17T07:43:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-80E319836CE5
+LOG-01461,ORD-00487,,2025-04-17T07:46:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-80E319836CE5
+LOG-01462,ORD-00488,,2025-02-24T21:16:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-DDFFEF06F7BB
+LOG-01463,ORD-00488,,2025-02-24T21:16:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-DDFFEF06F7BB
+LOG-01464,ORD-00488,,2025-02-24T21:19:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-DDFFEF06F7BB
+LOG-01465,ORD-00489,,2025-02-13T18:52:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-38B447F5F793
+LOG-01466,ORD-00489,,2025-02-13T18:52:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-38B447F5F793
+LOG-01467,ORD-00489,,2025-02-13T18:55:00+00:00,payments,INFO,hold_release_pending,Hold release pending for CHK-38B447F5F793
+LOG-01468,ORD-00490,,2025-04-17T00:25:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-39151FF2540D
+LOG-01469,ORD-00490,,2025-04-17T00:25:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-39151FF2540D
+LOG-01470,ORD-00490,,2025-04-22T00:25:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-39151FF2540D
+LOG-01471,ORD-00491,,2025-02-13T01:00:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-03B5CB6CA0CB
+LOG-01472,ORD-00491,,2025-02-13T01:00:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-03B5CB6CA0CB
+LOG-01473,ORD-00491,,2025-02-18T01:00:00+00:00,fulfillment,WARN,dispatch_queue_aged,Dispatch queue aged for CHK-03B5CB6CA0CB
+LOG-01474,ORD-00492,,2025-02-14T04:19:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-130D5C7BA5AF
+LOG-01475,ORD-00492,,2025-02-14T04:19:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-130D5C7BA5AF
+LOG-01476,ORD-00492,,2025-02-14T04:22:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-130D5C7BA5AF
+LOG-01477,ORD-00493,,2025-04-14T22:12:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3A18B80CB6E8
+LOG-01478,ORD-00493,,2025-04-14T22:12:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3A18B80CB6E8
+LOG-01479,ORD-00493,,2025-04-19T22:12:00+00:00,payments,ERROR,refund_request_rejected,Refund request rejected for CHK-3A18B80CB6E8
+LOG-01480,ORD-00494,,2025-02-19T17:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7FE40B405BF3
+LOG-01481,ORD-00494,,2025-02-19T17:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7FE40B405BF3
+LOG-01482,ORD-00494,,2025-02-19T18:02:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-7FE40B405BF3
+LOG-01483,ORD-00495,,2025-02-20T18:46:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-7EBE8B888C60
+LOG-01484,ORD-00495,,2025-02-20T18:46:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-7EBE8B888C60
+LOG-01485,ORD-00495,,2025-02-20T18:49:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-7EBE8B888C60
+LOG-01486,ORD-00496,,2025-02-16T12:21:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-6B7A634FA09D
+LOG-01487,ORD-00496,,2025-02-16T12:21:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-6B7A634FA09D
+LOG-01488,ORD-00496,,2025-02-16T12:24:00+00:00,payments,WARN,issuer_declined,Issuer declined for CHK-6B7A634FA09D
+LOG-01489,ORD-00497,,2025-04-16T03:13:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-3AA42913702C
+LOG-01490,ORD-00497,,2025-04-16T03:13:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-3AA42913702C
+LOG-01491,ORD-00497,,2025-04-16T03:16:00+00:00,payments,ERROR,second_capture_recorded,Second capture recorded for CHK-3AA42913702C
+LOG-01492,ORD-00498,,2025-02-01T09:59:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-A2E6EBD03918
+LOG-01493,ORD-00498,,2025-02-01T09:59:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-A2E6EBD03918
+LOG-01494,ORD-00498,INC-701,2025-02-01T10:02:00+00:00,checkout,WARN,order_commit_retry,Order commit retry for CHK-A2E6EBD03918
+LOG-01495,ORD-00499,,2025-02-15T21:26:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-BDC6FC54A37D
+LOG-01496,ORD-00499,,2025-02-15T21:26:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-BDC6FC54A37D
+LOG-01497,ORD-00499,,2025-02-15T21:29:00+00:00,payments,INFO,authorization_without_capture,Authorization without capture for CHK-BDC6FC54A37D
+LOG-01498,ORD-00500,,2025-04-05T09:20:00+00:00,checkout,INFO,checkout_received,Checkout received for CHK-B334E1341DD3
+LOG-01499,ORD-00500,,2025-04-05T09:20:55+00:00,payments,INFO,payment_attempt_recorded,Payment attempt recorded for CHK-B334E1341DD3
+LOG-01500,ORD-00500,INC-708,2025-04-05T09:23:00+00:00,payments,ERROR,gateway_response_timeout,Gateway response timeout for CHK-B334E1341DD3
