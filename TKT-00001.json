@@ -1,0 +1,73 @@
+{
+    "ticket":  {
+                   "ticket_id":  "TKT-00001",
+                   "customer_id":  "CUS-00001",
+                   "order_id":  "ORD-00001",
+                   "created_at":  "2025-02-22T21:40:00+00:00",
+                   "channel":  "web",
+                   "subject":  "Purchase support request",
+                   "body":  "Hi support, There are two entries from your store, one still pending. My reference is ORD-00001."
+               },
+    "checkout":  {
+                     "order_id":  "ORD-00001",
+                     "customer_id":  "CUS-00001",
+                     "checkout_ref":  "CHK-83E374BA347E",
+                     "created_at":  "2025-02-22T21:14:00+00:00",
+                     "status":  "confirmed",
+                     "product_name":  "Desk lamp",
+                     "total_minor":  "4290",
+                     "currency":  "USD"
+                 },
+    "payments":  [
+                     {
+                         "payment_id":  "PAY-00001",
+                         "order_id":  "ORD-00001",
+                         "provider_ref":  "SIM-PAY-00001",
+                         "event_at":  "2025-02-22T21:14:30+00:00",
+                         "status":  "authorized",
+                         "amount_minor":  "4290",
+                         "currency":  "USD"
+                     },
+                     {
+                         "payment_id":  "PAY-00002",
+                         "order_id":  "ORD-00001",
+                         "provider_ref":  "SIM-PAY-00002",
+                         "event_at":  "2025-02-22T21:14:50+00:00",
+                         "status":  "captured",
+                         "amount_minor":  "4290",
+                         "currency":  "USD"
+                     }
+                 ],
+    "logs":  [
+                 {
+                     "log_id":  "LOG-00001",
+                     "order_id":  "ORD-00001",
+                     "incident_id":  "",
+                     "event_at":  "2025-02-22T21:14:00+00:00",
+                     "service":  "checkout",
+                     "level":  "INFO",
+                     "event":  "checkout_received",
+                     "message":  "Checkout received for CHK-83E374BA347E"
+                 },
+                 {
+                     "log_id":  "LOG-00002",
+                     "order_id":  "ORD-00001",
+                     "incident_id":  "",
+                     "event_at":  "2025-02-22T21:14:55+00:00",
+                     "service":  "payments",
+                     "level":  "INFO",
+                     "event":  "payment_attempt_recorded",
+                     "message":  "Payment attempt recorded for CHK-83E374BA347E"
+                 },
+                 {
+                     "log_id":  "LOG-00003",
+                     "order_id":  "ORD-00001",
+                     "incident_id":  "",
+                     "event_at":  "2025-02-22T21:17:00+00:00",
+                     "service":  "payments",
+                     "level":  "INFO",
+                     "event":  "hold_release_pending",
+                     "message":  "Hold release pending for CHK-83E374BA347E"
+                 }
+             ]
+}

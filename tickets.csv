@@ -1,0 +1,501 @@
+ticket_id,customer_id,order_id,created_at,channel,subject,body
+TKT-00001,CUS-00001,ORD-00001,2025-02-22T21:40:00+00:00,web,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00001."
+TKT-00002,CUS-00002,ORD-00002,2025-02-23T04:22:00+00:00,web,Checkout or order help,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00002."
+TKT-00003,CUS-00003,ORD-00003,2025-02-24T04:47:00+00:00,email,Could someone check this?,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00003."
+TKT-00004,CUS-00004,ORD-00004,2025-02-20T18:34:00+00:00,chat,Purchase support request,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00004."
+TKT-00005,CUS-00005,ORD-00005,2025-04-09T13:36:00+00:00,email,Purchase support request,Checking in about my purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00005.
+TKT-00006,CUS-00006,ORD-00006,2025-02-13T04:04:00+00:00,web,Could someone check this?,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00006.
+TKT-00007,CUS-00007,,2025-03-03T13:12:00+00:00,email,Checkout or order help,"I need some help with a purchase. My bank shows a charge, but the order never appeared. My reference is CHK-22753FD9825F."
+TKT-00008,CUS-00008,ORD-00008,2025-04-21T16:39:00+00:00,email,Question about my purchase,Checking in about my purchase. The payment screen says my card could not be accepted. My reference is ORD-00008.
+TKT-00009,CUS-00009,ORD-00009,2025-02-14T00:23:00+00:00,email,Could someone check this?,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00009.
+TKT-00010,CUS-00010,,2025-04-23T20:49:00+00:00,web,Purchase support request,I'd appreciate an update. There is a pending charge and no order in my account. My reference is CHK-30045C0BB0CF.
+TKT-00011,CUS-00011,ORD-00011,2025-03-06T13:18:00+00:00,email,Question about my purchase,I need some help with a purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00011.
+TKT-00012,CUS-00012,ORD-00012,2025-03-21T04:47:00+00:00,chat,Purchase support request,"I need some help with a purchase. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00012."
+TKT-00013,CUS-00013,ORD-00013,2025-02-25T10:16:00+00:00,email,Question about my purchase,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00013."
+TKT-00014,CUS-00014,ORD-00014,2025-02-08T13:25:00+00:00,email,Purchase support request,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00014.
+TKT-00015,CUS-00015,ORD-00015,2025-02-04T13:17:00+00:00,web,Purchase support request,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00015."
+TKT-00016,CUS-00016,ORD-00016,2025-03-15T04:42:00+00:00,web,Could someone check this?,Quick question for your team. I see two completed charges for one purchase. My reference is ORD-00016.
+TKT-00017,CUS-00017,ORD-00017,2025-04-24T05:50:00+00:00,email,Question about my purchase,Checking in about my purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00017.
+TKT-00018,CUS-00018,ORD-00018,2025-02-28T12:29:00+00:00,chat,Help with a recent purchase,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00018."
+TKT-00019,CUS-00019,ORD-00019,2025-04-14T15:31:00+00:00,web,Help with a recent purchase,I'd appreciate an update. I see two completed charges for one purchase. My reference is ORD-00019.
+TKT-00020,CUS-00020,ORD-00020,2025-02-14T17:29:00+00:00,web,Could someone check this?,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00020."
+TKT-00021,CUS-00021,ORD-00021,2025-02-17T03:57:00+00:00,email,Checkout or order help,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00021.
+TKT-00022,CUS-00022,ORD-00022,2025-02-28T14:24:00+00:00,web,Purchase support request,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00022.
+TKT-00023,CUS-00023,,2025-03-21T23:10:00+00:00,email,Could someone check this?,Quick question for your team. There is a pending charge and no order in my account. My reference is CHK-23839E85F8FF.
+TKT-00024,CUS-00024,ORD-00024,2025-02-21T07:45:00+00:00,web,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00024."
+TKT-00025,CUS-00025,ORD-00025,2025-04-20T21:44:00+00:00,web,Could someone check this?,Checking in about my purchase. I see two completed charges for one purchase. My reference is ORD-00025.
+TKT-00026,CUS-00026,ORD-00026,2025-02-21T15:22:00+00:00,chat,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00026."
+TKT-00027,CUS-00027,ORD-00027,2025-03-20T23:24:00+00:00,email,Help with a recent purchase,I need some help with a purchase. The payment screen says my card could not be accepted. My reference is ORD-00027.
+TKT-00028,CUS-00028,,2025-04-20T13:07:00+00:00,email,Checkout or order help,"I'd appreciate an update. My bank shows a charge, but the order never appeared. My reference is CHK-A848A61C8DD1."
+TKT-00029,CUS-00029,ORD-00029,2025-03-01T22:22:00+00:00,web,Purchase support request,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00029."
+TKT-00030,CUS-00030,ORD-00030,2025-02-04T13:25:00+00:00,web,Purchase support request,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00030."
+TKT-00031,CUS-00031,ORD-00031,2025-02-15T23:25:00+00:00,email,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00031."
+TKT-00032,CUS-00032,ORD-00032,2025-02-26T05:24:00+00:00,email,Purchase support request,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00032."
+TKT-00033,CUS-00033,ORD-00033,2025-03-01T08:08:00+00:00,email,Checkout or order help,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00033."
+TKT-00034,CUS-00034,ORD-00034,2025-02-21T15:17:00+00:00,email,Help with a recent purchase,"Hello, I see two completed charges for one purchase. My reference is ORD-00034."
+TKT-00035,CUS-00035,,2025-02-15T22:30:00+00:00,email,Checkout or order help,"Hello, There is a pending charge and no order in my account. My reference is CHK-05DFADB23759."
+TKT-00036,CUS-00036,ORD-00036,2025-02-13T11:49:00+00:00,web,Checkout or order help,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00036."
+TKT-00037,CUS-00037,ORD-00037,2025-02-04T14:38:00+00:00,web,Checkout or order help,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00037.
+TKT-00038,CUS-00038,ORD-00038,2025-03-20T11:02:00+00:00,email,Help with a recent purchase,"I need some help with a purchase. There are two entries from your store, one still pending. My reference is ORD-00038."
+TKT-00039,CUS-00039,,2025-02-20T22:56:00+00:00,web,Purchase support request,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-1B9ABFEBFE9B.
+TKT-00040,CUS-00040,ORD-00040,2025-02-04T13:12:00+00:00,web,Help with a recent purchase,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00040."
+TKT-00041,CUS-00041,ORD-00041,2025-03-26T01:17:00+00:00,email,Purchase support request,I need some help with a purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00041.
+TKT-00042,CUS-00042,ORD-00042,2025-03-25T08:50:00+00:00,email,Help with a recent purchase,"I need some help with a purchase. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00042."
+TKT-00043,CUS-00043,ORD-00043,2025-02-24T15:21:00+00:00,email,Question about my purchase,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00043."
+TKT-00044,CUS-00044,ORD-00044,2025-03-16T19:43:00+00:00,web,Checkout or order help,I need some help with a purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00044.
+TKT-00045,CUS-00045,ORD-00045,2025-03-06T14:32:00+00:00,web,Help with a recent purchase,I need some help with a purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00045.
+TKT-00046,CUS-00046,,2025-02-13T02:49:00+00:00,web,Purchase support request,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-5AE8E8A75ED4."
+TKT-00047,CUS-00047,,2025-02-01T14:32:00+00:00,chat,Help with a recent purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-46165DF4BFDE."
+TKT-00048,CUS-00048,ORD-00048,2025-04-21T22:36:00+00:00,web,Checkout or order help,I'd appreciate an update. Payment kept spinning and checkout stopped loading. My reference is ORD-00048.
+TKT-00049,CUS-00049,ORD-00049,2025-02-21T01:29:00+00:00,chat,Help with a recent purchase,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00049."
+TKT-00050,CUS-00050,ORD-00050,2025-03-21T10:09:00+00:00,chat,Purchase support request,I need some help with a purchase. I see two completed charges for one purchase. My reference is ORD-00050.
+TKT-00051,CUS-00051,ORD-00051,2025-03-22T16:59:00+00:00,email,Question about my purchase,"I need some help with a purchase. I got a refund email, but the money has not reached my account. My reference is ORD-00051."
+TKT-00052,CUS-00052,ORD-00052,2025-02-13T06:46:00+00:00,chat,Question about my purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00052.
+TKT-00053,CUS-00053,ORD-00053,2025-02-23T21:01:00+00:00,email,Question about my purchase,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00053.
+TKT-00054,CUS-00054,ORD-00054,2025-02-04T13:36:00+00:00,chat,Checkout or order help,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00054."
+TKT-00055,CUS-00055,ORD-00055,2025-02-23T16:20:00+00:00,chat,Purchase support request,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00055."
+TKT-00056,CUS-00056,ORD-00056,2025-04-28T04:18:00+00:00,email,Checkout or order help,"Checking in about my purchase. I got a refund email, but the money has not reached my account. My reference is ORD-00056."
+TKT-00057,CUS-00057,ORD-00057,2025-02-28T21:54:00+00:00,web,Help with a recent purchase,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00057."
+TKT-00058,CUS-00058,ORD-00058,2025-02-28T06:42:00+00:00,email,Help with a recent purchase,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00058."
+TKT-00059,CUS-00059,ORD-00059,2025-02-22T00:43:00+00:00,email,Checkout or order help,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00059."
+TKT-00060,CUS-00060,ORD-00060,2025-03-06T13:25:00+00:00,email,Checkout or order help,I need some help with a purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00060.
+TKT-00061,CUS-00061,,2025-02-01T14:04:00+00:00,web,Could someone check this?,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-850511965A41."
+TKT-00062,CUS-00062,ORD-00062,2025-02-14T10:13:00+00:00,email,Checkout or order help,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00062.
+TKT-00063,CUS-00063,ORD-00063,2025-04-20T11:40:00+00:00,web,Checkout or order help,I'd appreciate an update. The payment screen says my card could not be accepted. My reference is ORD-00063.
+TKT-00064,CUS-00064,ORD-00064,2025-04-24T04:58:00+00:00,chat,Could someone check this?,"I'd appreciate an update. I got a refund email, but the money has not reached my account. My reference is ORD-00064."
+TKT-00065,CUS-00065,,2025-04-18T00:55:00+00:00,chat,Question about my purchase,"I'd appreciate an update. My bank shows a charge, but the order never appeared. My reference is CHK-89788A2941A9."
+TKT-00066,CUS-00066,,2025-02-15T01:22:00+00:00,chat,Checkout or order help,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-205ED0C9BAD5."
+TKT-00067,CUS-00067,ORD-00067,2025-02-04T13:41:00+00:00,web,Purchase support request,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00067.
+TKT-00068,CUS-00068,ORD-00068,2025-02-08T13:21:00+00:00,email,Help with a recent purchase,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00068.
+TKT-00069,CUS-00069,,2025-02-19T13:39:00+00:00,web,Checkout or order help,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-EFD4133C7A5F.
+TKT-00070,CUS-00070,ORD-00070,2025-03-10T13:18:00+00:00,chat,Checkout or order help,Quick question for your team. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00070.
+TKT-00071,CUS-00071,ORD-00071,2025-02-27T00:12:00+00:00,email,Checkout or order help,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00071."
+TKT-00072,CUS-00072,ORD-00072,2025-03-01T21:44:00+00:00,chat,Checkout or order help,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00072."
+TKT-00073,CUS-00073,ORD-00073,2025-02-26T09:37:00+00:00,chat,Help with a recent purchase,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00073."
+TKT-00074,CUS-00074,ORD-00074,2025-04-15T00:33:00+00:00,chat,Help with a recent purchase,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00074."
+TKT-00075,CUS-00075,ORD-00075,2025-02-20T13:19:00+00:00,chat,Could someone check this?,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00075."
+TKT-00076,CUS-00076,ORD-00076,2025-04-20T14:51:00+00:00,email,Purchase support request,I'd appreciate an update. I see two completed charges for one purchase. My reference is ORD-00076.
+TKT-00077,CUS-00077,ORD-00077,2025-02-24T03:44:00+00:00,email,Could someone check this?,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00077.
+TKT-00078,CUS-00078,ORD-00078,2025-03-25T22:23:00+00:00,web,Purchase support request,"I need some help with a purchase. There are two entries from your store, one still pending. My reference is ORD-00078."
+TKT-00079,CUS-00079,ORD-00079,2025-02-22T00:19:00+00:00,web,Could someone check this?,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00079."
+TKT-00080,CUS-00080,,2025-03-26T13:08:00+00:00,web,Could someone check this?,I need some help with a purchase. There is a pending charge and no order in my account. My reference is CHK-5340F7892DF6.
+TKT-00081,CUS-00081,ORD-00081,2025-02-23T20:40:00+00:00,chat,Purchase support request,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00081.
+TKT-00082,CUS-00082,ORD-00082,2025-03-01T08:31:00+00:00,chat,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00082.
+TKT-00083,CUS-00083,ORD-00083,2025-03-22T17:52:00+00:00,web,Checkout or order help,Quick question for your team. The payment screen says my card could not be accepted. My reference is ORD-00083.
+TKT-00084,CUS-00084,ORD-00084,2025-02-08T14:09:00+00:00,chat,Help with a recent purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00084."
+TKT-00085,CUS-00085,ORD-00085,2025-03-23T20:26:00+00:00,email,Question about my purchase,"Quick question for your team. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00085."
+TKT-00086,CUS-00086,ORD-00086,2025-02-13T10:29:00+00:00,email,Could someone check this?,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00086."
+TKT-00087,CUS-00087,,2025-03-21T07:44:00+00:00,web,Purchase support request,I need some help with a purchase. There is a pending charge and no order in my account. My reference is CHK-C7C38D592033.
+TKT-00088,CUS-00088,ORD-00088,2025-02-23T15:21:00+00:00,email,Question about my purchase,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00088."
+TKT-00089,CUS-00089,ORD-00089,2025-02-18T01:41:00+00:00,email,Could someone check this?,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00089.
+TKT-00090,CUS-00090,ORD-00090,2025-02-04T13:49:00+00:00,email,Question about my purchase,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00090."
+TKT-00091,CUS-00091,ORD-00091,2025-02-19T21:04:00+00:00,chat,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00091."
+TKT-00092,CUS-00092,ORD-00092,2025-02-04T13:48:00+00:00,chat,Could someone check this?,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00092."
+TKT-00093,CUS-00093,,2025-02-01T13:23:00+00:00,chat,Could someone check this?,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-B0342193BC6F."
+TKT-00094,CUS-00094,ORD-00094,2025-02-13T19:14:00+00:00,chat,Question about my purchase,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00094.
+TKT-00095,CUS-00095,ORD-00095,2025-02-24T01:41:00+00:00,chat,Purchase support request,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00095."
+TKT-00096,CUS-00096,ORD-00096,2025-03-21T13:04:00+00:00,web,Question about my purchase,"Quick question for your team. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00096."
+TKT-00097,CUS-00097,ORD-00097,2025-02-24T19:07:00+00:00,email,Help with a recent purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00097.
+TKT-00098,CUS-00098,ORD-00098,2025-02-18T03:50:00+00:00,chat,Purchase support request,"Hello, There are two entries from your store, one still pending. My reference is ORD-00098."
+TKT-00099,CUS-00099,ORD-00099,2025-02-15T18:11:00+00:00,chat,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00099."
+TKT-00100,CUS-00100,ORD-00100,2025-02-13T09:01:00+00:00,email,Help with a recent purchase,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00100."
+TKT-00101,CUS-00101,ORD-00101,2025-02-23T07:49:00+00:00,web,Question about my purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00101.
+TKT-00102,CUS-00102,ORD-00102,2025-02-20T17:49:00+00:00,chat,Checkout or order help,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00102."
+TKT-00103,CUS-00103,,2025-02-01T14:07:00+00:00,email,Checkout or order help,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-0BD25FFD61F9."
+TKT-00104,CUS-00104,ORD-00104,2025-02-25T17:08:00+00:00,web,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00104.
+TKT-00105,CUS-00105,,2025-04-22T01:14:00+00:00,email,Purchase support request,Checking in about my purchase. There is a pending charge and no order in my account. My reference is CHK-47BD744BA500.
+TKT-00106,CUS-00106,ORD-00106,2025-04-22T17:45:00+00:00,email,Purchase support request,Checking in about my purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00106.
+TKT-00107,CUS-00107,ORD-00107,2025-02-22T22:39:00+00:00,web,Could someone check this?,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00107."
+TKT-00108,CUS-00108,ORD-00108,2025-03-26T09:47:00+00:00,web,Could someone check this?,Quick question for your team. I see two completed charges for one purchase. My reference is ORD-00108.
+TKT-00109,CUS-00109,,2025-02-01T14:18:00+00:00,email,Could someone check this?,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-49E2D7087812."
+TKT-00110,CUS-00110,,2025-04-02T13:17:00+00:00,email,Checkout or order help,"I'd appreciate an update. My bank shows a charge, but the order never appeared. My reference is CHK-D160027DACE2."
+TKT-00111,CUS-00111,ORD-00111,2025-02-23T16:40:00+00:00,web,Could someone check this?,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00111.
+TKT-00112,CUS-00112,ORD-00112,2025-02-23T18:54:00+00:00,chat,Could someone check this?,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00112."
+TKT-00113,CUS-00113,ORD-00113,2025-02-25T01:04:00+00:00,email,Checkout or order help,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00113.
+TKT-00114,CUS-00114,ORD-00114,2025-02-23T15:54:00+00:00,web,Could someone check this?,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00114."
+TKT-00115,CUS-00115,ORD-00115,2025-04-19T10:31:00+00:00,email,Question about my purchase,"I'd appreciate an update. I got a refund email, but the money has not reached my account. My reference is ORD-00115."
+TKT-00116,CUS-00116,ORD-00116,2025-02-04T13:23:00+00:00,web,Purchase support request,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00116.
+TKT-00117,CUS-00117,ORD-00117,2025-02-14T03:10:00+00:00,web,Could someone check this?,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00117."
+TKT-00118,CUS-00118,ORD-00118,2025-02-21T08:36:00+00:00,web,Checkout or order help,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00118."
+TKT-00119,CUS-00119,ORD-00119,2025-02-20T10:56:00+00:00,chat,Checkout or order help,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00119."
+TKT-00120,CUS-00120,ORD-00120,2025-02-21T09:54:00+00:00,email,Purchase support request,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00120."
+TKT-00121,CUS-00121,ORD-00121,2025-02-20T05:57:00+00:00,web,Help with a recent purchase,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00121."
+TKT-00122,CUS-00122,ORD-00122,2025-04-19T18:36:00+00:00,email,Question about my purchase,Checking in about my purchase. I see two completed charges for one purchase. My reference is ORD-00122.
+TKT-00123,CUS-00123,ORD-00123,2025-03-10T13:37:00+00:00,chat,Checkout or order help,I need some help with a purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00123.
+TKT-00124,CUS-00124,ORD-00124,2025-02-23T02:55:00+00:00,email,Could someone check this?,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00124."
+TKT-00125,CUS-00125,ORD-00125,2025-02-26T18:28:00+00:00,web,Help with a recent purchase,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00125."
+TKT-00126,CUS-00126,ORD-00126,2025-02-26T01:16:00+00:00,chat,Checkout or order help,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00126."
+TKT-00127,CUS-00127,ORD-00127,2025-03-01T04:51:00+00:00,email,Could someone check this?,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00127.
+TKT-00128,CUS-00128,,2025-02-21T05:48:00+00:00,email,Could someone check this?,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-C0206AE7F50E.
+TKT-00129,CUS-00129,ORD-00129,2025-02-08T13:24:00+00:00,chat,Help with a recent purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00129."
+TKT-00130,CUS-00130,ORD-00130,2025-02-22T08:35:00+00:00,chat,Checkout or order help,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00130."
+TKT-00131,CUS-00131,ORD-00131,2025-04-22T08:15:00+00:00,chat,Checkout or order help,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00131."
+TKT-00132,CUS-00132,ORD-00132,2025-03-25T23:32:00+00:00,web,Could someone check this?,Quick question for your team. Tracking has not moved since the package left the warehouse. My reference is ORD-00132.
+TKT-00133,CUS-00133,,2025-03-24T18:48:00+00:00,chat,Purchase support request,Quick question for your team. There is a pending charge and no order in my account. My reference is CHK-E15E65D924F5.
+TKT-00134,CUS-00134,ORD-00134,2025-02-19T05:00:00+00:00,web,Help with a recent purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00134."
+TKT-00135,CUS-00135,ORD-00135,2025-02-28T01:55:00+00:00,chat,Help with a recent purchase,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00135."
+TKT-00136,CUS-00136,ORD-00136,2025-02-18T11:22:00+00:00,email,Purchase support request,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00136."
+TKT-00137,CUS-00137,,2025-02-20T08:56:00+00:00,web,Could someone check this?,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-9D06DA34EBF0."
+TKT-00138,CUS-00138,,2025-02-23T08:34:00+00:00,chat,Help with a recent purchase,"Hello, There is a pending charge and no order in my account. My reference is CHK-E0521109F3AA."
+TKT-00139,CUS-00139,ORD-00139,2025-03-23T14:36:00+00:00,email,Could someone check this?,"Quick question for your team. I got a refund email, but the money has not reached my account. My reference is ORD-00139."
+TKT-00140,CUS-00140,,2025-02-25T00:05:00+00:00,web,Question about my purchase,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-6302C9F0357B.
+TKT-00141,CUS-00141,ORD-00141,2025-03-26T03:35:00+00:00,web,Checkout or order help,Quick question for your team. Tracking has not moved since the package left the warehouse. My reference is ORD-00141.
+TKT-00142,CUS-00142,ORD-00142,2025-02-16T04:08:00+00:00,email,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00142."
+TKT-00143,CUS-00143,,2025-02-01T14:36:00+00:00,chat,Question about my purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-7C37B4264D5E."
+TKT-00144,CUS-00144,,2025-02-01T14:12:00+00:00,email,Question about my purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-905E25497119."
+TKT-00145,CUS-00145,,2025-02-24T15:11:00+00:00,email,Purchase support request,"Hi support, There is a pending charge and no order in my account. My reference is CHK-8765ACDEB821."
+TKT-00146,CUS-00146,ORD-00146,2025-02-19T18:29:00+00:00,chat,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00146."
+TKT-00147,CUS-00147,ORD-00147,2025-02-20T13:51:00+00:00,email,Purchase support request,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00147."
+TKT-00148,CUS-00148,ORD-00148,2025-02-15T13:39:00+00:00,chat,Help with a recent purchase,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00148."
+TKT-00149,CUS-00149,ORD-00149,2025-04-25T01:03:00+00:00,email,Checkout or order help,Checking in about my purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00149.
+TKT-00150,CUS-00150,ORD-00150,2025-02-18T01:06:00+00:00,web,Help with a recent purchase,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00150."
+TKT-00151,CUS-00151,ORD-00151,2025-02-16T08:28:00+00:00,chat,Could someone check this?,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00151.
+TKT-00152,CUS-00152,ORD-00152,2025-02-25T13:33:00+00:00,email,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00152.
+TKT-00153,CUS-00153,ORD-00153,2025-02-18T16:17:00+00:00,email,Purchase support request,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00153."
+TKT-00154,CUS-00154,ORD-00154,2025-02-24T16:48:00+00:00,web,Question about my purchase,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00154.
+TKT-00155,CUS-00155,,2025-02-15T03:55:00+00:00,chat,Checkout or order help,"Hi support, There is a pending charge and no order in my account. My reference is CHK-833984B0A33D."
+TKT-00156,CUS-00156,ORD-00156,2025-02-22T10:31:00+00:00,email,Purchase support request,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00156."
+TKT-00157,CUS-00157,ORD-00157,2025-02-19T06:12:00+00:00,chat,Checkout or order help,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00157."
+TKT-00158,CUS-00158,ORD-00158,2025-02-15T05:57:00+00:00,email,Purchase support request,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00158.
+TKT-00159,CUS-00159,ORD-00159,2025-02-21T06:05:00+00:00,email,Purchase support request,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00159."
+TKT-00160,CUS-00160,,2025-02-22T16:49:00+00:00,chat,Help with a recent purchase,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-C2464E46215E.
+TKT-00161,CUS-00161,,2025-02-21T10:40:00+00:00,email,Question about my purchase,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-9D9611367995.
+TKT-00162,CUS-00162,ORD-00162,2025-03-26T03:01:00+00:00,chat,Could someone check this?,Quick question for your team. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00162.
+TKT-00163,CUS-00163,ORD-00163,2025-02-04T13:31:00+00:00,web,Help with a recent purchase,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00163."
+TKT-00164,CUS-00164,,2025-02-23T03:43:00+00:00,email,Help with a recent purchase,"Hello, There is a pending charge and no order in my account. My reference is CHK-890B46904935."
+TKT-00165,CUS-00165,ORD-00165,2025-02-21T20:41:00+00:00,web,Question about my purchase,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00165."
+TKT-00166,CUS-00166,ORD-00166,2025-02-22T10:11:00+00:00,web,Could someone check this?,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00166.
+TKT-00167,CUS-00167,ORD-00167,2025-02-22T15:21:00+00:00,email,Could someone check this?,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00167."
+TKT-00168,CUS-00168,ORD-00168,2025-02-15T02:30:00+00:00,chat,Could someone check this?,"Hello, There are two entries from your store, one still pending. My reference is ORD-00168."
+TKT-00169,CUS-00169,ORD-00169,2025-04-09T13:21:00+00:00,chat,Could someone check this?,Checking in about my purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00169.
+TKT-00170,CUS-00170,ORD-00170,2025-02-04T13:36:00+00:00,chat,Question about my purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00170.
+TKT-00171,CUS-00171,ORD-00171,2025-02-20T22:14:00+00:00,web,Could someone check this?,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00171."
+TKT-00172,CUS-00172,ORD-00172,2025-03-28T10:21:00+00:00,web,Checkout or order help,Quick question for your team. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00172.
+TKT-00173,CUS-00173,ORD-00173,2025-02-08T13:11:00+00:00,web,Checkout or order help,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00173."
+TKT-00174,CUS-00174,ORD-00174,2025-03-10T14:05:00+00:00,chat,Purchase support request,I need some help with a purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00174.
+TKT-00175,CUS-00175,ORD-00175,2025-04-25T23:38:00+00:00,email,Question about my purchase,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00175."
+TKT-00176,CUS-00176,,2025-02-20T01:43:00+00:00,web,Purchase support request,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-C1981EF54819."
+TKT-00177,CUS-00177,ORD-00177,2025-02-20T21:00:00+00:00,email,Question about my purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00177.
+TKT-00178,CUS-00178,ORD-00178,2025-02-19T07:12:00+00:00,web,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00178."
+TKT-00179,CUS-00179,ORD-00179,2025-02-28T11:09:00+00:00,chat,Question about my purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00179.
+TKT-00180,CUS-00180,ORD-00180,2025-02-27T13:52:00+00:00,chat,Checkout or order help,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00180."
+TKT-00181,CUS-00181,ORD-00181,2025-02-13T05:26:00+00:00,chat,Help with a recent purchase,"Hi support, I see two completed charges for one purchase. My reference is ORD-00181."
+TKT-00182,CUS-00182,ORD-00182,2025-02-18T09:17:00+00:00,chat,Checkout or order help,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00182."
+TKT-00183,CUS-00183,ORD-00183,2025-02-23T23:00:00+00:00,chat,Purchase support request,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00183."
+TKT-00184,CUS-00184,ORD-00184,2025-02-20T13:49:00+00:00,chat,Could someone check this?,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00184."
+TKT-00185,CUS-00185,ORD-00185,2025-02-22T22:38:00+00:00,web,Checkout or order help,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00185."
+TKT-00186,CUS-00186,ORD-00186,2025-02-15T12:17:00+00:00,chat,Question about my purchase,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00186."
+TKT-00187,CUS-00187,ORD-00187,2025-02-21T15:52:00+00:00,web,Purchase support request,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00187."
+TKT-00188,CUS-00188,ORD-00188,2025-02-16T09:30:00+00:00,email,Could someone check this?,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00188."
+TKT-00189,CUS-00189,ORD-00189,2025-02-27T19:18:00+00:00,web,Could someone check this?,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00189."
+TKT-00190,CUS-00190,ORD-00190,2025-04-30T06:03:00+00:00,email,Purchase support request,Checking in about my purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00190.
+TKT-00191,CUS-00191,ORD-00191,2025-03-22T01:06:00+00:00,chat,Could someone check this?,Quick question for your team. The payment screen says my card could not be accepted. My reference is ORD-00191.
+TKT-00192,CUS-00192,ORD-00192,2025-03-24T12:50:00+00:00,email,Could someone check this?,I need some help with a purchase. The payment screen says my card could not be accepted. My reference is ORD-00192.
+TKT-00193,CUS-00193,ORD-00193,2025-02-22T05:48:00+00:00,chat,Checkout or order help,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00193."
+TKT-00194,CUS-00194,,2025-04-25T16:37:00+00:00,email,Purchase support request,I'd appreciate an update. There is a pending charge and no order in my account. My reference is CHK-98E82BFEFA48.
+TKT-00195,CUS-00195,ORD-00195,2025-02-21T10:27:00+00:00,email,Help with a recent purchase,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00195."
+TKT-00196,CUS-00196,ORD-00196,2025-02-28T15:54:00+00:00,email,Question about my purchase,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00196."
+TKT-00197,CUS-00197,ORD-00197,2025-02-23T22:52:00+00:00,email,Could someone check this?,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00197."
+TKT-00198,CUS-00198,ORD-00198,2025-02-17T01:16:00+00:00,chat,Question about my purchase,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00198."
+TKT-00199,CUS-00199,ORD-00199,2025-04-19T02:19:00+00:00,email,Help with a recent purchase,"I'd appreciate an update. I got a refund email, but the money has not reached my account. My reference is ORD-00199."
+TKT-00200,CUS-00200,ORD-00200,2025-02-20T17:10:00+00:00,web,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00200."
+TKT-00201,CUS-00201,ORD-00201,2025-04-05T14:28:00+00:00,email,Help with a recent purchase,Checking in about my purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00201.
+TKT-00202,CUS-00202,ORD-00202,2025-02-13T23:31:00+00:00,email,Purchase support request,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00202."
+TKT-00203,CUS-00203,ORD-00203,2025-02-23T04:39:00+00:00,chat,Question about my purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00203.
+TKT-00204,CUS-00204,ORD-00204,2025-04-21T16:39:00+00:00,web,Could someone check this?,Checking in about my purchase. The payment screen says my card could not be accepted. My reference is ORD-00204.
+TKT-00205,CUS-00205,ORD-00205,2025-04-14T06:21:00+00:00,chat,Purchase support request,Checking in about my purchase. The payment screen says my card could not be accepted. My reference is ORD-00205.
+TKT-00206,CUS-00206,,2025-02-22T06:24:00+00:00,chat,Purchase support request,"Hello, There is a pending charge and no order in my account. My reference is CHK-EF963F2EE1F9."
+TKT-00207,CUS-00207,ORD-00207,2025-02-22T15:46:00+00:00,email,Question about my purchase,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00207."
+TKT-00208,CUS-00208,,2025-02-24T14:58:00+00:00,web,Checkout or order help,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-9051A53D768A.
+TKT-00209,CUS-00209,ORD-00209,2025-02-22T20:26:00+00:00,email,Could someone check this?,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00209.
+TKT-00210,CUS-00210,ORD-00210,2025-02-23T00:13:00+00:00,chat,Purchase support request,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00210."
+TKT-00211,CUS-00211,ORD-00211,2025-02-19T14:00:00+00:00,chat,Could someone check this?,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00211.
+TKT-00212,CUS-00212,,2025-03-18T22:58:00+00:00,email,Could someone check this?,"I need some help with a purchase. My bank shows a charge, but the order never appeared. My reference is CHK-766F1A28D477."
+TKT-00213,CUS-00213,ORD-00213,2025-03-10T14:15:00+00:00,email,Help with a recent purchase,I need some help with a purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00213.
+TKT-00214,CUS-00214,ORD-00214,2025-04-25T22:49:00+00:00,email,Could someone check this?,"I'd appreciate an update. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00214."
+TKT-00215,CUS-00215,ORD-00215,2025-03-31T18:18:00+00:00,chat,Checkout or order help,"Quick question for your team. I got a refund email, but the money has not reached my account. My reference is ORD-00215."
+TKT-00216,CUS-00216,ORD-00216,2025-02-21T12:03:00+00:00,web,Could someone check this?,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00216."
+TKT-00217,CUS-00217,ORD-00217,2025-02-20T07:21:00+00:00,chat,Could someone check this?,"Hello, I see two completed charges for one purchase. My reference is ORD-00217."
+TKT-00218,CUS-00218,ORD-00218,2025-02-22T04:59:00+00:00,email,Purchase support request,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00218."
+TKT-00219,CUS-00219,ORD-00219,2025-02-18T21:02:00+00:00,email,Checkout or order help,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00219."
+TKT-00220,CUS-00220,ORD-00220,2025-02-19T01:07:00+00:00,email,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00220.
+TKT-00221,CUS-00221,ORD-00221,2025-03-22T04:02:00+00:00,email,Help with a recent purchase,"Quick question for your team. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00221."
+TKT-00222,CUS-00222,ORD-00222,2025-02-26T20:35:00+00:00,email,Purchase support request,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00222."
+TKT-00223,CUS-00223,,2025-03-18T11:59:00+00:00,email,Could someone check this?,Quick question for your team. There is a pending charge and no order in my account. My reference is CHK-667FD7833F70.
+TKT-00224,CUS-00224,ORD-00224,2025-02-26T18:40:00+00:00,email,Question about my purchase,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00224."
+TKT-00225,CUS-00225,,2025-04-21T00:40:00+00:00,chat,Help with a recent purchase,Checking in about my purchase. There is a pending charge and no order in my account. My reference is CHK-713F175042DA.
+TKT-00226,CUS-00226,ORD-00226,2025-02-23T05:28:00+00:00,email,Purchase support request,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00226."
+TKT-00227,CUS-00227,ORD-00227,2025-02-15T04:43:00+00:00,chat,Question about my purchase,"Hello, I see two completed charges for one purchase. My reference is ORD-00227."
+TKT-00228,CUS-00228,ORD-00228,2025-02-25T15:45:00+00:00,chat,Help with a recent purchase,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00228."
+TKT-00229,CUS-00229,ORD-00229,2025-02-21T05:26:00+00:00,email,Checkout or order help,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00229."
+TKT-00230,CUS-00230,ORD-00230,2025-03-20T11:53:00+00:00,email,Checkout or order help,"I need some help with a purchase. I got a refund email, but the money has not reached my account. My reference is ORD-00230."
+TKT-00231,CUS-00231,ORD-00231,2025-04-30T23:22:00+00:00,web,Help with a recent purchase,"Checking in about my purchase. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00231."
+TKT-00232,CUS-00232,ORD-00232,2025-02-15T15:20:00+00:00,web,Could someone check this?,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00232."
+TKT-00233,CUS-00233,ORD-00233,2025-02-16T20:29:00+00:00,web,Question about my purchase,"Hi support, I see two completed charges for one purchase. My reference is ORD-00233."
+TKT-00234,CUS-00234,,2025-02-01T13:40:00+00:00,web,Help with a recent purchase,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-F655ABFED2EB."
+TKT-00235,CUS-00235,ORD-00235,2025-03-01T19:41:00+00:00,chat,Purchase support request,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00235."
+TKT-00236,CUS-00236,,2025-02-23T14:42:00+00:00,chat,Help with a recent purchase,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-A909EC7D2E77.
+TKT-00237,CUS-00237,ORD-00237,2025-02-20T18:48:00+00:00,chat,Purchase support request,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00237."
+TKT-00238,CUS-00238,ORD-00238,2025-02-04T13:47:00+00:00,email,Help with a recent purchase,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00238."
+TKT-00239,CUS-00239,,2025-02-17T22:34:00+00:00,chat,Purchase support request,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-BE90B67109FD.
+TKT-00240,CUS-00240,ORD-00240,2025-02-18T07:20:00+00:00,email,Help with a recent purchase,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00240."
+TKT-00241,CUS-00241,ORD-00241,2025-03-18T07:25:00+00:00,web,Could someone check this?,Quick question for your team. I see two completed charges for one purchase. My reference is ORD-00241.
+TKT-00242,CUS-00242,,2025-02-17T21:27:00+00:00,email,Question about my purchase,"Hello, There is a pending charge and no order in my account. My reference is CHK-DDFF315B1034."
+TKT-00243,CUS-00243,,2025-02-19T17:03:00+00:00,web,Help with a recent purchase,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-2E184936908C."
+TKT-00244,CUS-00244,ORD-00244,2025-02-25T18:37:00+00:00,email,Help with a recent purchase,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00244."
+TKT-00245,CUS-00245,ORD-00245,2025-03-23T02:17:00+00:00,web,Help with a recent purchase,"Quick question for your team. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00245."
+TKT-00246,CUS-00246,,2025-02-21T11:16:00+00:00,chat,Purchase support request,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-0BFB8A6BAE90."
+TKT-00247,CUS-00247,ORD-00247,2025-02-17T06:08:00+00:00,web,Checkout or order help,"Hello, I see two completed charges for one purchase. My reference is ORD-00247."
+TKT-00248,CUS-00248,ORD-00248,2025-02-16T23:20:00+00:00,web,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00248."
+TKT-00249,CUS-00249,ORD-00249,2025-03-01T15:23:00+00:00,email,Checkout or order help,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00249."
+TKT-00250,CUS-00250,ORD-00250,2025-02-13T13:39:00+00:00,web,Checkout or order help,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00250."
+TKT-00251,CUS-00251,ORD-00251,2025-02-24T04:14:00+00:00,email,Checkout or order help,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00251."
+TKT-00252,CUS-00252,ORD-00252,2025-03-19T15:37:00+00:00,chat,Purchase support request,Quick question for your team. The payment screen says my card could not be accepted. My reference is ORD-00252.
+TKT-00253,CUS-00253,ORD-00253,2025-02-22T12:18:00+00:00,email,Help with a recent purchase,"Hi support, I see two completed charges for one purchase. My reference is ORD-00253."
+TKT-00254,CUS-00254,ORD-00254,2025-02-17T12:01:00+00:00,email,Purchase support request,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00254.
+TKT-00255,CUS-00255,ORD-00255,2025-02-25T02:08:00+00:00,web,Purchase support request,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00255."
+TKT-00256,CUS-00256,ORD-00256,2025-02-08T13:34:00+00:00,email,Help with a recent purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00256."
+TKT-00257,CUS-00257,ORD-00257,2025-03-27T21:54:00+00:00,email,Purchase support request,I need some help with a purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00257.
+TKT-00258,CUS-00258,ORD-00258,2025-04-05T13:42:00+00:00,email,Checkout or order help,I'd appreciate an update. Payment kept spinning and checkout stopped loading. My reference is ORD-00258.
+TKT-00259,CUS-00259,ORD-00259,2025-02-13T16:59:00+00:00,chat,Help with a recent purchase,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00259."
+TKT-00260,CUS-00260,ORD-00260,2025-02-22T10:22:00+00:00,email,Question about my purchase,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00260."
+TKT-00261,CUS-00261,ORD-00261,2025-02-22T19:21:00+00:00,chat,Purchase support request,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00261."
+TKT-00262,CUS-00262,,2025-02-24T05:35:00+00:00,chat,Could someone check this?,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-9473F63C52DF.
+TKT-00263,CUS-00263,ORD-00263,2025-02-23T20:16:00+00:00,chat,Checkout or order help,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00263.
+TKT-00264,CUS-00264,,2025-03-16T10:50:00+00:00,chat,Help with a recent purchase,Quick question for your team. There is a pending charge and no order in my account. My reference is CHK-B0B68C59612D.
+TKT-00265,CUS-00265,ORD-00265,2025-02-08T13:38:00+00:00,web,Checkout or order help,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00265."
+TKT-00266,CUS-00266,ORD-00266,2025-02-08T14:17:00+00:00,email,Checkout or order help,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00266."
+TKT-00267,CUS-00267,ORD-00267,2025-03-01T23:48:00+00:00,chat,Help with a recent purchase,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00267."
+TKT-00268,CUS-00268,,2025-02-01T13:17:00+00:00,web,Question about my purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-C9E8F1F50BA2."
+TKT-00269,CUS-00269,,2025-02-01T14:26:00+00:00,chat,Checkout or order help,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-47C1091AF022."
+TKT-00270,CUS-00270,ORD-00270,2025-02-08T14:21:00+00:00,email,Checkout or order help,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00270.
+TKT-00271,CUS-00271,ORD-00271,2025-02-16T00:04:00+00:00,email,Could someone check this?,"Hello, There are two entries from your store, one still pending. My reference is ORD-00271."
+TKT-00272,CUS-00272,,2025-04-23T08:36:00+00:00,chat,Could someone check this?,I'd appreciate an update. There is a pending charge and no order in my account. My reference is CHK-567776D4563E.
+TKT-00273,CUS-00273,,2025-02-19T23:10:00+00:00,email,Could someone check this?,"Hi support, There is a pending charge and no order in my account. My reference is CHK-D4F4DA99F9BD."
+TKT-00274,CUS-00274,ORD-00274,2025-02-13T20:50:00+00:00,chat,Question about my purchase,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00274."
+TKT-00275,CUS-00275,ORD-00275,2025-02-04T13:23:00+00:00,web,Question about my purchase,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00275."
+TKT-00276,CUS-00276,,2025-04-02T14:34:00+00:00,web,Question about my purchase,"Checking in about my purchase. My bank shows a charge, but the order never appeared. My reference is CHK-FAD2452C21A0."
+TKT-00277,CUS-00277,,2025-02-18T00:33:00+00:00,email,Purchase support request,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-C159B2556743."
+TKT-00278,CUS-00278,,2025-02-01T13:54:00+00:00,chat,Purchase support request,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-FEA693CF437A."
+TKT-00279,CUS-00279,ORD-00279,2025-02-25T12:55:00+00:00,email,Checkout or order help,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00279.
+TKT-00280,CUS-00280,ORD-00280,2025-02-26T16:05:00+00:00,chat,Checkout or order help,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00280."
+TKT-00281,CUS-00281,ORD-00281,2025-04-30T03:46:00+00:00,chat,Help with a recent purchase,Checking in about my purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00281.
+TKT-00282,CUS-00282,ORD-00282,2025-02-13T23:56:00+00:00,web,Checkout or order help,"Hello, I see two completed charges for one purchase. My reference is ORD-00282."
+TKT-00283,CUS-00283,ORD-00283,2025-03-21T10:16:00+00:00,web,Help with a recent purchase,I need some help with a purchase. I see two completed charges for one purchase. My reference is ORD-00283.
+TKT-00284,CUS-00284,ORD-00284,2025-02-23T19:19:00+00:00,web,Checkout or order help,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00284."
+TKT-00285,CUS-00285,ORD-00285,2025-02-20T04:03:00+00:00,chat,Question about my purchase,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00285."
+TKT-00286,CUS-00286,ORD-00286,2025-02-08T14:10:00+00:00,web,Question about my purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00286."
+TKT-00287,CUS-00287,ORD-00287,2025-02-23T12:39:00+00:00,web,Could someone check this?,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00287."
+TKT-00288,CUS-00288,ORD-00288,2025-02-19T10:23:00+00:00,chat,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00288.
+TKT-00289,CUS-00289,ORD-00289,2025-04-16T15:06:00+00:00,web,Question about my purchase,Checking in about my purchase. The payment screen says my card could not be accepted. My reference is ORD-00289.
+TKT-00290,CUS-00290,,2025-02-15T02:51:00+00:00,email,Question about my purchase,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-AA1122598FFA.
+TKT-00291,CUS-00291,ORD-00291,2025-02-22T08:46:00+00:00,chat,Question about my purchase,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00291."
+TKT-00292,CUS-00292,,2025-02-14T20:49:00+00:00,web,Question about my purchase,"Hi support, There is a pending charge and no order in my account. My reference is CHK-D83E3532313E."
+TKT-00293,CUS-00293,ORD-00293,2025-02-08T13:38:00+00:00,web,Question about my purchase,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00293."
+TKT-00294,CUS-00294,ORD-00294,2025-04-14T12:21:00+00:00,chat,Could someone check this?,I'd appreciate an update. I see two completed charges for one purchase. My reference is ORD-00294.
+TKT-00295,CUS-00295,,2025-02-22T10:07:00+00:00,web,Help with a recent purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-935B58606E87."
+TKT-00296,CUS-00296,ORD-00296,2025-02-19T19:26:00+00:00,chat,Could someone check this?,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00296."
+TKT-00297,CUS-00297,ORD-00297,2025-02-17T19:24:00+00:00,email,Could someone check this?,"Hello, I see two completed charges for one purchase. My reference is ORD-00297."
+TKT-00298,CUS-00298,,2025-02-19T12:13:00+00:00,email,Purchase support request,"Hello, There is a pending charge and no order in my account. My reference is CHK-BC980C286DA2."
+TKT-00299,CUS-00299,ORD-00299,2025-04-22T04:39:00+00:00,chat,Checkout or order help,"Checking in about my purchase. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00299."
+TKT-00300,CUS-00300,ORD-00300,2025-02-22T05:12:00+00:00,email,Help with a recent purchase,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00300."
+TKT-00301,CUS-00301,ORD-00301,2025-03-17T09:22:00+00:00,email,Could someone check this?,Quick question for your team. Payment kept spinning and checkout stopped loading. My reference is ORD-00301.
+TKT-00302,CUS-00302,,2025-03-17T21:40:00+00:00,chat,Help with a recent purchase,"I need some help with a purchase. My bank shows a charge, but the order never appeared. My reference is CHK-D7372D8FB41C."
+TKT-00303,CUS-00303,ORD-00303,2025-04-24T10:20:00+00:00,chat,Help with a recent purchase,Checking in about my purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00303.
+TKT-00304,CUS-00304,ORD-00304,2025-03-20T04:08:00+00:00,web,Help with a recent purchase,"Quick question for your team. There are two entries from your store, one still pending. My reference is ORD-00304."
+TKT-00305,CUS-00305,ORD-00305,2025-02-20T09:32:00+00:00,email,Help with a recent purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00305.
+TKT-00306,CUS-00306,,2025-02-01T13:12:00+00:00,web,Purchase support request,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-77874F86638F."
+TKT-00307,CUS-00307,,2025-03-03T14:25:00+00:00,email,Question about my purchase,"Quick question for your team. My bank shows a charge, but the order never appeared. My reference is CHK-001A95450AC8."
+TKT-00308,CUS-00308,ORD-00308,2025-04-23T02:11:00+00:00,web,Question about my purchase,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00308."
+TKT-00309,CUS-00309,ORD-00309,2025-03-24T10:07:00+00:00,web,Question about my purchase,"I need some help with a purchase. I got a refund email, but the money has not reached my account. My reference is ORD-00309."
+TKT-00310,CUS-00310,ORD-00310,2025-02-28T22:50:00+00:00,web,Purchase support request,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00310.
+TKT-00311,CUS-00311,ORD-00311,2025-04-15T03:58:00+00:00,email,Purchase support request,I'd appreciate an update. The payment screen says my card could not be accepted. My reference is ORD-00311.
+TKT-00312,CUS-00312,,2025-02-14T12:56:00+00:00,web,Checkout or order help,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-CF349EDEA71E."
+TKT-00313,CUS-00313,ORD-00313,2025-02-23T14:58:00+00:00,email,Could someone check this?,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00313.
+TKT-00314,CUS-00314,,2025-02-22T04:34:00+00:00,chat,Help with a recent purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-B63008C7EEB1."
+TKT-00315,CUS-00315,ORD-00315,2025-02-24T22:03:00+00:00,chat,Could someone check this?,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00315."
+TKT-00316,CUS-00316,ORD-00316,2025-02-21T22:34:00+00:00,web,Could someone check this?,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00316."
+TKT-00317,CUS-00317,,2025-04-23T23:38:00+00:00,email,Question about my purchase,I'd appreciate an update. There is a pending charge and no order in my account. My reference is CHK-9714DF3E2184.
+TKT-00318,CUS-00318,ORD-00318,2025-02-25T00:14:00+00:00,email,Checkout or order help,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00318."
+TKT-00319,CUS-00319,ORD-00319,2025-02-15T09:15:00+00:00,web,Help with a recent purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00319.
+TKT-00320,CUS-00320,,2025-04-02T13:20:00+00:00,email,Help with a recent purchase,"Checking in about my purchase. My bank shows a charge, but the order never appeared. My reference is CHK-123ABBB5986F."
+TKT-00321,CUS-00321,ORD-00321,2025-02-22T22:44:00+00:00,chat,Question about my purchase,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00321."
+TKT-00322,CUS-00322,ORD-00322,2025-03-01T00:48:00+00:00,web,Help with a recent purchase,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00322."
+TKT-00323,CUS-00323,ORD-00323,2025-02-19T07:24:00+00:00,web,Help with a recent purchase,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00323."
+TKT-00324,CUS-00324,ORD-00324,2025-02-19T18:40:00+00:00,web,Question about my purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00324."
+TKT-00325,CUS-00325,,2025-02-18T14:38:00+00:00,web,Purchase support request,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-F387C31642B8.
+TKT-00326,CUS-00326,ORD-00326,2025-02-24T20:22:00+00:00,email,Help with a recent purchase,"Hi support, I see two completed charges for one purchase. My reference is ORD-00326."
+TKT-00327,CUS-00327,ORD-00327,2025-02-18T12:51:00+00:00,email,Checkout or order help,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00327."
+TKT-00328,CUS-00328,ORD-00328,2025-02-17T09:45:00+00:00,web,Could someone check this?,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00328."
+TKT-00329,CUS-00329,,2025-02-01T13:57:00+00:00,chat,Could someone check this?,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-1C2BEE16C766."
+TKT-00330,CUS-00330,ORD-00330,2025-02-08T13:21:00+00:00,web,Help with a recent purchase,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00330.
+TKT-00331,CUS-00331,ORD-00331,2025-03-15T11:28:00+00:00,web,Question about my purchase,"Quick question for your team. There are two entries from your store, one still pending. My reference is ORD-00331."
+TKT-00332,CUS-00332,,2025-02-16T12:12:00+00:00,email,Help with a recent purchase,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-1BD536E480B9."
+TKT-00333,CUS-00333,ORD-00333,2025-05-01T00:10:00+00:00,chat,Purchase support request,I'd appreciate an update. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00333.
+TKT-00334,CUS-00334,ORD-00334,2025-04-22T20:57:00+00:00,chat,Help with a recent purchase,I'd appreciate an update. Payment kept spinning and checkout stopped loading. My reference is ORD-00334.
+TKT-00335,CUS-00335,ORD-00335,2025-02-19T21:07:00+00:00,email,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00335."
+TKT-00336,CUS-00336,ORD-00336,2025-04-20T23:37:00+00:00,email,Could someone check this?,I'd appreciate an update. Tracking has not moved since the package left the warehouse. My reference is ORD-00336.
+TKT-00337,CUS-00337,ORD-00337,2025-02-08T14:13:00+00:00,chat,Could someone check this?,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00337."
+TKT-00338,CUS-00338,ORD-00338,2025-02-18T04:32:00+00:00,web,Question about my purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00338.
+TKT-00339,CUS-00339,ORD-00339,2025-03-01T21:10:00+00:00,email,Help with a recent purchase,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00339."
+TKT-00340,CUS-00340,,2025-02-18T13:27:00+00:00,chat,Question about my purchase,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-5A788776C6EA."
+TKT-00341,CUS-00341,ORD-00341,2025-02-21T13:12:00+00:00,email,Could someone check this?,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00341."
+TKT-00342,CUS-00342,,2025-02-17T15:08:00+00:00,email,Could someone check this?,"Hello, There is a pending charge and no order in my account. My reference is CHK-F51029C583D9."
+TKT-00343,CUS-00343,,2025-02-01T14:34:00+00:00,email,Help with a recent purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-47AEADBDD688."
+TKT-00344,CUS-00344,ORD-00344,2025-02-25T16:51:00+00:00,email,Help with a recent purchase,"Hello, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00344."
+TKT-00345,CUS-00345,ORD-00345,2025-02-27T22:20:00+00:00,email,Purchase support request,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00345."
+TKT-00346,CUS-00346,,2025-02-14T05:11:00+00:00,chat,Help with a recent purchase,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-50C6364611A9."
+TKT-00347,CUS-00347,ORD-00347,2025-02-20T05:01:00+00:00,email,Question about my purchase,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00347."
+TKT-00348,CUS-00348,,2025-02-17T00:56:00+00:00,chat,Help with a recent purchase,"Hi support, There is a pending charge and no order in my account. My reference is CHK-4F9D0E14FC66."
+TKT-00349,CUS-00349,ORD-00349,2025-02-13T20:47:00+00:00,web,Help with a recent purchase,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00349."
+TKT-00350,CUS-00350,,2025-04-25T01:48:00+00:00,email,Could someone check this?,"Checking in about my purchase. My bank shows a charge, but the order never appeared. My reference is CHK-900BF34B799C."
+TKT-00351,CUS-00351,ORD-00351,2025-02-27T06:53:00+00:00,chat,Help with a recent purchase,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00351.
+TKT-00352,CUS-00352,ORD-00352,2025-02-08T14:28:00+00:00,email,Could someone check this?,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00352."
+TKT-00353,CUS-00353,ORD-00353,2025-03-01T07:31:00+00:00,email,Help with a recent purchase,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00353."
+TKT-00354,CUS-00354,ORD-00354,2025-03-22T06:00:00+00:00,email,Checkout or order help,I need some help with a purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00354.
+TKT-00355,CUS-00355,ORD-00355,2025-04-20T01:11:00+00:00,email,Checkout or order help,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00355."
+TKT-00356,CUS-00356,ORD-00356,2025-03-26T00:04:00+00:00,web,Help with a recent purchase,I need some help with a purchase. The payment screen says my card could not be accepted. My reference is ORD-00356.
+TKT-00357,CUS-00357,ORD-00357,2025-03-20T19:40:00+00:00,chat,Checkout or order help,Quick question for your team. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00357.
+TKT-00358,CUS-00358,ORD-00358,2025-02-04T13:22:00+00:00,email,Checkout or order help,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00358."
+TKT-00359,CUS-00359,ORD-00359,2025-02-17T14:35:00+00:00,web,Checkout or order help,"Hello, There are two entries from your store, one still pending. My reference is ORD-00359."
+TKT-00360,CUS-00360,ORD-00360,2025-02-19T21:21:00+00:00,chat,Question about my purchase,"Hello, There are two entries from your store, one still pending. My reference is ORD-00360."
+TKT-00361,CUS-00361,ORD-00361,2025-02-19T06:45:00+00:00,web,Help with a recent purchase,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00361."
+TKT-00362,CUS-00362,ORD-00362,2025-02-23T00:47:00+00:00,chat,Help with a recent purchase,"Hi support, I see two completed charges for one purchase. My reference is ORD-00362."
+TKT-00363,CUS-00363,ORD-00363,2025-03-25T08:08:00+00:00,web,Help with a recent purchase,"I need some help with a purchase. I got a refund email, but the money has not reached my account. My reference is ORD-00363."
+TKT-00364,CUS-00364,ORD-00364,2025-04-09T14:34:00+00:00,chat,Checkout or order help,Checking in about my purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00364.
+TKT-00365,CUS-00365,ORD-00365,2025-02-08T13:25:00+00:00,web,Could someone check this?,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00365.
+TKT-00366,CUS-00366,,2025-03-03T14:29:00+00:00,web,Question about my purchase,"I need some help with a purchase. My bank shows a charge, but the order never appeared. My reference is CHK-C7B5F3E5DC55."
+TKT-00367,CUS-00367,ORD-00367,2025-02-15T04:08:00+00:00,chat,Question about my purchase,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00367."
+TKT-00368,CUS-00368,ORD-00368,2025-02-08T14:16:00+00:00,email,Could someone check this?,Could you take a look? My estimated delivery date passed and I still have no tracking number. My reference is ORD-00368.
+TKT-00369,CUS-00369,ORD-00369,2025-02-22T11:49:00+00:00,email,Question about my purchase,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00369."
+TKT-00370,CUS-00370,ORD-00370,2025-02-04T14:21:00+00:00,web,Could someone check this?,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00370."
+TKT-00371,CUS-00371,ORD-00371,2025-02-24T08:22:00+00:00,web,Checkout or order help,"Hello, I see two completed charges for one purchase. My reference is ORD-00371."
+TKT-00372,CUS-00372,ORD-00372,2025-02-04T13:17:00+00:00,email,Help with a recent purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00372.
+TKT-00373,CUS-00373,ORD-00373,2025-02-24T06:45:00+00:00,web,Question about my purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00373.
+TKT-00374,CUS-00374,ORD-00374,2025-04-25T23:46:00+00:00,web,Checkout or order help,"I'd appreciate an update. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00374."
+TKT-00375,CUS-00375,ORD-00375,2025-02-23T15:01:00+00:00,web,Help with a recent purchase,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00375."
+TKT-00376,CUS-00376,,2025-02-01T13:53:00+00:00,web,Help with a recent purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-9687BFABC5AF."
+TKT-00377,CUS-00377,ORD-00377,2025-02-22T01:40:00+00:00,email,Checkout or order help,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00377."
+TKT-00378,CUS-00378,,2025-02-20T04:51:00+00:00,chat,Purchase support request,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-BA56E7F15CF4.
+TKT-00379,CUS-00379,ORD-00379,2025-02-19T08:57:00+00:00,web,Purchase support request,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00379."
+TKT-00380,CUS-00380,ORD-00380,2025-03-24T03:36:00+00:00,chat,Question about my purchase,"I need some help with a purchase. There are two entries from your store, one still pending. My reference is ORD-00380."
+TKT-00381,CUS-00381,ORD-00381,2025-02-04T14:35:00+00:00,email,Question about my purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00381.
+TKT-00382,CUS-00382,ORD-00382,2025-02-18T02:12:00+00:00,web,Could someone check this?,Could you take a look? The payment screen says my card could not be accepted. My reference is ORD-00382.
+TKT-00383,CUS-00383,,2025-03-03T14:06:00+00:00,chat,Help with a recent purchase,"Quick question for your team. My bank shows a charge, but the order never appeared. My reference is CHK-6B897EE35B56."
+TKT-00384,CUS-00384,ORD-00384,2025-02-15T05:59:00+00:00,web,Checkout or order help,"Hello, I see two completed charges for one purchase. My reference is ORD-00384."
+TKT-00385,CUS-00385,,2025-04-17T16:15:00+00:00,web,Help with a recent purchase,"Checking in about my purchase. My bank shows a charge, but the order never appeared. My reference is CHK-611B60A44875."
+TKT-00386,CUS-00386,ORD-00386,2025-03-22T06:54:00+00:00,web,Checkout or order help,Quick question for your team. The payment screen says my card could not be accepted. My reference is ORD-00386.
+TKT-00387,CUS-00387,ORD-00387,2025-04-18T22:43:00+00:00,email,Question about my purchase,I'd appreciate an update. Payment kept spinning and checkout stopped loading. My reference is ORD-00387.
+TKT-00388,CUS-00388,ORD-00388,2025-04-23T04:49:00+00:00,web,Checkout or order help,I'd appreciate an update. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00388.
+TKT-00389,CUS-00389,ORD-00389,2025-03-30T01:33:00+00:00,email,Help with a recent purchase,I need some help with a purchase. Tracking has not moved since the package left the warehouse. My reference is ORD-00389.
+TKT-00390,CUS-00390,ORD-00390,2025-04-29T10:00:00+00:00,web,Help with a recent purchase,"I'd appreciate an update. I got a refund email, but the money has not reached my account. My reference is ORD-00390."
+TKT-00391,CUS-00391,ORD-00391,2025-02-26T14:55:00+00:00,web,Help with a recent purchase,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00391."
+TKT-00392,CUS-00392,ORD-00392,2025-04-20T17:21:00+00:00,email,Purchase support request,"I'd appreciate an update. I got a refund email, but the money has not reached my account. My reference is ORD-00392."
+TKT-00393,CUS-00393,ORD-00393,2025-04-19T18:08:00+00:00,web,Purchase support request,Checking in about my purchase. I see two completed charges for one purchase. My reference is ORD-00393.
+TKT-00394,CUS-00394,,2025-04-02T13:22:00+00:00,email,Question about my purchase,"Checking in about my purchase. My bank shows a charge, but the order never appeared. My reference is CHK-9801F983765E."
+TKT-00395,CUS-00395,ORD-00395,2025-02-24T23:59:00+00:00,email,Purchase support request,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00395."
+TKT-00396,CUS-00396,ORD-00396,2025-04-20T11:55:00+00:00,email,Help with a recent purchase,"I'd appreciate an update. There are two entries from your store, one still pending. My reference is ORD-00396."
+TKT-00397,CUS-00397,ORD-00397,2025-04-21T23:18:00+00:00,chat,Purchase support request,"Checking in about my purchase. I got a refund email, but the money has not reached my account. My reference is ORD-00397."
+TKT-00398,CUS-00398,ORD-00398,2025-03-06T14:32:00+00:00,email,Checkout or order help,I need some help with a purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00398.
+TKT-00399,CUS-00399,,2025-03-17T09:19:00+00:00,email,Checkout or order help,I need some help with a purchase. There is a pending charge and no order in my account. My reference is CHK-7BC174B2BD68.
+TKT-00400,CUS-00400,ORD-00400,2025-02-08T13:23:00+00:00,web,Question about my purchase,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00400."
+TKT-00401,CUS-00401,ORD-00401,2025-02-15T20:09:00+00:00,email,Question about my purchase,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00401."
+TKT-00402,CUS-00402,ORD-00402,2025-02-21T05:50:00+00:00,email,Purchase support request,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00402."
+TKT-00403,CUS-00403,ORD-00403,2025-02-20T19:14:00+00:00,email,Checkout or order help,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00403."
+TKT-00404,CUS-00404,ORD-00404,2025-02-17T09:11:00+00:00,chat,Could someone check this?,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00404."
+TKT-00405,CUS-00405,ORD-00405,2025-02-26T21:00:00+00:00,web,Could someone check this?,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00405."
+TKT-00406,CUS-00406,ORD-00406,2025-02-13T16:21:00+00:00,chat,Question about my purchase,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00406.
+TKT-00407,CUS-00407,ORD-00407,2025-02-21T17:35:00+00:00,email,Could someone check this?,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00407."
+TKT-00408,CUS-00408,ORD-00408,2025-02-18T12:54:00+00:00,web,Purchase support request,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00408."
+TKT-00409,CUS-00409,ORD-00409,2025-04-19T20:10:00+00:00,email,Checkout or order help,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00409."
+TKT-00410,CUS-00410,ORD-00410,2025-02-25T08:28:00+00:00,chat,Purchase support request,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00410."
+TKT-00411,CUS-00411,ORD-00411,2025-02-24T21:01:00+00:00,email,Help with a recent purchase,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00411."
+TKT-00412,CUS-00412,,2025-02-20T09:10:00+00:00,email,Question about my purchase,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-3962D5D58EAF."
+TKT-00413,CUS-00413,ORD-00413,2025-02-24T15:19:00+00:00,chat,Could someone check this?,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00413."
+TKT-00414,CUS-00414,,2025-02-13T14:30:00+00:00,web,Could someone check this?,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-1AC4162653F3.
+TKT-00415,CUS-00415,ORD-00415,2025-04-24T09:35:00+00:00,chat,Help with a recent purchase,I'd appreciate an update. The payment screen says my card could not be accepted. My reference is ORD-00415.
+TKT-00416,CUS-00416,ORD-00416,2025-02-27T06:42:00+00:00,web,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00416.
+TKT-00417,CUS-00417,ORD-00417,2025-02-08T13:20:00+00:00,chat,Checkout or order help,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00417."
+TKT-00418,CUS-00418,,2025-02-22T05:23:00+00:00,web,Purchase support request,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-4C338B8AB72B."
+TKT-00419,CUS-00419,ORD-00419,2025-03-22T05:59:00+00:00,email,Purchase support request,"Quick question for your team. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00419."
+TKT-00420,CUS-00420,ORD-00420,2025-02-20T04:46:00+00:00,web,Help with a recent purchase,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00420."
+TKT-00421,CUS-00421,,2025-02-25T00:10:00+00:00,chat,Question about my purchase,"Hello, There is a pending charge and no order in my account. My reference is CHK-C8451DA41398."
+TKT-00422,CUS-00422,,2025-02-15T10:36:00+00:00,chat,Question about my purchase,"Hello, My bank shows a charge, but the order never appeared. My reference is CHK-F84D4F8542FD."
+TKT-00423,CUS-00423,ORD-00423,2025-02-28T01:27:00+00:00,email,Purchase support request,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00423."
+TKT-00424,CUS-00424,ORD-00424,2025-04-22T21:12:00+00:00,web,Could someone check this?,I'd appreciate an update. I see two completed charges for one purchase. My reference is ORD-00424.
+TKT-00425,CUS-00425,,2025-04-15T00:33:00+00:00,email,Help with a recent purchase,Checking in about my purchase. There is a pending charge and no order in my account. My reference is CHK-23A712A87DB3.
+TKT-00426,CUS-00426,ORD-00426,2025-03-31T13:07:00+00:00,email,Help with a recent purchase,Quick question for your team. Tracking has not moved since the package left the warehouse. My reference is ORD-00426.
+TKT-00427,CUS-00427,ORD-00427,2025-02-16T23:51:00+00:00,email,Checkout or order help,"Hi support, I see two completed charges for one purchase. My reference is ORD-00427."
+TKT-00428,CUS-00428,ORD-00428,2025-03-21T00:03:00+00:00,chat,Purchase support request,Quick question for your team. Payment kept spinning and checkout stopped loading. My reference is ORD-00428.
+TKT-00429,CUS-00429,ORD-00429,2025-02-23T19:17:00+00:00,web,Purchase support request,"Hi support, I see two completed charges for one purchase. My reference is ORD-00429."
+TKT-00430,CUS-00430,ORD-00430,2025-02-21T16:25:00+00:00,email,Checkout or order help,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00430."
+TKT-00431,CUS-00431,ORD-00431,2025-02-22T00:53:00+00:00,web,Purchase support request,"Hi support, I see two completed charges for one purchase. My reference is ORD-00431."
+TKT-00432,CUS-00432,ORD-00432,2025-02-21T11:16:00+00:00,web,Could someone check this?,"Hi support, I got a refund email, but the money has not reached my account. My reference is ORD-00432."
+TKT-00433,CUS-00433,ORD-00433,2025-04-30T17:07:00+00:00,chat,Checkout or order help,"I'd appreciate an update. I got a refund email, but the money has not reached my account. My reference is ORD-00433."
+TKT-00434,CUS-00434,ORD-00434,2025-03-18T22:37:00+00:00,web,Question about my purchase,"I need some help with a purchase. There are two entries from your store, one still pending. My reference is ORD-00434."
+TKT-00435,CUS-00435,ORD-00435,2025-04-21T02:51:00+00:00,chat,Checkout or order help,Checking in about my purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00435.
+TKT-00436,CUS-00436,ORD-00436,2025-04-21T22:58:00+00:00,email,Purchase support request,I'd appreciate an update. Tracking has not moved since the package left the warehouse. My reference is ORD-00436.
+TKT-00437,CUS-00437,,2025-02-20T23:07:00+00:00,chat,Checkout or order help,"Hi support, There is a pending charge and no order in my account. My reference is CHK-3B059867D698."
+TKT-00438,CUS-00438,ORD-00438,2025-02-21T05:31:00+00:00,web,Purchase support request,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00438."
+TKT-00439,CUS-00439,ORD-00439,2025-02-20T04:18:00+00:00,email,Question about my purchase,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00439."
+TKT-00440,CUS-00440,ORD-00440,2025-04-21T18:34:00+00:00,web,Question about my purchase,Checking in about my purchase. The payment screen says my card could not be accepted. My reference is ORD-00440.
+TKT-00441,CUS-00441,,2025-02-23T15:51:00+00:00,email,Help with a recent purchase,"Hello, There is a pending charge and no order in my account. My reference is CHK-911068C99111."
+TKT-00442,CUS-00442,,2025-02-23T03:56:00+00:00,email,Help with a recent purchase,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-DE928F6BBF20.
+TKT-00443,CUS-00443,ORD-00443,2025-02-22T07:46:00+00:00,email,Question about my purchase,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00443."
+TKT-00444,CUS-00444,ORD-00444,2025-02-21T10:19:00+00:00,chat,Checkout or order help,Could you take a look? Payment kept spinning and checkout stopped loading. My reference is ORD-00444.
+TKT-00445,CUS-00445,ORD-00445,2025-02-20T15:40:00+00:00,chat,Purchase support request,"Hello, I see two completed charges for one purchase. My reference is ORD-00445."
+TKT-00446,CUS-00446,ORD-00446,2025-04-05T13:48:00+00:00,email,Help with a recent purchase,Checking in about my purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00446.
+TKT-00447,CUS-00447,ORD-00447,2025-02-18T20:05:00+00:00,chat,Question about my purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00447.
+TKT-00448,CUS-00448,ORD-00448,2025-02-18T03:13:00+00:00,web,Could someone check this?,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00448."
+TKT-00449,CUS-00449,ORD-00449,2025-02-21T07:03:00+00:00,chat,Help with a recent purchase,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00449."
+TKT-00450,CUS-00450,ORD-00450,2025-03-29T18:57:00+00:00,web,Purchase support request,"Quick question for your team. I got a refund email, but the money has not reached my account. My reference is ORD-00450."
+TKT-00451,CUS-00451,ORD-00451,2025-02-21T17:18:00+00:00,chat,Could someone check this?,"Hello, I see two completed charges for one purchase. My reference is ORD-00451."
+TKT-00452,CUS-00452,ORD-00452,2025-02-22T10:19:00+00:00,email,Help with a recent purchase,Could you take a look? I see two completed charges for one purchase. My reference is ORD-00452.
+TKT-00453,CUS-00453,ORD-00453,2025-02-13T09:04:00+00:00,web,Help with a recent purchase,"Hi support, The payment screen says my card could not be accepted. My reference is ORD-00453."
+TKT-00454,CUS-00454,ORD-00454,2025-04-21T04:10:00+00:00,web,Question about my purchase,I'd appreciate an update. Tracking has not moved since the package left the warehouse. My reference is ORD-00454.
+TKT-00455,CUS-00455,ORD-00455,2025-02-21T16:54:00+00:00,web,Purchase support request,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00455."
+TKT-00456,CUS-00456,ORD-00456,2025-04-24T15:11:00+00:00,email,Could someone check this?,"Checking in about my purchase. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00456."
+TKT-00457,CUS-00457,,2025-02-01T14:15:00+00:00,web,Could someone check this?,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-0753DEAE63BD."
+TKT-00458,CUS-00458,ORD-00458,2025-02-19T09:46:00+00:00,chat,Help with a recent purchase,Could you take a look? Tracking has not moved since the package left the warehouse. My reference is ORD-00458.
+TKT-00459,CUS-00459,,2025-02-19T22:34:00+00:00,chat,Checkout or order help,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-476EAC76A419."
+TKT-00460,CUS-00460,ORD-00460,2025-02-19T13:07:00+00:00,web,Could someone check this?,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00460."
+TKT-00461,CUS-00461,ORD-00461,2025-02-28T20:22:00+00:00,web,Could someone check this?,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00461."
+TKT-00462,CUS-00462,ORD-00462,2025-03-19T00:29:00+00:00,chat,Help with a recent purchase,"Quick question for your team. There are two entries from your store, one still pending. My reference is ORD-00462."
+TKT-00463,CUS-00463,ORD-00463,2025-04-23T05:34:00+00:00,web,Purchase support request,Checking in about my purchase. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00463.
+TKT-00464,CUS-00464,,2025-02-01T13:29:00+00:00,web,Could someone check this?,"Could you take a look? My bank shows a charge, but the order never appeared. My reference is CHK-B84CEE5A53F0."
+TKT-00465,CUS-00465,ORD-00465,2025-02-18T17:31:00+00:00,email,Question about my purchase,"Could you take a look? There are two entries from your store, one still pending. My reference is ORD-00465."
+TKT-00466,CUS-00466,ORD-00466,2025-02-20T19:37:00+00:00,web,Could someone check this?,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00466."
+TKT-00467,CUS-00467,,2025-02-22T19:47:00+00:00,web,Checkout or order help,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-1594DE3D6DB2.
+TKT-00468,CUS-00468,ORD-00468,2025-02-24T17:20:00+00:00,email,Checkout or order help,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00468."
+TKT-00469,CUS-00469,ORD-00469,2025-04-09T13:27:00+00:00,chat,Help with a recent purchase,I'd appreciate an update. My estimated delivery date passed and I still have no tracking number. My reference is ORD-00469.
+TKT-00470,CUS-00470,ORD-00470,2025-02-21T19:51:00+00:00,chat,Purchase support request,"Could you take a look? I got a refund email, but the money has not reached my account. My reference is ORD-00470."
+TKT-00471,CUS-00471,ORD-00471,2025-02-04T13:17:00+00:00,chat,Purchase support request,"Hi support, Payment kept spinning and checkout stopped loading. My reference is ORD-00471."
+TKT-00472,CUS-00472,ORD-00472,2025-02-23T09:47:00+00:00,chat,Help with a recent purchase,"Hello, I got a refund email, but the money has not reached my account. My reference is ORD-00472."
+TKT-00473,CUS-00473,ORD-00473,2025-04-26T20:31:00+00:00,chat,Question about my purchase,"I'd appreciate an update. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00473."
+TKT-00474,CUS-00474,ORD-00474,2025-02-21T06:36:00+00:00,web,Checkout or order help,"Hello, I see two completed charges for one purchase. My reference is ORD-00474."
+TKT-00475,CUS-00475,ORD-00475,2025-02-19T02:14:00+00:00,web,Purchase support request,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00475."
+TKT-00476,CUS-00476,ORD-00476,2025-03-24T02:14:00+00:00,web,Help with a recent purchase,Quick question for your team. I see two completed charges for one purchase. My reference is ORD-00476.
+TKT-00477,CUS-00477,ORD-00477,2025-02-13T05:36:00+00:00,email,Question about my purchase,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00477."
+TKT-00478,CUS-00478,ORD-00478,2025-02-28T12:17:00+00:00,email,Purchase support request,"Hi support, The return was accepted days ago, but my refund status has not changed. My reference is ORD-00478."
+TKT-00479,CUS-00479,ORD-00479,2025-03-22T20:56:00+00:00,email,Could someone check this?,I need some help with a purchase. I see two completed charges for one purchase. My reference is ORD-00479.
+TKT-00480,CUS-00480,,2025-03-24T10:46:00+00:00,web,Checkout or order help,"I need some help with a purchase. My bank shows a charge, but the order never appeared. My reference is CHK-112E04D633F3."
+TKT-00481,CUS-00481,ORD-00481,2025-02-21T02:22:00+00:00,chat,Checkout or order help,"Hello, Tracking has not moved since the package left the warehouse. My reference is ORD-00481."
+TKT-00482,CUS-00482,ORD-00482,2025-04-21T07:49:00+00:00,web,Could someone check this?,"Checking in about my purchase. There are two entries from your store, one still pending. My reference is ORD-00482."
+TKT-00483,CUS-00483,ORD-00483,2025-02-28T01:03:00+00:00,chat,Help with a recent purchase,"Hi support, Tracking has not moved since the package left the warehouse. My reference is ORD-00483."
+TKT-00484,CUS-00484,ORD-00484,2025-02-25T22:18:00+00:00,chat,Purchase support request,"Hi support, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00484."
+TKT-00485,CUS-00485,ORD-00485,2025-02-20T04:52:00+00:00,email,Could someone check this?,"Could you take a look? The return was accepted days ago, but my refund status has not changed. My reference is ORD-00485."
+TKT-00486,CUS-00486,,2025-02-15T05:26:00+00:00,email,Could someone check this?,Could you take a look? There is a pending charge and no order in my account. My reference is CHK-F430EE94F332.
+TKT-00487,CUS-00487,,2025-04-17T09:17:00+00:00,chat,Question about my purchase,I'd appreciate an update. There is a pending charge and no order in my account. My reference is CHK-80E319836CE5.
+TKT-00488,CUS-00488,,2025-02-24T22:25:00+00:00,web,Help with a recent purchase,"Hi support, There is a pending charge and no order in my account. My reference is CHK-DDFFEF06F7BB."
+TKT-00489,CUS-00489,ORD-00489,2025-02-13T19:58:00+00:00,email,Purchase support request,"Hi support, There are two entries from your store, one still pending. My reference is ORD-00489."
+TKT-00490,CUS-00490,ORD-00490,2025-04-22T01:57:00+00:00,chat,Help with a recent purchase,"Checking in about my purchase. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00490."
+TKT-00491,CUS-00491,ORD-00491,2025-02-18T01:26:00+00:00,web,Question about my purchase,"Hello, My estimated delivery date passed and I still have no tracking number. My reference is ORD-00491."
+TKT-00492,CUS-00492,,2025-02-14T05:24:00+00:00,email,Purchase support request,"Hi support, There is a pending charge and no order in my account. My reference is CHK-130D5C7BA5AF."
+TKT-00493,CUS-00493,ORD-00493,2025-04-19T23:47:00+00:00,email,Purchase support request,"I'd appreciate an update. The return was accepted days ago, but my refund status has not changed. My reference is ORD-00493."
+TKT-00494,CUS-00494,ORD-00494,2025-02-19T18:44:00+00:00,chat,Purchase support request,"Hello, Payment kept spinning and checkout stopped loading. My reference is ORD-00494."
+TKT-00495,CUS-00495,ORD-00495,2025-02-20T19:47:00+00:00,web,Help with a recent purchase,"Hi support, I see two completed charges for one purchase. My reference is ORD-00495."
+TKT-00496,CUS-00496,ORD-00496,2025-02-16T14:02:00+00:00,email,Question about my purchase,"Hello, The payment screen says my card could not be accepted. My reference is ORD-00496."
+TKT-00497,CUS-00497,ORD-00497,2025-04-16T04:37:00+00:00,web,Help with a recent purchase,Checking in about my purchase. I see two completed charges for one purchase. My reference is ORD-00497.
+TKT-00498,CUS-00498,,2025-02-01T13:42:00+00:00,web,Help with a recent purchase,"Hi support, My bank shows a charge, but the order never appeared. My reference is CHK-A2E6EBD03918."
+TKT-00499,CUS-00499,,2025-02-15T22:00:00+00:00,chat,Checkout or order help,"Hi support, There is a pending charge and no order in my account. My reference is CHK-BDC6FC54A37D."
+TKT-00500,CUS-00500,ORD-00500,2025-04-05T13:59:00+00:00,web,Help with a recent purchase,Checking in about my purchase. Payment kept spinning and checkout stopped loading. My reference is ORD-00500.
