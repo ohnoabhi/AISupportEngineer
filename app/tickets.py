@@ -66,7 +66,7 @@ def lookup_ticket(ticket_id: str):
 
             cursor.execute(
                 """
-                SELECT event_at, service, event, message
+                SELECT log_id, event_at, service, event, message
                 FROM support.logs
                 WHERE order_id = %s
                 ORDER BY event_at ASC, log_id ASC

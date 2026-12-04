@@ -1,6 +1,8 @@
 from fastapi import FastAPI, HTTPException, Response
 from psycopg.errors import ForeignKeyViolation
 
+from app.diagnosis import diagnose_ticket
+from app.llm import MODEL, InvalidModelResponse, ModelUnavailable, diagnose_with_model
 from app.schemas import TicketCreate, TicketUpdate
 from app.tickets import create_ticket, list_recent_tickets, lookup_ticket, update_ticket
 
@@ -40,3 +42,21 @@ def patch_ticket(ticket_id: str, payload: TicketUpdate):
     if ticket is None:
         raise HTTPException(status_code=404, detail=f"Ticket {ticket_id} was not found.")
     return ticket
+
+
+@app.get("/tickets/{ticket_id}/diagnosis")
+def get_ticket_diagnosis(ticket_id: str):
+    ticket = get_ticket(ticket_id)
+    return {"ticket_id": ticket_id, **diagnose_ticket(ticket)}
+
+
+@app.get("/tickets/{ticket_id}/diagnosis/llm")
+def get_model_diagnosis(ticket_id: str):
+    ticket = get_ticket(ticket_id)
+    try:
+        diagnosis = diagnose_with_model(ticket)
+    except ModelUnavailable as error:
+        raise HTTPException(status_code=503, detail=str(error)) from error
+    except InvalidModelResponse as error:
+        raise HTTPException(status_code=502, detail=str(error)) from error
+    return {"ticket_id": ticket_id, "model": MODEL, **diagnosis.model_dump()}

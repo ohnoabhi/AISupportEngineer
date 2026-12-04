@@ -1,4 +1,5 @@
 /.local-postgres/
 /.local-python/
+/.local-ollama/
 /.venv/
 __pycache__/

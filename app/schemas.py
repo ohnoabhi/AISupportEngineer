@@ -1,4 +1,4 @@
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, StringConstraints, model_validator
 
@@ -27,3 +27,12 @@ class TicketUpdate(BaseModel):
         if any(getattr(self, field) is None for field in self.model_fields_set):
             raise ValueError("A supplied subject or complaint cannot be null.")
         return self
+
+
+class ModelDiagnosis(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    status: Literal["finding", "insufficient_evidence"]
+    finding: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1500)]
+    evidence_ids: list[str]
+    next_action: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
