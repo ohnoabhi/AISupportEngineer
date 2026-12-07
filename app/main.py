@@ -3,6 +3,7 @@ from psycopg.errors import ForeignKeyViolation
 
 from app.diagnosis import captured_payment_facts, diagnose_ticket
 from app.llm import MODELS, InvalidModelResponse, ModelUnavailable, Provider, diagnose_with_model
+from app.runbooks import get_runbook
 from app.schemas import TicketCreate, TicketUpdate
 from app.tickets import create_ticket, list_recent_tickets, lookup_ticket, update_ticket
 
@@ -47,15 +48,18 @@ def patch_ticket(ticket_id: str, payload: TicketUpdate):
 @app.get("/tickets/{ticket_id}/diagnosis")
 def get_ticket_diagnosis(ticket_id: str):
     ticket = get_ticket(ticket_id)
-    return {"ticket_id": ticket_id, **diagnose_ticket(ticket)}
+    diagnosis = diagnose_ticket(ticket)
+    runbook = get_runbook(diagnosis["category"], ticket["logs"])
+    return {"ticket_id": ticket_id, **diagnosis, "runbook": runbook}
 
 
 @app.get("/tickets/{ticket_id}/diagnosis/llm")
 def get_model_diagnosis(ticket_id: str, provider: Provider = "ollama"):
     ticket = get_ticket(ticket_id)
     payment_facts = captured_payment_facts(ticket["payments"])
+    runbook = get_runbook(diagnose_ticket(ticket)["category"], ticket["logs"])
     try:
-        diagnosis = diagnose_with_model(ticket, payment_facts, provider)
+        diagnosis = diagnose_with_model(ticket, payment_facts, provider, runbook=runbook)
     except ModelUnavailable as error:
         raise HTTPException(status_code=503, detail=str(error)) from error
     except InvalidModelResponse as error:
@@ -65,5 +69,6 @@ def get_model_diagnosis(ticket_id: str, provider: Provider = "ollama"):
         "provider": provider,
         "model": MODELS[provider],
         "verified_payment_facts": payment_facts,
+        "runbook": runbook,
         **diagnosis.model_dump(),
     }

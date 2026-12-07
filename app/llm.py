@@ -37,7 +37,9 @@ SYSTEM_PROMPT = (
     "a useful conclusion about the complaint. Do not guess about fulfillment or shipment "
     "without a supporting record. "
     "Direct the next action to the support engineer, such as verifying the final order status. "
-    "Cite payment_id or log_id values exactly as supplied. A finding requires at least one citation. "
+    "Cite payment_id or log_id values exactly as supplied. A finding requires at least one record citation. "
+    "When runbook guidance is supplied, use it to recommend the next action and include its exact "
+    "runbook ID in evidence_ids when you use that guidance. Use payment records and logs for case facts. "
     "Never claim to have changed a ticket, refunded a payment, or checked an external system."
 )
 
@@ -50,7 +52,7 @@ class InvalidModelResponse(Exception):
     pass
 
 
-def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama"):
+def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *, runbook=None):
     ticket_id = ticket["ticket_id"]
     evidence = {
         "complaint": ticket["complaint"][:2000],
@@ -58,6 +60,8 @@ def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama"):
         "logs": ticket["logs"],
         "verified_payment_facts": payment_facts,
     }
+    if runbook is not None:
+        evidence["runbook"] = runbook
     model = MODELS[provider]
     schema = ModelDiagnosis.model_json_schema()
     payload = {
@@ -154,15 +158,17 @@ def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama"):
         )
         raise InvalidModelResponse("The model did not return a valid diagnosis.") from error
 
-    known_ids = {payment["payment_id"] for payment in evidence["payments"]}
-    known_ids.update(log["log_id"] for log in evidence["logs"])
-    if not known_ids.issuperset(diagnosis.evidence_ids):
+    record_ids = {payment["payment_id"] for payment in evidence["payments"]}
+    record_ids.update(log["log_id"] for log in evidence["logs"])
+    known_ids = record_ids | {runbook["id"]} if runbook is not None else record_ids
+    cited_ids = set(diagnosis.evidence_ids)
+    if not known_ids.issuperset(cited_ids):
         logger.warning(
             "Invalid model citations ticket=%s provider=%s model=%s unknown_count=%d",
-            ticket_id, provider, model, len(set(diagnosis.evidence_ids) - known_ids),
+            ticket_id, provider, model, len(cited_ids - known_ids),
         )
         raise InvalidModelResponse("The model cited a record outside this ticket's evidence.")
-    if diagnosis.status == "finding" and not diagnosis.evidence_ids:
-        logger.warning("Model finding without citations ticket=%s provider=%s model=%s", ticket_id, provider, model)
-        raise InvalidModelResponse("The model returned a finding without a citation.")
+    if diagnosis.status == "finding" and record_ids.isdisjoint(cited_ids):
+        logger.warning("Model finding without record citations ticket=%s provider=%s model=%s", ticket_id, provider, model)
+        raise InvalidModelResponse("The model returned a finding without a payment or log citation.")
     return diagnosis
