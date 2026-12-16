@@ -1,14 +1,20 @@
-from fastapi import FastAPI, HTTPException, Response
-from psycopg.errors import ForeignKeyViolation
+from pathlib import Path
+from uuid import UUID
 
-from app.diagnosis import captured_payment_facts, diagnose_ticket
+from fastapi import FastAPI, HTTPException, Response
+from fastapi.staticfiles import StaticFiles
+from psycopg.errors import ForeignKeyViolation, UniqueViolation
+
+from app.diagnosis import captured_payment_facts, diagnose_ticket, verified_diagnosis
+from app.investigations import list_ticket_investigations, lookup_investigation, save_investigation, save_review
 from app.llm import MODELS, InvalidModelResponse, ModelUnavailable, Provider, diagnose_with_model
 from app.runbooks import get_runbook
-from app.schemas import TicketCreate, TicketUpdate
+from app.schemas import InvestigationReview, TicketCreate, TicketUpdate
 from app.tickets import create_ticket, list_recent_tickets, lookup_ticket, update_ticket
 
 
 app = FastAPI(title="AI Support Engineer")
+app.mount("/review", StaticFiles(directory=Path(__file__).resolve().parent / "review", html=True), name="review")
 
 
 @app.get("/tickets")
@@ -53,22 +59,79 @@ def get_ticket_diagnosis(ticket_id: str):
     return {"ticket_id": ticket_id, **diagnosis, "runbook": runbook}
 
 
-@app.get("/tickets/{ticket_id}/diagnosis/llm")
-def get_model_diagnosis(ticket_id: str, provider: Provider = "ollama"):
+def generate_model_diagnosis(ticket_id: str, provider: Provider):
     ticket = get_ticket(ticket_id)
     payment_facts = captured_payment_facts(ticket["payments"])
     runbook = get_runbook(diagnose_ticket(ticket)["category"], ticket["logs"])
+    verified = verified_diagnosis(ticket, payment_facts, runbook)
+    action_kind = None
+    if verified is not None:
+        action_kind = "carrier" if verified["action"] == "verify_carrier_handoff" else "payment"
+
+    diagnosis = None
     try:
-        diagnosis = diagnose_with_model(ticket, payment_facts, provider, runbook=runbook)
+        diagnosis = diagnose_with_model(ticket, payment_facts, provider, runbook=runbook, action_kind=action_kind)
     except ModelUnavailable as error:
-        raise HTTPException(status_code=503, detail=str(error)) from error
+        if verified is None:
+            raise HTTPException(status_code=503, detail=str(error)) from error
     except InvalidModelResponse as error:
-        raise HTTPException(status_code=502, detail=str(error)) from error
+        if verified is None:
+            raise HTTPException(status_code=502, detail=str(error)) from error
+
+    if verified is None:
+        result = diagnosis.model_dump()
+    else:
+        result = verified
+        result["proposed_action"] = diagnosis.action if diagnosis is not None else None
+        if diagnosis is not None and diagnosis.action != result["action"]:
+            result["action_check"] = {
+                "open_carrier_trace": "The available records do not establish that the delivery window has passed.",
+                "review_duplicate_reversal": "The payment is pending and no capture was recorded.",
+                "reconcile_gateway_payment": "The records show multiple captures and support duplicate-reversal review after verification.",
+            }[diagnosis.action]
     return {
         "ticket_id": ticket_id,
         "provider": provider,
-        "model": MODELS[provider],
+        "model": MODELS[provider] if diagnosis is not None else None,
+        "diagnosis_source": "python" if verified is not None else "model",
         "verified_payment_facts": payment_facts,
         "runbook": runbook,
-        **diagnosis.model_dump(),
+        **result,
     }
+
+
+@app.get("/tickets/{ticket_id}/diagnosis/llm")
+def get_model_diagnosis(ticket_id: str, provider: Provider = "ollama"):
+    return generate_model_diagnosis(ticket_id, provider)
+
+
+@app.post("/tickets/{ticket_id}/investigations", status_code=201)
+def post_investigation(ticket_id: str, response: Response, provider: Provider = "ollama"):
+    diagnosis = generate_model_diagnosis(ticket_id, provider)
+    investigation = save_investigation(ticket_id, diagnosis)
+    response.headers["Location"] = f"/investigations/{investigation['investigation_id']}"
+    return investigation
+
+
+@app.get("/tickets/{ticket_id}/investigations")
+def get_ticket_investigations(ticket_id: str):
+    get_ticket(ticket_id)
+    return list_ticket_investigations(ticket_id)
+
+
+@app.get("/investigations/{investigation_id}")
+def get_investigation(investigation_id: UUID):
+    investigation = lookup_investigation(investigation_id)
+    if investigation is None:
+        raise HTTPException(status_code=404, detail=f"Investigation {investigation_id} was not found.")
+    return investigation
+
+
+@app.post("/investigations/{investigation_id}/review", status_code=201)
+def post_investigation_review(investigation_id: UUID, payload: InvestigationReview):
+    try:
+        return save_review(investigation_id, payload.decision, payload.reason)
+    except ForeignKeyViolation as error:
+        raise HTTPException(status_code=404, detail=f"Investigation {investigation_id} was not found.") from error
+    except UniqueViolation as error:
+        raise HTTPException(status_code=409, detail="This investigation already has a review.") from error

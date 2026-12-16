@@ -6,6 +6,50 @@ def captured_payment_facts(payments):
     }
 
 
+def verified_diagnosis(ticket, payment_facts, runbook):
+    captured_count = payment_facts["captured_payment_count"]
+    runbook_id = runbook["id"] if runbook else None
+    pending_ids = [payment["payment_id"] for payment in ticket["payments"] if payment["status"] == "pending"]
+    timeout_ids = [log["log_id"] for log in ticket["logs"] if log["event"] == "gateway_response_timeout"]
+    if captured_count == 0 and pending_ids and timeout_ids:
+        evidence_ids = pending_ids + timeout_ids
+        if runbook_id == "RUNBOOK-gateway-timeout":
+            evidence_ids.append(runbook_id)
+        return {
+            "status": "finding",
+            "finding": (
+                "The records show a pending payment and a gateway timeout. "
+                "No capture was recorded, and the final payment outcome is unknown."
+            ),
+            "evidence_ids": evidence_ids,
+            "action": "reconcile_gateway_payment",
+            "next_action": "Verify the gateway status and reconcile the pending payment before recommending a retry.",
+        }
+
+    if captured_count >= 2 and runbook_id == "RUNBOOK-duplicate-capture":
+        captured_ids = payment_facts["captured_payment_ids"]
+        return {
+            "status": "finding",
+            "finding": f"The records show {captured_count} captured payments for the same order.",
+            "evidence_ids": [*captured_ids, runbook_id],
+            "action": "review_duplicate_reversal",
+            "next_action": "Verify and reconcile the captures with the payment provider before requesting an approved reversal.",
+        }
+
+    overdue_scan_ids = [log["log_id"] for log in ticket["logs"] if log["event"] == "carrier_scan_overdue"]
+    if overdue_scan_ids and runbook_id == "RUNBOOK-carrier-scan-stalled":
+        return {
+            "status": "finding",
+            "finding": "The logs show an overdue carrier scan. That event alone does not confirm carrier handoff.",
+            "evidence_ids": [*overdue_scan_ids, runbook_id],
+            "action": "verify_carrier_handoff",
+            "next_action": (
+                "Verify the carrier handoff and latest scan, and open a carrier trace only if the delivery window has passed."
+            ),
+        }
+    return None
+
+
 def diagnose_ticket(ticket):
     payment_facts = captured_payment_facts(ticket["payments"])
     captured_ids = payment_facts["captured_payment_ids"]

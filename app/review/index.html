@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investigation review | AI Support Engineer</title>
+  <link rel="stylesheet" href="review.css">
+  <script src="review.js" defer></script>
+</head>
+<body>
+  <header><span class="brand-mark" aria-hidden="true">AI</span> Support Engineer</header>
+  <main>
+    <div class="page-heading">
+      <div><h1>Investigation review</h1><p id="ticket-label">Ticket details</p></div>
+      <form id="ticket-form">
+        <label for="ticket-id">Ticket ID</label>
+        <div class="inline"><input id="ticket-id" required maxlength="100" value="TKT-00041">
+        <button class="secondary">Open ticket</button></div>
+      </form>
+    </div>
+    <p id="notice" role="status"></p>
+    <div class="layout">
+      <div class="stack">
+        <section class="card"><h2>Customer complaint</h2><h3 id="subject"></h3><p id="complaint"></p></section>
+        <section class="card"><h2>Ticket evidence</h2><p id="order"></p><h3>Payments</h3><ul id="payments" class="records"></ul>
+          <h3>Event timeline</h3><ol id="logs" class="records"></ol></section>
+      </div>
+      <div class="stack">
+        <section class="card">
+          <div class="section-heading"><h2>Saved investigation</h2><button id="generate" class="secondary" disabled>Run Groq</button></div>
+          <label for="history">Investigation</label><select id="history" disabled></select>
+          <div id="diagnosis" hidden>
+            <h3>Finding</h3><p id="finding"></p>
+            <dl id="actions"></dl>
+            <h3>Evidence cited</h3><ul id="citations" class="citations"></ul>
+            <div class="runbook"><h3 id="runbook-title">Runbook</h3><p id="guidance"></p><small id="runbook-source"></small></div>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Engineer review</h2><p id="review-state">Select a saved investigation.</p>
+          <form id="review-form" hidden>
+            <label for="decision">Decision</label>
+            <select id="decision" required><option value="">Choose a decision</option><option value="approve">Approve</option><option value="reject">Reject</option><option value="escalate">Escalate</option></select>
+            <label for="reason">Reason</label><textarea id="reason" rows="3" maxlength="2000" required></textarea>
+            <button id="save-review">Save review</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

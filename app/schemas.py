@@ -36,3 +36,18 @@ class ModelDiagnosis(BaseModel):
     finding: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1500)]
     evidence_ids: list[str]
     next_action: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
+
+
+class CarrierDiagnosis(ModelDiagnosis):
+    action: Literal["verify_carrier_handoff", "open_carrier_trace"]
+
+
+class PaymentDiagnosis(ModelDiagnosis):
+    action: Literal["reconcile_gateway_payment", "review_duplicate_reversal"]
+
+
+class InvestigationReview(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    decision: Literal["approve", "reject", "escalate"]
+    reason: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=2000)]

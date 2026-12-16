@@ -70,6 +70,13 @@ def main():
     )
     if schema.stdout.strip() == "f":
         run(psql, *DB_ARGS, "-X", "-d", "ai_support", "-f", "sql/import.sql")
+    else:
+        # Apply schema additions without reloading the starter CSVs.
+        run(
+            psql, *DB_ARGS, "-X", "-v", "ON_ERROR_STOP=1", "-d", "ai_support",
+            "-f", "sql/migrations/001_investigations.sql",
+            "-f", "sql/migrations/002_investigation_reviews.sql",
+        )
 
     print("Setup complete. Start the API with:")
     print(r"& .\.venv\Scripts\python.exe -m uvicorn app.main:app")

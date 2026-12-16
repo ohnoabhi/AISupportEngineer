@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 from dotenv import dotenv_values
 from pydantic import ValidationError
 
-from app.schemas import ModelDiagnosis
+from app.schemas import CarrierDiagnosis, ModelDiagnosis, PaymentDiagnosis
 
 
 logger = logging.getLogger("uvicorn.error")
@@ -40,6 +40,8 @@ SYSTEM_PROMPT = (
     "Cite payment_id or log_id values exactly as supplied. A finding requires at least one record citation. "
     "When runbook guidance is supplied, use it to recommend the next action and include its exact "
     "runbook ID in evidence_ids when you use that guidance. Use payment records and logs for case facts. "
+    "Preserve any conditions in the runbook. If the evidence does not establish that a condition "
+    "is met, tell the engineer what to check and keep the action conditional. "
     "Never claim to have changed a ticket, refunded a payment, or checked an external system."
 )
 
@@ -52,7 +54,7 @@ class InvalidModelResponse(Exception):
     pass
 
 
-def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *, runbook=None):
+def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *, runbook=None, action_kind=None):
     ticket_id = ticket["ticket_id"]
     evidence = {
         "complaint": ticket["complaint"][:2000],
@@ -63,12 +65,27 @@ def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *,
     if runbook is not None:
         evidence["runbook"] = runbook
     model = MODELS[provider]
-    schema = ModelDiagnosis.model_json_schema()
+    response_model = ModelDiagnosis
+    instructions = SYSTEM_PROMPT
+    if action_kind == "carrier":
+        response_model = CarrierDiagnosis
+        instructions += (
+            "Choose one immediate action: verify_carrier_handoff or open_carrier_trace. "
+            "Choose a trace only if the records establish that the delivery window has passed."
+        )
+    elif action_kind == "payment":
+        response_model = PaymentDiagnosis
+        instructions += (
+            "Choose one immediate action: reconcile_gateway_payment or review_duplicate_reversal. "
+            "Reconcile a pending gateway attempt before retrying. Choose reversal review only "
+            "when the records show at least two captured payments for the same order."
+        )
+    schema = response_model.model_json_schema()
     payload = {
         "model": model,
         "stream": False,
         "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "system", "content": instructions},
             {"role": "user", "content": json.dumps(evidence, default=str)},
         ],
     }
@@ -143,11 +160,11 @@ def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *,
         raise InvalidModelResponse("The model did not return a valid diagnosis.") from error
 
     try:
-        diagnosis = ModelDiagnosis.model_validate_json(message)
+        diagnosis = response_model.model_validate_json(message)
     except ValidationError as error:
         issues = [
             (
-                issue["loc"][0] if issue["loc"] and issue["loc"][0] in ModelDiagnosis.model_fields else None,
+                issue["loc"][0] if issue["loc"] and issue["loc"][0] in response_model.model_fields else None,
                 issue["type"],
             )
             for issue in error.errors(include_input=False)

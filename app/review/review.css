@@ -1,0 +1,37 @@
+:root { font-family: "Segoe UI", sans-serif; color: #172438; background: #f1f4f8; line-height: 1.5; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #14243a; color: white; padding: 1rem max(1.25rem, calc((100% - 1250px) / 2)); font-weight: 650; display: flex; align-items: center; gap: .75rem; }
+.brand-mark { background: #bdece1; color: #12443c; padding: .25rem .45rem; border-radius: .35rem; font-size: .875rem; }
+main { max-width: 1290px; margin: auto; padding: 2rem 1.25rem 3rem; }
+.page-heading, .section-heading, .inline { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+.page-heading, .section-heading { justify-content: space-between; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.stack { display: grid; gap: 1.25rem; min-width: 0; }
+.card { background: white; border: 1px solid #d8e0eb; border-radius: .85rem; padding: 1.25rem; overflow-wrap: anywhere; }
+h1, h2, h3, p { margin: 0 0 .6rem; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.035em; }
+h2 { font-size: 1.25rem; letter-spacing: -.015em; }
+h3, dt { font-size: 1rem; font-weight: 650; }
+label { display: block; font-size: .9rem; font-weight: 650; margin: .65rem 0 .25rem; }
+input, select, textarea, button { font: inherit; border-radius: .45rem; padding: .45rem .65rem; }
+input, select, textarea { background: white; border: 1px solid #a9b8cb; color: inherit; max-width: 100%; }
+select { appearance: none; padding-right: 1.9rem; background-image: linear-gradient(45deg, transparent 50%, #41536a 50%), linear-gradient(135deg, #41536a 50%, transparent 50%); background-position: right 14px center, right 9px center; background-size: 5px 5px; background-repeat: no-repeat; }
+textarea, select { width: 100%; }
+button { color: white; background: #11664f; border: 1px solid transparent; font-weight: 650; cursor: pointer; }
+button.secondary { background: #edf4f7; color: #173956; border-color: #c9d9e7; }
+button:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid #2478b3; outline-offset: 2px; }
+small, #ticket-label, #order, .records small { color: #495d76; }
+small { display: block; }
+.records, .citations { padding: 0; margin: 0 0 1rem; list-style: none; }
+.records li { padding: .65rem 0; border-bottom: 1px solid #e5eaf1; }
+.citations { display: flex; flex-wrap: wrap; gap: .35rem; }
+.citations li { border: 1px solid #d7e6ed; background: #edf4f7; border-radius: .35rem; font-size: .875rem; padding: .15rem .35rem; }
+#diagnosis { margin-top: 1rem; }
+dd { margin: 0 0 .65rem; }
+.runbook { border-left: 3px solid #168168; padding: .7rem .9rem; background: #edf7f4; }
+#notice { min-height: 1.5rem; margin: .65rem 0; }
+#notice.error { color: #a12631; }
+#save-review { margin-top: .65rem; }
+@media (max-width: 740px) { .layout { grid-template-columns: 1fr; } main { padding-top: 1.25rem; } }
