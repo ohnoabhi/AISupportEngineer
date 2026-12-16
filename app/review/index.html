@@ -31,7 +31,13 @@
           <label for="history">Investigation</label><select id="history" disabled></select>
           <div id="diagnosis" hidden>
             <h3>Finding</h3><p id="finding"></p>
-            <dl id="actions"></dl>
+            <div class="recommendation">
+              <h3>Recommended next step</h3><p id="next-action"></p>
+            </div>
+            <details id="decision-details" hidden>
+              <summary>Decision details</summary>
+              <dl id="actions"></dl>
+            </details>
             <h3>Evidence cited</h3><ul id="citations" class="citations"></ul>
             <div class="runbook"><h3 id="runbook-title">Runbook</h3><p id="guidance"></p><small id="runbook-source"></small></div>
           </div>

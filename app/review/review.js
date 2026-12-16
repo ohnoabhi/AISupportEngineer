@@ -46,13 +46,15 @@ function renderInvestigation() {
   }
   const { diagnosis, review } = investigation;
   byId("finding").textContent = diagnosis.finding;
+  byId("next-action").textContent = diagnosis.next_action ?? "No next step was recorded.";
+  const details = byId("decision-details");
+  details.open = false;
   const actions = byId("actions");
   actions.replaceChildren();
   const fields = [
-    ["Model proposal", "proposed_action" in diagnosis ? actionLabel(diagnosis.proposed_action) : diagnosis.next_action],
+    ["Model proposal", "proposed_action" in diagnosis ? actionLabel(diagnosis.proposed_action) : ""],
     ["Checked action", diagnosis.action ? actionLabel(diagnosis.action) : ""],
     ["Evidence check", diagnosis.action_check],
-    ["Next step", "proposed_action" in diagnosis ? diagnosis.next_action : ""],
   ];
   for (const [label, value] of fields) {
     if (!value) continue;
@@ -62,6 +64,7 @@ function renderInvestigation() {
     detail.textContent = value;
     actions.append(term, detail);
   }
+  details.hidden = !actions.childElementCount;
   renderList("citations", (diagnosis.evidence_ids ?? []).map(id => [id, ""]), "No citations recorded.");
   byId("runbook-title").textContent = diagnosis.runbook?.title ?? "Runbook";
   byId("guidance").textContent = diagnosis.runbook?.guidance.replaceAll("**", "") ?? "No runbook excerpt was saved.";

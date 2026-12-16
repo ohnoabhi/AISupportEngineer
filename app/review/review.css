@@ -29,6 +29,10 @@ small { display: block; }
 .citations { display: flex; flex-wrap: wrap; gap: .35rem; }
 .citations li { border: 1px solid #d7e6ed; background: #edf4f7; border-radius: .35rem; font-size: .875rem; padding: .15rem .35rem; }
 #diagnosis { margin-top: 1rem; }
+.recommendation { background: #edf7f4; border-radius: .45rem; padding: .65rem .9rem; margin-bottom: .75rem; }
+.recommendation p { margin-bottom: 0; }
+#decision-details { margin-bottom: .85rem; }
+#decision-details summary { cursor: pointer; color: #34516e; font-weight: 650; }
 dd { margin: 0 0 .65rem; }
 .runbook { border-left: 3px solid #168168; padding: .7rem .9rem; background: #edf7f4; }
 #notice { min-height: 1.5rem; margin: .65rem 0; }
