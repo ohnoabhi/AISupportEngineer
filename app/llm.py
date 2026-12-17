@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 from dotenv import dotenv_values
 from pydantic import ValidationError
 
-from app.schemas import CarrierDiagnosis, ModelDiagnosis, PaymentDiagnosis
+from app.schemas import CarrierDiagnosis, ModelDiagnosis, PaymentDiagnosis, UnlinkedTicketDiagnosis
 
 
 logger = logging.getLogger("uvicorn.error")
@@ -57,6 +57,8 @@ class InvalidModelResponse(Exception):
 def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *, runbook=None, action_kind=None):
     ticket_id = ticket["ticket_id"]
     evidence = {
+        "subject": ticket["subject"],
+        "order_id": ticket["order_id"],
         "complaint": ticket["complaint"][:2000],
         "payments": ticket["payments"],
         "logs": ticket["logs"],
@@ -79,6 +81,12 @@ def diagnose_with_model(ticket, payment_facts, provider: Provider = "ollama", *,
             "Choose one immediate action: reconcile_gateway_payment or review_duplicate_reversal. "
             "Reconcile a pending gateway attempt before retrying. Choose reversal review only "
             "when the records show at least two captured payments for the same order."
+        )
+    elif ticket["order_id"] is None:
+        response_model = UnlinkedTicketDiagnosis
+        instructions += (
+            " Classify the reported issue as delivery if it concerns shipment, tracking, "
+            "or a missing or delayed delivery. Otherwise choose other."
         )
     schema = response_model.model_json_schema()
     payload = {

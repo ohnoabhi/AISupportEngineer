@@ -6,7 +6,7 @@ def captured_payment_facts(payments):
     }
 
 
-def verified_diagnosis(ticket, payment_facts, runbook):
+def verified_diagnosis(ticket, payment_facts, runbook, ticket_diagnosis):
     captured_count = payment_facts["captured_payment_count"]
     runbook_id = runbook["id"] if runbook else None
     pending_ids = [payment["payment_id"] for payment in ticket["payments"] if payment["status"] == "pending"]
@@ -45,6 +45,20 @@ def verified_diagnosis(ticket, payment_facts, runbook):
             "action": "verify_carrier_handoff",
             "next_action": (
                 "Verify the carrier handoff and latest scan, and open a carrier trace only if the delivery window has passed."
+            ),
+        }
+    if ticket_diagnosis["category"] == "pending_authorization_hold":
+        evidence_ids = list(ticket_diagnosis["evidence_ids"])
+        if runbook_id == "RUNBOOK-authorization-hold":
+            evidence_ids.append(runbook_id)
+        return {
+            "status": "finding",
+            "finding": ticket_diagnosis["finding"],
+            "evidence_ids": evidence_ids,
+            "action": "check_authorization_hold",
+            "next_action": (
+                "Check the latest hold status with the payment provider. Explain the difference "
+                "between the authorization hold and the captured payment, and recheck if both entries settle."
             ),
         }
     return None

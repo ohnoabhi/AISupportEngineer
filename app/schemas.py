@@ -42,6 +42,10 @@ class CarrierDiagnosis(ModelDiagnosis):
     action: Literal["verify_carrier_handoff", "open_carrier_trace"]
 
 
+class UnlinkedTicketDiagnosis(ModelDiagnosis):
+    category: Literal["delivery", "other"]
+
+
 class PaymentDiagnosis(ModelDiagnosis):
     action: Literal["reconcile_gateway_payment", "review_duplicate_reversal"]
 
