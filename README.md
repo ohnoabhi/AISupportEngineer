@@ -1,6 +1,6 @@
 # AI Support Engineer
 
-This local prototype helps a support engineer review synthetic tickets. It shows the complaint, payment records, logs, runbook excerpt, and a recommended next step. An engineer can save an approval, rejection, or escalation with a reason.
+This completed learning prototype helps a support engineer review synthetic tickets. It shows the complaint, payment records, logs, runbook excerpt, and a recommended next step. An engineer can save an approval, rejection, or escalation with a reason.
 
 ## Run locally
 
@@ -18,21 +18,27 @@ Open [ticket 41 in the review screen](http://127.0.0.1:8000/review/?ticket=TKT-0
 ## How a review works
 
 1. FastAPI fetches the ticket evidence from PostgreSQL. Runbook retrieval uses a payment rule or matches a log event against Markdown sections under `runbooks/`.
-2. Groq or Ollama receives the evidence, excerpts, and system instructions. Python validates the response format and cited IDs. For the gateway timeout, duplicate capture, and overdue carrier scan patterns, Python supplies a record-based finding and checked action.
-3. The review screen shows one **Recommended next step**. **Decision details** contains the model proposal, checked action, and reason for any change when available.
-4. A saved investigation keeps the original diagnosis and can receive one engineer decision. The review records a judgment. The engineer performs any real-world follow-up separately.
+2. Python checks for verified patterns. A verified authorization hold produces a finding, citations, and a recommendation with zero model calls. For a gateway timeout, duplicate capture, or overdue carrier scan, Python supplies the recommendation and the app requests a model proposal for comparison.
+3. For other tickets, Groq or Ollama drafts a diagnosis. Python validates the response format and cited IDs. If the model classifies a ticket with no linked order as a delivery issue, Python asks for the order ID. An invalid diagnosis falls back to manual review when Python has no verified finding.
+4. The review screen shows one **Recommended next step**. **Decision details** shows the model proposal and the checked action when available. Each saved investigation can receive one engineer decision.
 
-## Smoke tests and handoff
+## Demo tickets
 
-Call `GET /tickets/{ticket_id}/diagnosis/llm?provider=groq` for these synthetic tickets. Check the evidence and action as well as `diagnosis_source`.
+Open a ticket and click **Run Groq**. The diagnosis can also be checked with `GET /tickets/{ticket_id}/diagnosis/llm?provider=groq`.
 
 | Ticket | Expected result |
 |---|---|
-| `TKT-00042` | Groq recommends verifying the rejected refund and escalating before trying another refund. |
-| `TKT-00040` | Python reports a pending payment and unknown outcome, then recommends reconciliation before retrying. |
-| `TKT-00041` | Python recommends verifying handoff and the latest scan, with a trace conditional on the delivery window having passed. |
-| `TKT-00050` | Python cites both captures and recommends reconciliation before an approved reversal. |
+| [41 · Overdue carrier scan](http://127.0.0.1:8000/review/?ticket=TKT-00041) | Python recommends checking handoff and the latest scan. Open a trace only if the delivery window has passed. |
+| [49 · Refund pending](http://127.0.0.1:8000/review/?ticket=TKT-00049) | Groq recommends checking settlement and escalating if the processing window has passed. |
+| [50 · Duplicate capture](http://127.0.0.1:8000/review/?ticket=TKT-00050) | Python cites both captures and recommends reconciliation before an approved reversal. |
 
-Latest smoke test passed all four cases, confirmed the updated dashboard assets are served, and read back the saved QA approval for ticket 41. Browser rendering and form submission still need a browser walkthrough. Gateway advice still omits the runbook's related-incident check.
+## Verification and limitations
 
-For the next chat, start here. The prototype's ticket, diagnosis, saved investigation, and review flow is in place. The next useful improvement is to turn the cases above into a repeatable regression test and check which runbook steps each recommendation preserves.
+Five handler scenarios passed with synthetic evidence and stubbed model responses. The verified authorization hold kept its recommendation and citations with zero model calls. Removing the pending-release log sent the ticket through the model path.
+
+One live API evaluation used eight selected synthetic tickets (40, 41, 42, 43, 46, 47, 49, and 50) and included both Python and Groq `openai/gpt-oss-120b` recommendations. All eight identified the main issue, cited relevant records or runbooks, and suggested a reasonable next step. Six findings stayed within the evidence, and five recommendations included the applicable runbook steps and conditions.
+
+- Ticket 42 overstated a rejected refund request as a final refund denial. Ticket 43 inferred an incomplete order from missing fulfillment logs. The final outcomes were unknown in both cases.
+- Ticket 40 omitted the related gateway incident check. Tickets 46 and 47 omitted the instruction to avoid another charge.
+
+The review page and ticket API responded locally. The final verification covered API responses. Browser rendering and form submission remain unverified.

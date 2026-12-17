@@ -74,13 +74,14 @@ def generate_model_diagnosis(ticket_id: str, provider: Provider):
         }.get(verified["action"])
 
     diagnosis = None
-    try:
-        diagnosis = diagnose_with_model(ticket, payment_facts, provider, runbook=runbook, action_kind=action_kind)
-    except ModelUnavailable as error:
-        if verified is None:
-            raise HTTPException(status_code=503, detail=str(error)) from error
-    except InvalidModelResponse:
-        pass
+    if verified is None or action_kind is not None:
+        try:
+            diagnosis = diagnose_with_model(ticket, payment_facts, provider, runbook=runbook, action_kind=action_kind)
+        except ModelUnavailable as error:
+            if verified is None:
+                raise HTTPException(status_code=503, detail=str(error)) from error
+        except InvalidModelResponse:
+            pass
 
     source = "python"
     if verified is not None:
